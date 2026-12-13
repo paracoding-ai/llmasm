@@ -141,8 +141,8 @@ What it told us:
 - 2 MB memory pages are worth 1 to 2 percent and cost nothing.
 
 One of our early conclusions was wrong, and it is worth telling because it is an easy mistake. We reported that
-one thread per core reached only 71 GB/s and that both hyperthreads of every core were needed to reach 125. A week
-later we found we had pinned threads to the wrong CPUs: on this VM, CPU k and CPU k+8 share a core, not CPU 2k and
+one thread per core reached only 71 GB/s and that both hyperthreads of every core were needed to reach 125. Later
+we found we had pinned threads to the wrong CPUs: on this VM, CPU k and CPU k+8 share a core, not CPU 2k and
 2k+1, so "one per core" had really been two threads on each of four cores. Measured properly, **one thread per core
 reads at 126 GB/s**, and a second thread on the same core makes real engines slower (gpt-oss-120b reads 544 tokens
 per second with 16 threads on a 16-core box and 460 with 32). The notebook keeps both the mistake and the fix.
@@ -216,7 +216,7 @@ With attention, normalization and the rest also rewritten for batches, the 8B en
 
 Thirty-two separate conversations, each writing its own next token, can share a weight read exactly as prompt
 tokens do. With 32 streams the first engine wrote 227.7 tokens per second in total against the baseline's 129.9,
-and each stream's text was identical whether it ran alone or beside 31 others. With one or two streams it is
+and a stream's text was identical whether it ran alone or beside 31 others (checked on three of the streams). With one or two streams it is
 better to stay on the one-token kernel, so the engine routes by how many streams are active.
 
 ### Why the matrix unit never reaches its peak
@@ -566,6 +566,7 @@ full model runs were not repeated after the files were moved into these folders.
 Weights are not included. Each engine README names the exact file it reads and where it comes from. The shape of a run,
 for Gemma 4 31B with Google's own 4-bit file (see `server/README.md` for the settings):
 
+    make tok LLAMA=/path/to/llama.cpp     # tokenizer helper used by both servers (vocabulary only)
     cloud/fetch-model.sh google/gemma-4-31B-it-qat-q4_0-gguf gemma-4-31B_q4_0-it.gguf
     GEMMA_MODEL=/root/models/gemma-4-31B_q4_0-it.gguf GEMMA_ENGINE=$PWD/build/engine_gemma \
       LLMASM_BUILD=$PWD/build PORT=18300 python3 server/gemma_server.py

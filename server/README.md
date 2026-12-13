@@ -5,8 +5,11 @@ engine process and talks to it over stdin and stdout.
 
 | file | engine | what it adds |
 |---|---|---|
-| `gpt_oss_server.py` | `build/engine_oss` or `engine_oss20` | The model's own chat template (harmony), parsing of analysis, final and tool-call channels, reuse of the cached conversation so only the changed tail of a prompt is read, parked conversations in RAM and on disk. Needs the tokenizer helper (`make tok`). |
+| `gpt_oss_server.py` | `build/engine_oss` or `engine_oss20` | The model's own chat template (harmony), parsing of analysis, final and tool-call channels, reuse of the cached conversation so only the changed tail of a prompt is read, parked conversations in RAM and on disk. |
 | `gemma_server.py` | `build/engine_gemma`, `engine_gemma26`, `engine_e2b` | Gemma chat template and tool calls, draft-model writing, copied drafts, a thinking budget, two conversation slots, streaming, cancel, and the KV library (`../kvlib/`). |
+
+Both servers tokenize through a small helper, `build/oss_tok`, which links libllama for the vocabulary only:
+`make tok LLAMA=/path/to/llama.cpp`.
 
 Settings are environment variables read at the top of each file. The ones you need first:
 

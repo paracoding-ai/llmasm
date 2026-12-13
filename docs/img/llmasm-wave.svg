@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-label="The wave model: memory that does not grow with the text">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-label="The wave model: memory that does not grow with the text">
 <title>The wave model: memory that does not grow with the text</title>
 <defs><marker id="a14181f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#14181f"/></marker><marker id="a5b6472" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5b6472"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2563eb"/></marker><marker id="a0d9467" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0d9467"/></marker><marker id="ad06a10" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#d06a10"/></marker><marker id="a7445d6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7445d6"/></marker><marker id="ab42318" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b42318"/></marker></defs>
-<rect width="1200" height="600" rx="18" fill="#ffffff"/>
+<rect width="1200" height="640" rx="18" fill="#ffffff"/>
 <g font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" style="font-feature-settings:'calt' 0">
 <text x="40" y="58" font-size="28" font-weight="750" fill="#14181f" text-anchor="start">The wave model: memory that does not grow with the text</text>
 <text x="40" y="88" font-size="15" font-weight="400" fill="#5b6472" text-anchor="start">Attention looks back at every earlier word. A bank of ringing strings keeps a fixed-size memory that each new word plucks.</text>
@@ -34,7 +34,8 @@
 <polyline points="640,282.0 644,283.1 648,284.0 652,284.9 656,285.5 660,285.9 664,286.1 668,285.9 672,285.6 676,284.9 680,284.2 684,283.2 688,282.3 692,281.3 696,280.3 700,279.5 704,278.9 708,278.4 712,278.2 716,278.3 720,278.6 724,279.1 728,279.8 732,280.6 736,281.5 740,282.5 744,283.4 748,284.1 752,284.8 756,285.2 760,285.5 764,285.5 768,285.3 772,284.8 776,284.2 780,283.5 784,282.6 788,281.8 792,280.9 796,280.2 800,279.5 804,279.1 808,278.8 812,278.7 816,278.9 820,279.2 824,279.8 828,280.4 832,281.2 836,282.0 840,282.8 844,283.5 848,284.2 852,284.6 856,284.9 860,285.0 864,284.9 868,284.7 872,284.2 876,283.6 880,282.9 884,282.2 888,281.4 892,280.7 896,280.1 900,279.6 904,279.3 908,279.2 912,279.2 916,279.4 920,279.8 924,280.3 928,281.0 932,281.7 936,282.3 940,283.0 944,283.6 948,284.1 952,284.4 956,284.6 960,284.6 964,284.4 968,284.1 972,283.7 976,283.1 980,282.5 984,281.8 988,281.2 992,280.6 996,280.2 1000,279.8 1004,279.6 1008,279.6 1012,279.7 1016,279.9 1020,280.3 1024,280.8 1028,281.4 1032,282.0 1036,282.6 1040,283.1 1044,283.6 1048,284.0 1052,284.2 1056,284.3 1060,284.2 1064,284.0 1068,283.7 1072,283.2 1076,282.7 1080,282.1 1084,281.6 1088,281.1 1092,280.6 1096,280.2 1100,280.0 1104,279.9 1108,279.9 1112,280.1 1116,280.4 1120,280.8 1124,281.2" fill="none" stroke="#7445d6" stroke-width="1.8"/>
 <rect x="1010" y="300" width="130" height="36" rx="6" fill="#ffffff" stroke="#7445d6" stroke-width="1.4"/>
 <text x="1075" y="323" font-size="13" font-weight="600" fill="#7445d6" text-anchor="middle">next word</text>
-<text x="640" y="323" font-size="13" font-weight="400" fill="#14181f" text-anchor="start">Each word plucks every string; each rings at its own rate and fades.</text>
+<text x="640" y="314" font-size="13" font-weight="400" fill="#14181f" text-anchor="start">Each word plucks every string;</text>
+<text x="640" y="332" font-size="13" font-weight="400" fill="#14181f" text-anchor="start">each rings at its own rate and fades.</text>
 <text x="640" y="362" font-size="13.5" font-weight="400" fill="#5b6472" text-anchor="start">Work per new word is the same at word 10 and word 10,000.</text>
 <text x="40" y="418" font-size="15" font-weight="700" fill="#14181f" text-anchor="start">WikiText-103, 16,000-word vocabulary, one CPU core, same engine for both (lower "choices per word" is better)</text>
 <rect x="40" y="432" width="1120" height="32" rx="6" fill="#f6f7f9"/>
@@ -61,6 +62,6 @@
 <text x="432" y="575" font-size="14" font-weight="400" fill="#14181f" text-anchor="start">301K</text>
 <text x="652" y="575" font-size="14" font-weight="400" fill="#14181f" text-anchor="start">about 32,000</text>
 <text x="892" y="575" font-size="14" font-weight="400" fill="#14181f" text-anchor="start">155</text>
-<text x="40" y="590" font-size="13.5" font-weight="400" fill="#5b6472" text-anchor="start">About even with a small transformer so far, not better. The transformer here gets the cheapest possible context: a 64-word window.</text>
+<text x="40" y="614" font-size="13.5" font-weight="400" fill="#5b6472" text-anchor="start">About even with a small transformer so far, not better. The transformer here gets the cheapest possible context: a 64-word window.</text>
 </g>
 </svg>
