@@ -26,4 +26,4 @@ publish:github:
     - if: '$CI_COMMIT_BRANCH == "master"'
       when: manual
   script:
-    - sh .gitlab/publish-github.sh "$CI_COMMIT_BRANCH" "$CI_COMMIT_SHA"
+    - bash .gitlab/publish-github.sh "$CI_COMMIT_BRANCH" "$CI_COMMIT_SHA"
