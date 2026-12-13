@@ -9,7 +9,7 @@ with your own documents, a research model built on resonators, and the raw resul
 This README is the full write-up. The same article, typeset, is on
 [Paracoding Field Notes](https://paracoding.ai/blog-llmasm.html).
 
-It is lab code that carried real work for weeks. It is not a product, it has no installer, and it ships no model
+It is lab code that carried real work. It is not a product, it has no installer, and it ships no model
 weights. [`docs/NOTEBOOK.md`](docs/NOTEBOOK.md) is the day-by-day record, including the things that were wrong.
 
 ## What is here
@@ -59,7 +59,7 @@ weights. [`docs/NOTEBOOK.md`](docs/NOTEBOOK.md) is the day-by-day record, includ
 
 ---
 
-Five weeks ago we rented an eight-core cloud CPU, loaded an 8-billion-parameter model, and asked how fast it could
+Five weekends ago we rented an eight-core cloud CPU, loaded an 8-billion-parameter model, and asked how fast it could
 possibly go. This is the record of what followed: about 3,600 lines of hand-written assembly, an engine for each
 model family we cared about, a 120-billion-parameter model writing 36 tokens per second on 16 cores, a model with
 more than a trillion parameters answering on a rented CPU box, and a long list of things that did not work. There
@@ -395,7 +395,7 @@ Memory for long conversations needed its own fix. The attention cache for 8,192 
 layers only look back over a fixed window, so those layers now keep a ring of 2,048 slots, and 32,768 positions
 fit in 8.7 GB.
 
-Two honest entries from the same week. An assembly version of the writing kernel is in the file, gives the same
+Two honest entries from the same stretch of work. An assembly version of the writing kernel is in the file, gives the same
 tokens, and is 6 percent slower than what the compiler makes of the C loop, so it is switched off; we do not yet
 know why. And using the idle second hyperthread of each core as a helper gained 5.5 percent at best and changed
 the output at some settings, so it is off too.
@@ -532,7 +532,7 @@ A lab record that only lists wins is not one. These are in the repository next t
 
 ## Faster than you think
 
-On November 8 the fastest thing we could run on an 8-core CPU was an 8B model at 15 tokens per second. Five weeks
+On November 8 the fastest thing we could run on an 8-core CPU was an 8B model at 15 tokens per second. Five weekends
 later a 16-core machine of the same family writes with a 120B model at more than twice that speed, reads prompts at
 hundreds of tokens per second, and a single rented CPU box answers with a 1.1-trillion-parameter model. None of that needed new hardware.
 It needed treating memory as the scarce thing and the arithmetic as nearly free, which is the reverse of how most
