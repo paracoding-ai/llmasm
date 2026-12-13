@@ -1,0 +1,15 @@
+25 Nov 2026, replay of the gateway's logged conversation threads (36,762 tokens of assistant messages), Gemma 3 tokens as a stand-in.
+index: 1,677,208 tokens of extra text (knowledge-base runs, the repository's text, solved tasks)
+tool calls, window: 36,279 tokens written in 21,740 passes = 1.67 tokens per pass
+tool calls, index: 36,279 tokens written in 20,232 passes = 1.79 tokens per pass
+prose, window: 483 tokens written in 414 passes = 1.17 tokens per pass
+prose, index: 483 tokens written in 281 passes = 1.72 tokens per pass
+all assistant messages, window: 1.66 tokens per pass
+all assistant messages, index: 1.79 tokens per pass
+
+draft_tree.py, same logs, guesses from the conversation so far + this message's own writing + the large index:
+depth 16, 1 guess per step (16 checked per pass): 1.96 tokens per pass
+depth 16, 2 guesses per step (32 checked): 2.02
+depth 8, 4 guesses per step (32 checked): 1.98
+depth 32, 2 guesses per step (64 checked): 2.05
+depth 16, 4 guesses per step (64 checked): 2.06

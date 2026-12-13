@@ -1,0 +1,26 @@
+layer 8: the straight-line rule alone misses 7.4% of the layer's change on held-out text (the number evolution has to beat)
+  after 60 programs: best misses 7.4%   r1 = max_so_far(r4)  ->  uses r1
+  after 124 programs (0.5 min): best misses 7.3%   r3 = mul(r0, r2); r2 = gate(r0, r1); r1 = max_so_far(r0); r4 = scramble1(r3); r2 = abs(r2)  ->  uses r3
+  after 531 programs (2.8 min): best misses 7.3%   r2 = abs(r0); r2 = avg_so_far(r0); r2 = mul(r4, r1); r3 = abs(r4); r4 = add(r4, r0); r3 = avg_so_far(r0); r3 = mul(r0, r2); r2 = abs(r2)  ->  uses r3
+  after 1046 programs (4.4 min): best misses 7.3%   r2 = mul(r0, r0); r1 = add(r0, r2); r1 = gate(r1, r4); r3 = scramble0(r1); r2 = mul(r0, r3); r4 = avg_so_far(r0); r3 = mul(r0, r2)  ->  uses r3
+  after 1078 programs (4.4 min): best misses 7.3%   r2 = mul(r0, r0); r1 = add(r0, r2); r1 = gate(r1, r4); r3 = scramble0(r1); r2 = mul(r0, r3); r1 = add(r3, r3); r3 = mul(r0, r2); r2 = relu(r1)  ->  uses r2 and r3
+  after 1089 programs (4.5 min): best misses 7.3%   r2 = mul(r0, r0); r1 = add(r0, r2); r1 = gate(r1, r4); r3 = scramble0(r1); r2 = mul(r0, r3); r4 = avg_so_far(r0); r3 = mul(r0, r2)  ->  uses r2 and r3
+  after 1152 programs (4.8 min): best misses 7.3%   r2 = mul(r0, r0); r1 = add(r0, r2); r4 = gate(r1, r4); r4 = prev(r2); r3 = scramble2(r1); r2 = mul(r0, r3); r4 = avg_so_far(r0); r3 = mul(r0, r2)  ->  uses r2 and r3
+  after 1512 programs (6.9 min): best misses 7.3%   r2 = mul(r0, r0); r1 = add(r0, r2); r2 = gate(r0, r0); r2 = scramble0(r2); r3 = scramble2(r1); r2 = mul(r2, r3); r2 = add(r2, r3); r3 = mul(r0, r2)  ->  uses r2 and r3
+  after 1823 programs (8.9 min): best misses 7.3%   r2 = add(r4, r1); r2 = mul(r0, r0); r1 = add(r0, r2); r2 = abs(r0); r2 = scramble0(r2); r3 = scramble2(r1); r2 = mul(r2, r3); r3 = mul(r0, r2)  ->  uses r2 and r3
+  after 2032 programs (10.1 min): best misses 7.3%   r2 = mul(r0, r0); r1 = add(r0, r2); r2 = abs(r0); r2 = scramble0(r2); r4 = sub(r4, r2); r3 = scramble2(r2); r2 = mul(r2, r3); r3 = mul(r4, r2)  ->  uses r2 and r3
+  after 2166 programs (10.8 min): best misses 7.3%   r2 = mul(r0, r0); r2 = abs(r0); r2 = scramble0(r2); r3 = scramble2(r1); r3 = scramble2(r2); r2 = mul(r2, r3); r3 = scramble3(r2); r3 = mul(r3, r2)  ->  uses r2 and r3
+  after 2272 programs (11.4 min): best misses 7.3%   r2 = abs(r0); r2 = scramble0(r2); r3 = scramble2(r1); r3 = scramble1(r2); r2 = mul(r2, r3); r3 = scramble3(r2); r3 = mul(r3, r2)  ->  uses r2 and r3
+  after 2389 programs (12.2 min): best misses 7.2%   r2 = abs(r0); r2 = scramble0(r2); r3 = scramble1(r2); r1 = scramble2(r0); r2 = mul(r2, r3); r3 = relu(r2); r3 = mul(r3, r2); r4 = sub(r0, r3)  ->  uses r2 and r3
+evolution stopped after 2845 different programs.  Best equation: r2 = abs(r0); r2 = scramble0(r2); r3 = scramble1(r2); r1 = scramble2(r0); r2 = mul(r2, r3); r3 = relu(r2); r3 = mul(r3, r2); r4 = sub(r0, r3)  ->  uses r2 and r3
+RESULT layer 8: Gemma as it is 17.29;  straight-line rule (410,240 numbers) 19.11;  rule + evolved equation (1,229,440 numbers) 19.10;  layer removed 25.85   (a layer has 5,570,560 numbers)
+DONE
+layer 12: the straight-line rule alone misses 41.6% of the layer's change on held-out text (the number evolution has to beat)
+  after 60 programs: best misses 43.4%   r1 = max_so_far(r4)  ->  uses r1
+  after 124 programs (0.6 min): best misses 41.8%   r3 = mul(r0, r2); r2 = gate(r0, r1); r1 = max_so_far(r0); r4 = scramble1(r3); r2 = abs(r2)  ->  uses r3
+  after 296 programs (1.4 min): best misses 41.6%   r2 = mul(r3, r1); r1 = add(r0, r1); r3 = mul(r0, r2); r1 = max_so_far(r0); r2 = norm(r3); r3 = sub(r0, r3); r2 = abs(r2)  ->  uses r3
+  after 629 programs (2.6 min): best misses 41.6%   r2 = abs(r0); r2 = mul(r3, r2); r1 = add(r0, r0); r2 = avg_so_far(r2); r3 = mul(r3, r2); r2 = scramble1(r4); r1 = relu(r1)  ->  uses r3
+  after 3125 programs (15.0 min): best misses 41.6%   r1 = abs(r0); r4 = tanh(r0); r2 = mul(r1, r0); r2 = avg_so_far(r2); r3 = scramble3(r0); r3 = mul(r3, r2); r2 = gate(r4, r3); r3 = gate(r3, r2)  ->  uses r3
+evolution stopped after 3132 different programs.  Best equation: r1 = abs(r0); r4 = tanh(r0); r2 = mul(r1, r0); r2 = avg_so_far(r2); r3 = scramble3(r0); r3 = mul(r3, r2); r2 = gate(r4, r3); r3 = gate(r3, r2)  ->  uses r3
+RESULT layer 12: Gemma as it is 17.29;  straight-line rule (410,240 numbers) 24.74;  rule + evolved equation (819,840 numbers) 24.79;  layer removed 33.99   (a layer has 5,570,560 numbers)
+DONE

@@ -1,0 +1,8 @@
+last word: 15,929 of 32,768 spots filled
+last 2 words: 1,767,241 of 4,194,304 spots filled
+last 3 words: 5,651,678 of 8,388,608 spots filled
+wave fingerprint: 318,786 of 4,194,304 spots filled
+frozen wave model alone: 7.166 bits per word, 143.6 choices per word
+RESULT exact keys: 7.077 bits per word, 135.1 choices per word (frozen model alone 143.6); reader has 40,966 learned numbers; trust gates a=[0.07, 1.07, 0.76] b=[-0.69, -0.98, -1.43]
+RESULT soft keys: 7.167 bits per word, 143.7 choices per word (frozen model alone 143.6); reader has 24,578 learned numbers; trust gates a=[0.31] b=[-0.94]
+RESULT both keys: 7.075 bits per word, 134.9 choices per word (frozen model alone 143.6); reader has 49,160 learned numbers; trust gates a=[0.06, 1.16, 0.79, 0.06] b=[-0.99, -0.89, -1.44, -1.6]

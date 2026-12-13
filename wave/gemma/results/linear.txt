@@ -1,0 +1,21 @@
+fitted 18 straight-line rules on 76,800 positions; each has 410,240 numbers (a layer has 5,570,560)
+Gemma as it is: 17.29 choices per token
+layer 0: the rule misses 5% of the layer's change;  Gemma with the layer replaced by the rule: 20.21;  with the layer removed: 96.93
+layer 1: the rule misses 1% of the layer's change;  Gemma with the layer replaced by the rule: 20.52;  with the layer removed: 229443.78
+layer 2: the rule misses 20% of the layer's change;  Gemma with the layer replaced by the rule: 21.56;  with the layer removed: 70.12
+layer 3: the rule misses 6% of the layer's change;  Gemma with the layer replaced by the rule: 22.64;  with the layer removed: 4342.21
+layer 4: the rule misses 11% of the layer's change;  Gemma with the layer replaced by the rule: 19.91;  with the layer removed: 38.95
+layer 5: the rule misses 2% of the layer's change;  Gemma with the layer replaced by the rule: 18.66;  with the layer removed: 14949879.90
+layer 6: the rule misses 10% of the layer's change;  Gemma with the layer replaced by the rule: 19.07;  with the layer removed: 38.06
+layer 7: the rule misses 3% of the layer's change;  Gemma with the layer replaced by the rule: 18.97;  with the layer removed: 26.03
+layer 8: the rule misses 8% of the layer's change;  Gemma with the layer replaced by the rule: 19.04;  with the layer removed: 25.85
+layer 9: the rule misses 14% of the layer's change;  Gemma with the layer replaced by the rule: 19.31;  with the layer removed: 23.88
+layer 10: the rule misses 6% of the layer's change;  Gemma with the layer replaced by the rule: 20.05;  with the layer removed: 35.43
+layer 11: the rule misses 52% of the layer's change;  Gemma with the layer replaced by the rule: 21.90;  with the layer removed: 43.26
+layer 12: the rule misses 60% of the layer's change;  Gemma with the layer replaced by the rule: 24.43;  with the layer removed: 33.99
+layer 13: the rule misses 17% of the layer's change;  Gemma with the layer replaced by the rule: 20.67;  with the layer removed: 30.58
+layer 14: the rule misses 28% of the layer's change;  Gemma with the layer replaced by the rule: 19.94;  with the layer removed: 25.49
+layer 15: the rule misses 44% of the layer's change;  Gemma with the layer replaced by the rule: 20.73;  with the layer removed: 28.90
+layer 16: the rule misses 11% of the layer's change;  Gemma with the layer replaced by the rule: 20.37;  with the layer removed: 33.12
+layer 17: the rule misses 0% of the layer's change;  Gemma with the layer replaced by the rule: 18987833473023580960777568256.00;  with the layer removed: 36.91
+DONE

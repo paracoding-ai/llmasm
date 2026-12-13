@@ -1,0 +1,43 @@
+ABL=0 ONE k4 B=512 per pass 500.15 ms -> 1024 token-passes/s
+ABL=1 ONE k4 B=512 per pass 367.79 ms -> 1392 token-passes/s
+ABL=2 ONE k4 B=512 per pass 357.51 ms -> 1432 token-passes/s
+ABL=3 ONE k4 B=512 per pass 511.33 ms -> 1001 token-passes/s
+ABL=0 ONE k4 B=128 per pass 152.50 ms -> 839 token-passes/s
+ABL=3 ONE k4 B=128 per pass 133.68 ms -> 958 token-passes/s
+DONE
+T=16 ABL=0 ONE k4 B=512 per pass 501.87 ms -> 1020 token-passes/s
+T=16 ABL=1 ONE k4 B=512 per pass 367.34 ms -> 1394 token-passes/s
+T=8 ABL=0 ONE k4 B=512 per pass 990.53 ms -> 517 token-passes/s
+T=8 ABL=1 ONE k4 B=512 per pass 721.07 ms -> 710 token-passes/s
+DONE
+T=16 ABL=0 ONE k4 B=512 per pass 499.16 ms -> 1026 token-passes/s
+T=16 ABL=1 ONE k4 B=512 per pass 372.42 ms -> 1375 token-passes/s
+T=8 ABL=0 ONE k4 B=512 per pass 982.30 ms -> 521 token-passes/s
+T=8 ABL=1 ONE k4 B=512 per pass 731.57 ms -> 700 token-passes/s
+T=16 ABL=0 ONE k4 B=128 per pass 163.02 ms -> 785 token-passes/s
+DONE
+=== real kernel ABL=1 T=8 B=512
+packed 192 matrices to AMX tile order: 6.066 GB (from 3.360 GB Q4_K) in 0.41 s
+ABL=1 ONE k4 B=512 per pass 730.48 ms -> 701 token-passes/s
+69432313994,,cycles,22512560967,100.00,,
+17718268945,,instructions,22512560967,100.00,,
+8959317736,,exe.amx_busy,22512560967,100.00,,
+56193245671,,cycle_activity.stalls_total,22512560967,100.00,,
+0,,cycle_activity.stalls_l1d_miss,22512560967,100.00,,
+0,,cycle_activity.stalls_l2_miss,22512560967,100.00,,
+8172405602,,resource_stalls.sb,22512560967,100.00,,
+11110288391,,l1d_pend_miss.fb_full,22512560967,100.00,,
+2841560832,,l2_rqsts.miss,22512560967,100.00,,
+=== real kernel ABL=2 T=8 B=512 (no stores, no rescale)
+packed 192 matrices to AMX tile order: 6.066 GB (from 3.360 GB Q4_K) in 0.41 s
+ABL=2 ONE k4 B=512 per pass 732.00 ms -> 699 token-passes/s
+69540676109,,cycles,22529155091,100.00,,
+16711554475,,instructions,22529155091,100.00,,
+8959252580,,exe.amx_busy,22529155091,100.00,,
+59918998560,,cycle_activity.stalls_total,22529155091,100.00,,
+0,,cycle_activity.stalls_l1d_miss,22529155091,100.00,,
+0,,cycle_activity.stalls_l2_miss,22529155091,100.00,,
+7922461195,,resource_stalls.sb,22529155091,100.00,,
+10798944395,,l1d_pend_miss.fb_full,22529155091,100.00,,
+2822155864,,l2_rqsts.miss,22529155091,100.00,,
+DONE

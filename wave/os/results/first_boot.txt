@@ -1,0 +1,12 @@
+First boot, 24 Nov 2026, Spot c4-standard-4 (INTEL XEON PLATINUM 8581C, 4 threads, 15 GB), image wave-os-2. Copied from the serial log.
+init reached 1.73 s after the kernel started
+first token written 8.44 s after the kernel started
+writing 200 tokens, 1 stream, 2 threads, two rounds (tokens per second):
+  all words            87.6   97.1
+  roots               196.1  325.3
+  hot 65,536          221.8  276.4
+  roots + hot 65,536  429.1  375.7
+16 streams, hot 65,536: 2,781.9 in total
+64 streams, hot 65,536: 3,430.1 in total
+eval val4k, all words: 3.504 bits per token, 11.34 choices per token, 98.7 tokens per second
+benchmark finished 68.92 s after the kernel started

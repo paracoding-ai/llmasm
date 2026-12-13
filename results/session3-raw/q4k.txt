@@ -1,0 +1,11 @@
+check blk.0.attn_k.weight          rows=1024 rel_rms_err=3.14e-07
+check blk.16.attn_k.weight         rows=1024 rel_rms_err=2.45e-07
+check blk.31.ffn_up.weight         rows=14336 rel_rms_err=2.51e-07
+correctness: 16384 rows, worst relative RMS error 3.14e-07 -> PASS
+threads=16 tensors=192 q4k_bytes=3.360 GB  time/token=40.85 ms  kernel_GBps=82.3  barriers/token=193
+check blk.0.attn_k.weight          rows=1024 rel_rms_err=3.14e-07
+check blk.16.attn_k.weight         rows=1024 rel_rms_err=2.45e-07
+check blk.31.ffn_up.weight         rows=14336 rel_rms_err=2.51e-07
+correctness: 16384 rows, worst relative RMS error 3.14e-07 -> PASS
+threads=8 tensors=192 q4k_bytes=3.360 GB  time/token=75.33 ms  kernel_GBps=44.6  barriers/token=193
+Q4K-DONE

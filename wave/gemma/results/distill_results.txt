@@ -1,0 +1,14 @@
+RESULT layer=8 K=192 TOPK=0 NL=1 numbers=1304704 missed=0.090 exact=17.29 student=19.45 skip=25.85
+RESULT layer=8 K=256 TOPK=64 NL=1 numbers=2099840 missed=0.077 exact=17.29 student=19.28 skip=25.85
+RESULT mem=9 layer=8 K=192 TOPK=0 NL=1 numbers=1600002 missed=0.238 exact=17.29 student=20.56 skip=25.85
+RESULT mem=17 layer=8 K=192 TOPK=0 NL=1 numbers=1600002 missed=0.239 exact=17.29 student=20.49 skip=25.85
+RESULT mem=0 layer=8 K=192 TOPK=0 NL=1 numbers=1304704 missed=0.059 exact=17.29 student=19.23 skip=25.85
+RESULT mem=9 layer=8 K=192 TOPK=0 NL=1 numbers=1600002 missed=0.059 exact=17.29 student=19.26 skip=25.85
+RESULT mem=0 layer=8 K=192 TOPK=0 NL=1 numbers=1304704 missed=0.250 exact=17.29 student=20.49 skip=25.85
+RESULT mem=1 layer=8 K=192 TOPK=0 NL=1 numbers=1600001 missed=0.248 exact=17.29 student=20.75 skip=25.85
+RESULT mem=3 layer=8 K=192 TOPK=0 NL=1 numbers=1600001 missed=0.243 exact=17.29 student=20.54 skip=25.85
+RESULT mem=4 layer=8 K=192 TOPK=0 NL=1 numbers=1378433 missed=0.247 exact=17.29 student=20.51 skip=25.85
+RESULT shared=0 layers=6-9 K=192 TOPK=0 numbers=3742720 missed=0.270 exact=17.29 student=50.49 skip=66.08
+RESULT shared=1 layers=6-9 K=192 TOPK=0 numbers=1306240 missed=0.210 exact=17.29 student=50.77 skip=66.08
+RESULT stage1=50.77 shared=1 layers=6-9 K=192 TOPK=0 numbers=1306240 missed=0.477 exact=17.29 student=48.03 skip=66.08
+RESULT stage1=50.77 shared=1 layers=6-9 K=192 TOPK=0 numbers=1306240 missed=0.651 exact=17.29 student=72.32 skip=66.08

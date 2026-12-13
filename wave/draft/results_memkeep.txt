@@ -1,0 +1,7 @@
+[MEMKEEP-V1] memory of earlier answers across a restart. Gemma 4 26B, vmcp box (4 threads), 14 solved-task prompts, 26 Nov 2026.
+mk_a: 13.6 15.7 16.2 13.5 13.7 14.1 14.2 18.3 12.6 | total 4444 tokens in 312.6 s = 14.2 tokens/s, 5.04 per pass
+mk_b: 33.4 33.1 33.5 18.6 28.5 | total 2922 tokens in 104.9 s = 27.9 tokens/s, 10.36 per pass
+mk_c: 14.5 16.8 12.2 13.7 13.4 | total 2933 tokens in 210.1 s = 14.0 tokens/s, 5.12 per pass
+A = fresh engine, prompts 1-9, memory kept in a file; B = NEW engine (restart) with that file, prompts 10-14 (repeat earlier tasks); C = new engine without the file, prompts 10-14.
+seeded (GEMMA_MEMSEED = the logged answers, not the model own writing), prompts 1-9: 12.2 14.8 16.1 13.1 13.2 13.0 14.3 22.8 12.1 | total 4453 tokens in 326.5 s = 13.6 tokens/s, 4.91 per pass
+against A (no memory, same prompts): 14.2 tokens/s. Stored answers written by others do not help: the model writes them differently; its own earlier writing does (B).

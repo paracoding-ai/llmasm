@@ -1,0 +1,11 @@
+== pp512
+prompt 512 tokens in 3.87s (132.24 t/s)  [prefill: mamba 1.48s attn 0.12s moe 2.27s]
+code SPEC K=2: 161 tokens in 7.07s = 22.77 t/s; passes 60, accepted 101/120 drafts (84.2%), 2.68 tokens/pass [draft 0.36s verify 6.58s replay+mtp-refresh 0.13s; mtp prompt fill 0.04s]
+code SPEC K=3: 160 tokens in 6.25s = 25.59 t/s; passes 45, accepted 115/135 drafts (85.2%), 3.56 tokens/pass [draft 0.40s verify 5.72s replay+mtp-refresh 0.13s; mtp prompt fill 0.04s]
+code SPEC K=4: 162 tokens in 6.16s = 26.32 t/s; passes 39, accepted 123/156 drafts (78.8%), 4.15 tokens/pass [draft 0.47s verify 5.55s replay+mtp-refresh 0.14s; mtp prompt fill 0.04s]
+code: batched-greedy run1 vs run2: never | vs spec K=2: never K=3: 92 K=4: 88
+prose SPEC K=2: 161 tokens in 6.97s = 23.09 t/s; passes 60, accepted 101/120 drafts (84.2%), 2.68 tokens/pass [draft 0.36s verify 6.47s replay+mtp-refresh 0.14s; mtp prompt fill 0.02s]
+prose SPEC K=3: 159 tokens in 8.35s = 19.04 t/s; passes 61, accepted 98/183 drafts (53.6%), 2.61 tokens/pass [draft 0.56s verify 7.56s replay+mtp-refresh 0.23s; mtp prompt fill 0.02s]
+prose SPEC K=4: 161 tokens in 8.81s = 18.28 t/s; passes 57, accepted 104/228 drafts (45.6%), 2.82 tokens/pass [draft 0.69s verify 7.86s replay+mtp-refresh 0.25s; mtp prompt fill 0.02s]
+prose: batched-greedy run1 vs run2: never | vs spec K=2: 61 K=3: 31 K=4: 89
+DET-DONE

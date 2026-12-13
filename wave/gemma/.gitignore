@@ -1,0 +1,7 @@
+gemmawave
+gemmawave_new
+*.gw
+*.bin
+g270/
+__pycache__/
+heads_miss.json

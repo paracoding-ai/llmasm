@@ -1,0 +1,22 @@
+code: decode vs batched-greedy diverge at 88 | batched-greedy run1 vs run2 at 88 | batched-greedy vs spec K=3 at 88 | decode vs spec at 92
+    datetime.timedelta(days=1)
+    >>> parse_iso_duration("P2W")
+    datetime.timedelta(days=14)
+    >>> parse_iso_duration("P3DT4H12M")
+    datetime.timedelta(days=3, seconds=15120)
+    """
+    if not s.startswith("P"):
+        raise ValueError(f"Invalid ISO duration: {s!r}")
+
+    rest = s[1:]
+    has_time = "T" in rest
+    date_part, time_part = (rest.split("T", 1) if has_time else (rest, ""))
+
+    years = months = weeks = days = hours = minutes = seconds = 0
+
+    # Date components: P[nY][
+
+prose: decode vs batched-greedy diverge at 31 | batched-greedy run1 vs run2 at 31 | batched-greedy vs spec K=3 at 31 | decode vs spec at never
+ a spot VM is significantly cheaper, but it can be preempted (terminated) by Google Cloud at any time if the capacity is needed for other purposes. Spot VMs are suitable for workloads that can tolerate interruptions, such as batch jobs, data analysis, or testing. A spot VM can be created by setting the provisioningModel field to SPOT in the instance template or the instance resource. A spot VM can also be configured to automatically restart after preemption by setting the instanceTerminationAction field to RESTART. A spot VM can be identified by the spot boolean field in the instance resource. A spot VM is different from a preemptible VM, which is a legacy term that will be deprecated in the future. A preemptible VM has similar characteristics as a spot
+
+PFG-DONE

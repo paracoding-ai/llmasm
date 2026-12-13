@@ -1,0 +1,19 @@
+--- prefill pp512 (tiled KT)
+PHASES: rmsnorm+resid=18ms build_act(quantize+VNNI)=36ms AMX matmuls=683ms rope+kv=12ms attention=167ms silu*up=10ms embed=4ms head=4ms
+packed weights in 0.71 s | prompt 512 tokens in 933.7 ms = 548.4 t/s (AMX batched prefill) | generated 1 tokens in 51.6 ms = 19.37 t/s
+SERVE streams=1 pp=128 tg=64 | prompt phase 236.4 ms = 541.5 t/s | generation 2848.8 ms = 22.5 t/s aggregate (22.47 t/s per stream)
+GEN PHASES per step: rmsnorm+resid=0.0ms build_act(quantize+VNNI)=0.0ms AMX matmuls=0.0ms rope+kv=0.0ms attention=0.0ms silu*up=0.0ms embed=0.0ms head=0.0ms
+stream 0: 15385 18843 662 763 220 1049 20 1174 568 9922 304 279 12707 4101 578 37618
+SERVE streams=2 pp=128 tg=64 | prompt phase 418.0 ms = 612.5 t/s | generation 5738.2 ms = 22.3 t/s aggregate (11.15 t/s per stream)
+GEN PHASES per step: rmsnorm+resid=0.0ms build_act(quantize+VNNI)=0.0ms AMX matmuls=0.0ms rope+kv=0.0ms attention=0.0ms silu*up=0.0ms embed=0.0ms head=0.0ms
+stream 0: 15385 18843 662 763 220 1049 20 1174 568 9922 304 279 12707 4101 578 37618
+SERVE streams=8 pp=128 tg=64 | prompt phase 1592.0 ms = 643.2 t/s | generation 7315.2 ms = 70.0 t/s aggregate (8.75 t/s per stream)
+GEN PHASES per step: rmsnorm+resid=0.6ms build_act(quantize+VNNI)=1.3ms AMX matmuls=98.9ms rope+kv=0.5ms attention=4.0ms silu*up=0.2ms embed=0.0ms head=0.0ms
+stream 0: 15385 18843 662 763 220 1049 20 1174 568 9922 304 279 12707 4101 578 37618
+SERVE streams=16 pp=128 tg=64 | prompt phase 3330.4 ms = 614.9 t/s | generation 7836.5 ms = 130.7 t/s aggregate (8.17 t/s per stream)
+GEN PHASES per step: rmsnorm+resid=0.7ms build_act(quantize+VNNI)=1.7ms AMX matmuls=100.2ms rope+kv=0.7ms attention=8.4ms silu*up=0.4ms embed=0.0ms head=0.0ms
+stream 0: 15385 18843 662 763 220 1049 20 1174 568 9922 304 279 12707 4101 578 37618
+SERVE streams=32 pp=128 tg=64 | prompt phase 6317.5 ms = 648.4 t/s | generation 8992.9 ms = 227.7 t/s aggregate (7.12 t/s per stream)
+GEN PHASES per step: rmsnorm+resid=1.4ms build_act(quantize+VNNI)=2.5ms AMX matmuls=103.6ms rope+kv=1.5ms attention=17.3ms silu*up=0.7ms embed=0.1ms head=0.0ms
+stream 0: 15385 18843 662 763 220 1049 20 1174 568 9922 304 279 12707 4101 578 37618
+DONE

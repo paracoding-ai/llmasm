@@ -1,0 +1,24 @@
+-rw-r--r-- 1 root root 1290590 Nov  9 02:25 wiki.test.raw
+tokens taken: 4096
+the baseline: [1]8.0971,[2]10.0561,[3]11.2804,[4]12.1269,[5]12.1382,[6]12.6120,[7]13.5942,[8]14.8046,
+the baseline: 0.43.349.320 I Final estimate: PPL = 14.8046 +/- 1.05125
+AMX int8 tile-order weights: 6.98 GB
+chunk 1: running PPL 8.4025 (256 scored tokens)
+chunk 2: running PPL 10.2824 (512 scored tokens)
+chunk 3: running PPL 11.4186 (768 scored tokens)
+chunk 4: running PPL 12.1572 (1024 scored tokens)
+chunk 5: running PPL 12.1415 (1280 scored tokens)
+chunk 6: running PPL 12.7464 (1536 scored tokens)
+chunk 7: running PPL 13.7768 (1792 scored tokens)
+chunk 8: running PPL 14.9707 (2048 scored tokens)
+FINAL PPL (asm-engine AMX batched path): 14.9707 over 2048 tokens, 8 chunks of 512, 10.5 s
+chunk 1: running PPL 8.3416 (256 scored tokens)
+chunk 2: running PPL 10.1649 (512 scored tokens)
+chunk 3: running PPL 11.2726 (768 scored tokens)
+chunk 4: running PPL 12.0577 (1024 scored tokens)
+chunk 5: running PPL 12.0641 (1280 scored tokens)
+chunk 6: running PPL 12.6551 (1536 scored tokens)
+chunk 7: running PPL 13.6641 (1792 scored tokens)
+chunk 8: running PPL 14.8651 (2048 scored tokens)
+FINAL PPL (asm-engine exact path (batch-1 kernels)): 14.8651 over 2048 tokens, 8 chunks of 512, 187.3 s
+DONE

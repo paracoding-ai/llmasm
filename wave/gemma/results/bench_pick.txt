@@ -1,0 +1,5 @@
+N=2048 words, 18 layers (38 MB of stored keys and values): read everything 4.56 ms per word (8.3 GB/s);  evolved picker 1.26 ms per word;  3.6x faster
+N=8192 words, 18 layers (151 MB of stored keys and values): read everything 36.50 ms per word (4.1 GB/s);  evolved picker 2.93 ms per word;  12.5x faster
+N=32768 words, 18 layers (604 MB of stored keys and values): read everything 164.17 ms per word (3.7 GB/s);  evolved picker 9.31 ms per word;  17.6x faster
+
+(one thread, box c4-highmem-4; synthetic keys and values with the real sizes: speed only. The quality of the same kind of picker is in pickevo.txt / pickevo_long.txt.)

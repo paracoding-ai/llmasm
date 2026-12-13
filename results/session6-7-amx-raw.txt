@@ -1,0 +1,27 @@
+check blk.0.attn_k.weight        B=16 rel_rms_err vs exact Q4_K = 1.268%
+check blk.31.ffn_up.weight       B=16 rel_rms_err vs exact Q4_K = 0.741%
+check blk.0.attn_k.weight        B=32 rel_rms_err vs exact Q4_K = 1.303%
+check blk.31.ffn_up.weight       B=32 rel_rms_err vs exact Q4_K = 0.749%
+check blk.0.attn_k.weight        B=64 rel_rms_err vs exact Q4_K = 1.315%
+check blk.31.ffn_up.weight       B=64 rel_rms_err vs exact Q4_K = 0.763%
+AMX B=64  threads=16  192 Q4_K matrices (3.360 GB) per pass: 246.67 ms  -> 13.6 GB/s weights, 259 token-matvecs/s (batch-1 asm kernel: 30.16 ms/token = 33 /s)  speedup x7.8
+DONE
+packed 192 matrices to AMX tile order: 6.066 GB (from 3.360 GB Q4_K) in 0.26 s
+check blk.0.attn_k.weight        rel_rms_err vs exact Q4_K = 1.308%
+check blk.31.ffn_up.weight       rel_rms_err vs exact Q4_K = 0.757%
+T=16 AMX-i8-2x2 B=32   192 matrices per pass    87.65 ms  weights 69.2 GB/s  ->     365 token-passes/s  (batch-1 asm: 33/s)  x11.0
+T=16 AMX-i8-2x2 B=64   192 matrices per pass   128.01 ms  weights 47.4 GB/s  ->     500 token-passes/s  (batch-1 asm: 33/s)  x15.1
+T=16 AMX-i8-2x2 B=128  192 matrices per pass   218.67 ms  weights 27.7 GB/s  ->     585 token-passes/s  (batch-1 asm: 33/s)  x17.7
+T=16 AMX-i8-2x2 B=256  192 matrices per pass   410.86 ms  weights 14.8 GB/s  ->     623 token-passes/s  (batch-1 asm: 33/s)  x18.8
+T=16 AMX-i8-2x2 B=512  192 matrices per pass   891.41 ms  weights 6.8 GB/s  ->     574 token-passes/s  (batch-1 asm: 33/s)  x17.3
+T=8 AMX-i8-2x2 B=32   192 matrices per pass   160.90 ms  weights 37.7 GB/s  ->     199 token-passes/s  (batch-1 asm: 33/s)  x6.0
+T=8 AMX-i8-2x2 B=64   192 matrices per pass   243.70 ms  weights 24.9 GB/s  ->     263 token-passes/s  (batch-1 asm: 33/s)  x7.9
+T=8 AMX-i8-2x2 B=128  192 matrices per pass   420.14 ms  weights 14.4 GB/s  ->     305 token-passes/s  (batch-1 asm: 33/s)  x9.2
+T=8 AMX-i8-2x2 B=256  192 matrices per pass   761.38 ms  weights 8.0 GB/s  ->     336 token-passes/s  (batch-1 asm: 33/s)  x10.1
+T=8 AMX-i8-2x2 B=512  192 matrices per pass  1776.55 ms  weights 3.4 GB/s  ->     288 token-passes/s  (batch-1 asm: 33/s)  x8.7
+DONE
+--- binent.py (2026-11-08) ---
+blk.15.ffn_up.weight  Q4_K bit-planes LSB..MSB 0.9999 1.0000 1.0000 0.9997 (sum 4.000) | joint 3.864 | H(code|left) 3.859 | H(code|row above) 3.864 bits/weight
+blk.15.attn_q.weight  Q4_K bit-planes 0.9998 1.0000 1.0000 0.9996 | joint 3.865 | left 3.860 | above 3.865
+BF16 published model.layers.15.mlp.up_proj: sign 1.000/1 exponent 2.563/8 mantissa 6.972/7 | whole value 10.487/16 -> lossless 34.5% smaller; 31 distinct exponents
+BF16 published model.layers.15.self_attn.q_proj: sign 1.000 exponent 2.706 mantissa 6.972 | 10.644/16 -> 33.5%; 29 distinct exponents

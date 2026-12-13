@@ -1,0 +1,10 @@
+27B-shape speed test, 24 Nov 2026, Spot c4-highmem-8 (INTEL XEON PLATINUM 8581C, 8 threads = 4 cores, 62 GB), image wave-bench-1,
+booted straight into bench_big. Made-up weights of the 27B's shapes: 25.6 GB of layer bytes, 1.41 GB word table. Attention left out.
+init reached 2.08 s after the kernel started; all three runs finished at 17.6 s.
+
+2 threads: 1 stream: layers 869 ms per token; word table 46.8 ms (hot set 11.8 ms, roots about 1 ms)
+           1 stream: 1.09 tokens/s all words, 1.13 hot set, 1.15 roots
+           16 streams: 18.2 tokens/s in total (18.9 hot set);  64 streams: 44.1 (45.9 hot set)
+4 threads: 1 stream: layers 440 ms; 2.16 tokens/s all words, 2.24 hot set, 2.27 roots
+           16 streams: 34.4 in total;  64 streams: 83.5 (86.8 hot set)
+8 threads: 1 stream: 2.25 tokens/s;  16 streams: 33.3;  64 streams: 88.0 (91.0 hot set)

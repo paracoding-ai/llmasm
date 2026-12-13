@@ -1,0 +1,28 @@
+left out (record does not follow its text): conversations [9]
+9 conversations (7 to search on, 2 held out), 4435 answer positions
+verify pass cost (ms): 1 tokens 81  2 tokens 113  3 tokens 135  4 tokens 151  6 tokens 185  8 tokens 211  12 tokens 262  16 tokens 401;  draft step 9.5 ms
+BASE no guesses: 11.00 tokens/s (1.00 per pass) on search set;  11.00 tokens/s (1.00 per pass) held out
+BASE today's engine (copy if the draft agrees, else 8-deep draft chain): 16.98 tokens/s (4.99 per pass) on search set;  16.82 tokens/s (4.98 per pass) held out
+  chain: after 141 policies (0.0 min): 20.45 tokens/s   ((('chain', 2, 0.5), ('copy', 3, 12, 1, 1)), 1)
+  chain: after 172 policies (0.0 min): 20.53 tokens/s   ((('copy', 2, 12, 1, 0), ('chain', 4, 0.5), ('copy', 2, 8, 1, 1)), 3)
+  chain: after 185 policies (0.0 min): 20.53 tokens/s   ((('copy', 2, 12, 1, 0), ('chain', 4, 0.5), ('copy', 5, 15, 1, 1), ('copy', 2, 8, 1, 1)), 3)
+  chain: after 188 policies (0.0 min): 21.09 tokens/s   ((('chain', 4, 0.5), ('copy', 5, 15, 1, 1), ('copy', 2, 8, 1, 1)), 3)
+  chain: after 224 policies (0.0 min): 21.12 tokens/s   ((('chain', 4, 0.5), ('copy', 4, 12, 1, 0)), 3)
+  chain: after 240 policies (0.0 min): 21.12 tokens/s   ((('chain', 4, 0.5),), 3)
+BEST chain (23827 policies): search set 21.12 tokens/s;  held out 19.19 tokens/s (3.54 per pass)   ((('chain', 4, 0.5),), 3)
+  tree: after 169 policies (0.0 min): 20.45 tokens/s   ((('chain', 2, 0), ('chain', 1, 0.1), ('alt', 2, 2, 0.9)), 1)
+  tree: after 170 policies (0.0 min): 20.79 tokens/s   ((('chain', 1, 0.1), ('chain', 2, 0), ('alt', 2, 2, 0.9), ('alt', 2, 1, 1.01)), 1)
+  tree: after 174 policies (0.0 min): 20.96 tokens/s   ((('chain', 1, 0.1), ('chain', 2, 0), ('chain', 1, 0.5), ('alt', 2, 1, 1.01)), 1)
+  tree: after 241 policies (0.0 min): 21.04 tokens/s   ((('chain', 1, 0.1), ('chain', 2, 0), ('chain', 1, 0.5), ('copy', 4, 4, 0, 0), ('alt', 3, 1, 0.7), ('alt', 2, 1, 1.01)), 1)
+  tree: after 275 policies (0.0 min): 21.09 tokens/s   ((('chain', 1, 0.05), ('alt', 3, 1, 0.9), ('chain', 2, 0.02), ('chain', 1, 0.5), ('alt', 2, 1, 1.01)), 1)
+  tree: after 343 policies (0.1 min): 21.10 tokens/s   ((('chain', 1, 0.1), ('alt', 3, 1, 0.7), ('chain', 1, 0.5), ('leaf', 2, 3, 0.9), ('chain', 2, 0), ('alt', 2, 1, 1.01)), 1)
+  tree: after 390 policies (0.1 min): 21.14 tokens/s   ((('chain', 2, 0), ('copy', 4, 4, 0, 0), ('alt', 3, 1, 0.7), ('leaf', 2, 2, 0.7), ('copy', 4, 12, 1, 0), ('alt', 2, 1, 1.01)), 1)
+  tree: after 600 policies (0.1 min): 21.31 tokens/s   ((('chain', 2, 0.2), ('chain', 2, 0), ('copy', 4, 15, 0, 0), ('leaf', 2, 2, 1.01), ('copy', 4, 4, 1, 1), ('alt', 2, 1, 1.01)), 1)
+  tree: after 731 policies (0.2 min): 21.44 tokens/s   ((('chain', 2, 0.2), ('leaf', 1, 3, 0.9), ('copy', 4, 15, 0, 0), ('leaf', 2, 2, 1.01), ('alt', 2, 1, 1.01), ('copy', 5, 4, 1, 1)), 1)
+  tree: after 803 policies (0.2 min): 21.46 tokens/s   ((('chain', 2, 0.2), ('leaf', 1, 3, 0.9), ('copy', 4, 15, 0, 0), ('leaf', 2, 2, 1.01), ('alt', 2, 1, 1.01), ('copy', 2, 15, 0, 0)), 1)
+  tree: after 1011 policies (0.3 min): 21.56 tokens/s   ((('leaf', 2, 2, 1.01), ('leaf', 1, 3, 0.9), ('chain', 2, 0.2), ('copy', 2, 4, 1, 1), ('leaf', 2, 3, 1.01), ('alt', 2, 1, 1.01)), 1)
+  tree: after 1428 policies (0.4 min): 21.60 tokens/s   ((('leaf', 2, 2, 1.01), ('chain', 2, 0.2), ('leaf', 1, 3, 0.9), ('leaf', 1, 2, 0.3), ('leaf', 2, 3, 1.01), ('alt', 2, 1, 1.01)), 1)
+  tree: after 2478 policies (0.6 min): 21.67 tokens/s   ((('chain', 2, 0.3), ('leaf', 2, 3, 1.01), ('leaf', 1, 3, 1.01), ('leaf', 2, 2, 1.01), ('copy', 4, 12, 1, 0), ('alt', 2, 1, 1.01)), 1)
+  tree: after 2837 policies (0.7 min): 21.68 tokens/s   ((('chain', 2, 0.3), ('leaf', 2, 3, 1.01), ('leaf', 1, 3, 1.01), ('leaf', 2, 2, 1.01), ('alt', 2, 1, 1.01), ('copy', 2, 8, 0, 1)), 1)
+  tree: after 3209 policies (0.8 min): 21.74 tokens/s   ((('chain', 2, 0.3), ('leaf', 2, 3, 1.01), ('alt', 2, 1, 1.01), ('leaf', 2, 4, 1.01), ('leaf', 2, 2, 1.01), ('leaf', 1, 3, 1.01)), 1)
+  tree: after 5535 policies (1.3 min): 21.74 tokens/s   ((('leaf', 2, 3, 1.01), ('leaf', 1, 3, 1.01), ('chain', 2, 0.1), ('alt', 2, 1, 1.01), ('leaf', 1, 4, 1.01), ('leaf', 2, 2, 1.01)), 1)

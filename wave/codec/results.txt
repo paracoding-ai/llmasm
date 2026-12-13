@@ -1,0 +1,23 @@
+sample: 6 matrices of Gemma 3 270M; output error is relative (0.01 = 1%)
+BASE today's 4-bit format (uniform 4-bit, groups of 32, plain rounding): 4.50 bits per weight, output error 0.0067
+  same quality as 4-bit: after 63 codecs (1.2 min): output error 0.0063 at 4.10 bits   low-rank 4, vector codes 2 weights x 8 bits
+  same quality as 4-bit: after 157 codecs (9.2 min): output error 0.0024 at 4.09 bits   low-rank 4, nonuniform 4-bit, groups of a row, error-feedback rounding
+  same quality as 4-bit: after 200 codecs (12.4 min): output error 0.0057 at 3.09 bits   rotate:had, rescale^0.25, low-rank 4, nonuniform 3-bit, groups of a row, error-feedback rounding
+BEST same quality as 4-bit, fewest bits (239 codecs): output error 0.0057 at 3.09 bits per weight   rotate:had, rescale^0.25, low-rank 4, nonuniform 3-bit, groups of a row, error-feedback rounding
+  budget 3.0 bits: after 27 codecs (0.1 min): output error 0.0154 at 2.74 bits   rescale^0.25, low-rank 32, keep 0.1% exact, nonuniform 2-bit, groups of 128, error-feedback rounding
+  budget 3.0 bits: after 36 codecs (0.3 min): output error 0.0152 at 2.93 bits   rotate:had, low-rank 32, keep 0.5% exact, nonuniform 2-bit, groups of 128, error-feedback rounding
+  budget 3.0 bits: after 46 codecs (0.6 min): output error 0.0142 at 2.93 bits   rescale^0.5, low-rank 32, keep 0.5% exact, nonuniform 2-bit, groups of 128, error-feedback rounding
+  budget 3.0 bits: after 237 codecs (8.7 min): output error 0.0140 at 2.69 bits   rotate:had, low-rank 32, nonuniform 2-bit, groups of 128, error-feedback rounding
+  budget 3.0 bits: after 336 codecs (13.6 min): output error 0.0137 at 2.82 bits   rotate:had, low-rank 32, nonuniform 2-bit, groups of 64, error-feedback rounding
+BEST budget 3.0 (345 codecs): output error 0.0137 at 2.82 bits per weight   rotate:had, low-rank 32, nonuniform 2-bit, groups of 64, error-feedback rounding
+  budget 2.0 bits: after 46 codecs (2.2 min): output error 0.0530 at 1.86 bits   rotate:had, low-rank 32, keep 0.1% exact, nonuniform 1-bit, groups of 64, error-feedback rounding
+  budget 2.0 bits: after 78 codecs (3.6 min): output error 0.0524 at 1.82 bits   rotate:had, low-rank 32, nonuniform 1-bit, groups of 64, error-feedback rounding
+  budget 2.0 bits: after 88 codecs (4.0 min): output error 0.0524 at 1.69 bits   rotate:had, low-rank 32, nonuniform 1-bit, groups of 128, error-feedback rounding
+  budget 2.0 bits: after 262 codecs (10.3 min): output error 0.0512 at 1.93 bits   rescale^0.25, low-rank 32, keep 0.5% exact, nonuniform 1-bit, groups of 128, error-feedback rounding
+BEST budget 2.0 (373 codecs): output error 0.0512 at 1.93 bits per weight   rescale^0.25, low-rank 32, keep 0.5% exact, nonuniform 1-bit, groups of 128, error-feedback rounding
+RESULT Gemma 3 270M as it is: 17.56 choices per token
+RESULT today's 4-bit format: every layer matrix at 4.50 bits per weight (1.0x smaller than 4.5): 26.64 choices per token   uniform 4-bit, groups of 32, plain rounding
+RESULT fewest bits at 4-bit quality: every layer matrix at 3.10 bits per weight (1.5x smaller than 4.5): 25.44 choices per token   rotate:had, rescale^0.25, low-rank 4, nonuniform 3-bit, groups of a row, error-feedback rounding
+RESULT best at 3.0 bits: every layer matrix at 2.86 bits per weight (1.6x smaller than 4.5): 43.05 choices per token   rotate:had, low-rank 32, nonuniform 2-bit, groups of 64, error-feedback rounding
+RESULT best at 2.0 bits: every layer matrix at 1.97 bits per weight (2.3x smaller than 4.5): 1491.83 choices per token   rescale^0.25, low-rank 32, keep 0.5% exact, nonuniform 1-bit, groups of 128, error-feedback rounding
+DONE

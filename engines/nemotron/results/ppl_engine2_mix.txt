@@ -1,0 +1,12 @@
+loaded 68.8 GB in 69.2s (bos=1 eos=11 add_bos=0)
+repacked Q4_0/Q8_0 in 1.4s
+weight bytes touched per token: 7.56 GB (ceiling at 136 GB/s: 18.0 t/s)
+chunk 1: running PPL 3.5440 (255 scored tokens) 30.5s
+chunk 2: running PPL 5.0415 (510 scored tokens) 61.0s
+chunk 3: running PPL 3.9610 (765 scored tokens) 91.5s
+chunk 4: running PPL 3.1162 (1020 scored tokens) 122.0s
+chunk 5: running PPL 2.7939 (1275 scored tokens) 152.5s
+chunk 6: running PPL 2.9013 (1530 scored tokens) 183.0s
+chunk 7: running PPL 3.0881 (1785 scored tokens) 213.5s
+chunk 8: running PPL 2.9453 (2040 scored tokens) 244.0s
+FINAL PPL 2.9453 over 2040 tokens

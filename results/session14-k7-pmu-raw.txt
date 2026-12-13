@@ -1,0 +1,55 @@
+=== k7 B=512 T=8
+packed 192 matrices to AMX tile order: 6.066 GB (from 3.360 GB Q4_K) in 0.32 s
+check k7 blk.0.attn_k.weight        rel_rms_err vs exact Q4_K = 1.374%
+check k7 blk.31.ffn_up.weight       rel_rms_err vs exact Q4_K = 0.745%
+ABL=0 ONE k7 B=512 per pass 526.76 ms -> 972 token-passes/s
+89180084276,,cycles,129694652214,100.00,,
+59765325350,,instructions,129694634254,100.00,,
+23894709900,,exe.amx_busy,129694618289,100.00,,
+45950123485,,cycle_activity.stalls_total,129694584769,100.00,,
+5927,,cycle_activity.stalls_l1d_miss,129694534631,100.00,,
+2101,,cycle_activity.stalls_l2_miss,129694476408,100.00,,
+6210685737,,l1d_pend_miss.l2_stalls,129694395861,100.00,,
+31898580902,,l1d_pend_miss.fb_full,129694290128,100.00,,
+4533811957,,resource_stalls.sb,129694161324,100.00,,
+1743461455,,resource_stalls.scoreboard,129694010755,100.00,,
+=== microbench-like reference: k7 with B tiles + A tiles fixed (ABL handled in k6 only) skipped
+   15.29 :   7ec6:        tileloadd       (%r10,%r13), %tmm2
+   11.38 :   7ed1:        leaq    0x400(%r10), %rbx
+   10.41 :   7ecc:        tdpbssd %tmm2, %tmm0, %tmm4
+    8.77 :   7eee:        tdpbssd %tmm3, %tmm1, %tmm7
+    8.25 :   7ee9:        tdpbssd %tmm2, %tmm1, %tmm6
+    6.93 :   7ef3:        vmovups (%r14), %zmm1
+    6.77 :   7ee3:        tileloadd       (%r11,%r13), %tmm1
+    5.29 :   7ede:        tdpbssd %tmm3, %tmm0, %tmm5
+    3.13 :   84eb:        kmovw   %k1, %k3
+    1.87 :   7d9a:        movq    0x1d8(%rsp), %rax
+    1.24 :   8500:        vmovups %zmm0, 0x40(%rdx)
+    0.97 :   7d8c:        leaq    0xc00(%r15,%rax), %rax
+    0.81 :   7d7e:        leaq    0x800(%r15,%rax), %rdx
+    0.79 :   7d70:        leaq    0x400(%r15,%rax), %rdx
+    0.73 :   7c59:        movq    0x170(%rsp), %rax
+    0.55 :   81b6:        prefetcht1      0x1080(%rcx)
+    0.51 :   84f5:        vgatherdps      0x800(%rax,%zmm6,4), %zmm0 {%k3}
+    0.51 :   808f:        vaddps  0x140(%rax), %zmm3, %zmm3
+    0.50 :   8029:        vmovaps %zmm3, 0xc0(%rax)
+    0.49 :   805e:        vmulps  %zmm4, %zmm3, %zmm3
+    0.49 :   7f25:        vmulps  %zmm5, %zmm4, %zmm5
+    0.48 :   812d:        vaddps  0x980(%rax), %zmm1, %zmm1
+    0.47 :   7ec0:        tileloadd       (%r9,%r13), %tmm0
+    0.45 :   7f57:        testl   %r12d, %r12d
+    0.43 :   7f8b:        vcvtdq2ps       0x40(%rdx), %zmm4
+    0.42 :   8163:        addq    $0x10, %rdi
+    0.42 :   80fa:        vmulps  %zmm5, %zmm2, %zmm2
+    0.41 :   80c7:        vbroadcastss    0xc(%r8), %zmm2
+    0.40 :   7ff1:        vaddps  0x80(%rax), %zmm5, %zmm5
+    0.40 :   7e8c:        leaq    0x1000(%rcx), %rax
+    74.66%  [.] amx_i8_gemm7_tm                            -      -            
+     8.04%  [.] q4k_decode_row_i8                          -      -            
+     5.81%  [k] kernel_init_pages                          -      -            
+     1.73%  [.] worker                                     -      -            
+     1.64%  [.] __random                                   -      -            
+     1.30%  [k] _raw_spin_lock                             -      -            
+     1.26%  [k] _copy_to_iter                              -      -            
+     1.03%  [.] refdot                                     -      -            
+DONE

@@ -1,0 +1,18 @@
+=== code
+generated 160 tokens in 9.20s: 17.29 t/s  [mamba 19.2 ms, attn 2.7 ms, moe 32.8 ms, out 3.0 ms per token]
+SPEC K=1: 159 tokens in 8.20s = 19.40 t/s; passes 83, accepted 76/83 drafts (91.6%), 1.92 tokens/pass [draft 0.27s verify 7.83s replay+mtp-refresh 0.10s; mtp prompt fill 0.04s]
+  K=1 output differs from plain greedy at token 92 of 160
+SPEC K=2: 161 tokens in 7.16s = 22.49 t/s; passes 60, accepted 101/120 drafts (84.2%), 2.68 tokens/pass [draft 0.38s verify 6.63s replay+mtp-refresh 0.14s; mtp prompt fill 0.04s]
+  K=2 output differs from plain greedy at token 88 of 160
+SPEC K=3: 162 tokens in 6.72s = 24.12 t/s; passes 48, accepted 114/144 drafts (79.2%), 3.38 tokens/pass [draft 0.45s verify 6.09s replay+mtp-refresh 0.18s; mtp prompt fill 0.04s]
+  K=3 output IDENTICAL to plain greedy
+=== prose
+generated 160 tokens in 9.18s: 17.31 t/s  [mamba 19.1 ms, attn 2.7 ms, moe 32.7 ms, out 3.0 ms per token]
+SPEC K=1: 160 tokens in 8.58s = 18.64 t/s; passes 88, accepted 72/88 drafts (81.8%), 1.82 tokens/pass [draft 0.29s verify 8.16s replay+mtp-refresh 0.13s; mtp prompt fill 0.02s]
+  K=1 output differs from plain greedy at token 55 of 160
+SPEC K=2: 159 tokens in 7.62s = 20.86 t/s; passes 65, accepted 94/130 drafts (72.3%), 2.45 tokens/pass [draft 0.41s verify 7.01s replay+mtp-refresh 0.20s; mtp prompt fill 0.02s]
+  K=2 output differs from plain greedy at token 55 of 160
+SPEC K=3: 159 tokens in 7.60s = 20.93 t/s; passes 55, accepted 104/165 drafts (63.0%), 2.89 tokens/pass [draft 0.53s verify 6.85s replay+mtp-refresh 0.23s; mtp prompt fill 0.02s]
+  K=3 output differs from plain greedy at token 31 of 160
+MTP head: blk.88, eh_proj type 102, router type 30, experts 102/103, output type 102
+SPEC-DONE

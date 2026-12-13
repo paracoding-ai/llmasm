@@ -1,0 +1,31 @@
+picker keeps 128 positions per word; sample: 36 (layer, window) pairs x 4 heads x 32 words
+baseline read everything (exact scores, 512 bytes/key): keeps 0.940 of the attention  [512 bytes per key]
+baseline keys to 1 bit, all 256 dims: keeps 0.675 of the attention  [34 bytes per key]
+baseline SparQ-like: query's 16 biggest dims: keeps 0.872 of the attention  [512 bytes per key]
+baseline just the last 128 words: keeps 0.564 of the attention  [0 bytes per key]
+  budget 16 bytes: after 90 programs (0.1 min): keeps 0.784   pca -> first(4) -> keep(8)  [16.0 bytes]
+  budget 16 bytes: after 147 programs (0.4 min): keeps 0.828   recent(16) -> pca -> keep(8) -> qtop(8) -> keep(96) -> had -> first(4)  [16.0 bytes]
+  budget 16 bytes: after 182 programs (0.6 min): keeps 0.832   recent(64) -> pca -> keep(8) -> qtop(32) -> keep(128) -> first(4)  [16.0 bytes]
+  budget 16 bytes: after 223 programs (0.8 min): keeps 0.833   recent(32) -> pca -> keep(8) -> qtop(32) -> keep(128) -> first(4) -> rand  [16.0 bytes]
+  budget 16 bytes: after 263 programs (1.0 min): keeps 0.833   recent(32) -> pca -> keep(8) -> keep(96) -> first(1) -> rand  [16.0 bytes]
+BEST budget 16 bytes per key (1113 programs tried): keeps 0.833 of the attention   recent(32) -> pca -> keep(8) -> keep(96) -> first(1) -> rand  [16.0 bytes]
+  budget 64 bytes: after 118 programs (0.4 min): keeps 0.826   first(16) -> rand -> kq(1)  [34.0 bytes]
+  budget 64 bytes: after 137 programs (0.5 min): keeps 0.829   rand -> white -> first(1) -> kq(1)  [34.0 bytes]
+  budget 64 bytes: after 170 programs (0.8 min): keeps 0.851   rand -> recent(64) -> first(1) -> kq(1)  [34.0 bytes]
+  budget 64 bytes: after 199 programs (1.0 min): keeps 0.853   first(16) -> rand -> kq(1) -> recent(32) -> rand  [34.0 bytes]
+  budget 64 bytes: after 241 programs (1.4 min): keeps 0.854   rand -> recent(32) -> first(1) -> kq(1)  [34.0 bytes]
+  budget 64 bytes: after 242 programs (1.4 min): keeps 0.855   rand -> recent(32) -> first(1) -> white -> kq(1)  [34.0 bytes]
+  budget 64 bytes: after 302 programs (1.9 min): keeps 0.855   rand -> rand -> recent(32) -> first(1) -> white -> kq(1)  [34.0 bytes]
+  budget 64 bytes: after 365 programs (2.6 min): keeps 0.871   rand -> recent(32) -> first(1) -> had -> kq(4) -> kq(1)  [34.0 bytes]
+  budget 64 bytes: after 375 programs (2.7 min): keeps 0.871   rand -> recent(32) -> first(16) -> kq(4) -> kq(1)  [34.0 bytes]
+  budget 64 bytes: after 384 programs (2.8 min): keeps 0.875   had -> rand -> recent(32) -> first(16) -> had -> kq(4) -> kq(1)  [34.0 bytes]
+  budget 64 bytes: after 440 programs (3.3 min): keeps 0.883   rand -> recent(32) -> first(1) -> had -> kq(3) -> kq(1)  [34.0 bytes]
+  budget 64 bytes: after 462 programs (3.5 min): keeps 0.885   rand -> recent(32) -> rand -> first(1) -> had -> kq(3) -> kq(1)  [34.0 bytes]
+  budget 64 bytes: after 486 programs (3.8 min): keeps 0.895   white -> rand -> recent(32) -> first(1) -> had -> kq(3) -> kq(1)  [34.0 bytes]
+  budget 64 bytes: after 567 programs (4.8 min): keeps 0.896   white -> rand -> recent(32) -> had -> rand -> kq(3) -> kq(1)  [34.0 bytes]
+BEST budget 64 bytes per key (757 programs tried): keeps 0.896 of the attention   white -> rand -> recent(32) -> had -> rand -> kq(3) -> kq(1)  [34.0 bytes]
+RESULT Gemma as it is (8192-word windows): 12.28 choices per token
+RESULT perfect picker, 128 positions per word: 12.45
+RESULT evolved picker, 16.0 bytes per key (32x less than a key), 128 positions per word: 16.84   recent(32) -> pca -> keep(8) -> keep(96) -> first(1) -> rand
+RESULT evolved picker, 34.0 bytes per key (15x less than a key), 128 positions per word: 12.61   white -> rand -> recent(32) -> had -> rand -> kq(3) -> kq(1)
+DONE

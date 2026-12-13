@@ -1,0 +1,10 @@
+[NETSPLIT-V1] 26 Nov 2026: 8 Spot c4-highcpu-2 machines, test project, us-east4-c, no public addresses, deleted after the test.
+Python sockets (TCP, no delay), star exchange through machine 0; one round = 7 x 11,264 bytes in, 7 x 11,264 bytes out.
+NET round trip to one machine, 64 bytes: median 50 us, 90% 59 us
+NET round trip to one machine, 11 KB: median 68 us, 90% 86 us
+NET star exchange of 8 machines, 11 KB each way: median 97 us, 90% 118 us per round
+NET per token of the 26B (60 rounds): 5.8 ms at the median round, 7.1 ms at the 90% round
+Estimate for Gemma 4 26B split 8 ways (2.3 GB per token / 8 = 290 MB per machine):
+  2-vCPU machines (~18.7 GB/s, measured on the box with 1 thread): 15.5 ms reading + 5.8 ms swapping = ~21 ms per token (~3.8x vs 81 ms)
+  4-vCPU machines (~37 GB/s, measured on the box): 7.8 ms + 5.8 ms = ~14 ms per token (~6x)
+(swap time measured from Python; a C exchange in the engine would be somewhat faster)

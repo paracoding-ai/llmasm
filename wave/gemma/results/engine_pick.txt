@@ -1,0 +1,24 @@
+[PICK-V1] Attention picker in the production engine (bench/engine_gemma.c -DG26 -DMAXP=16384), Gemma 4 26B A4B Q4_0, vmcp box
+(c4-highmem-4, 4 threads), 26 Nov 2026.  Text: the wikitext validation file used for Gemma 3 270M, tokenised with oss_tok.
+Test mode PPLDEC=1 (new): the first 4,097 tokens of an 8,192-token text read as a prompt (in pieces of 512), the other 4,095
+written one token at a time through forward_batch(T=1), the path the service writes with; the picker is used there.
+
+                         ms per token    choices per token
+  picker off               145.6              725.2
+  picker best 128          145.7              589.2
+  picker best 64           144.4              591.1
+(512-token text: off 295.8, best 64 308.6)
+
+Reading:
+- No speed gain at 8K: in the 26B only 5 of 30 layers keep the whole context (2 key heads of 512), about 335 MB of keys and
+  values per token at 8K against about 2.1 GB of weights, so at most about 14% to win; and this first version scores the
+  sketches per query head (8 heads share a key head) with plain code, against the AMX attention it replaces.
+- The quality numbers are not trustworthy: a baseline of 725 (instruction-tuned model on raw wikitext) means the test text or
+  format is wrong for this model; the picker scoring BETTER than full attention says more about the test than the picker.
+  Next: chat-formatted real conversations and "same next token as full attention" as the measure; 32K contexts; sketch
+  scoring once per key head with AVX-512.
+
+Engine bugs found on the way (test modes only, not the service):
+- MODE 3 without BATCH uses forward()/layer(), which has no expert block: for the 26B it gives nonsense (PPL ~1.4e8).
+- MODE 3 BATCH scored only rows tid<nr: with fewer threads than SPECT (16) the other rows counted as 0 (PPL 3.7 instead of
+  ~296 on the 4-vCPU box). Fixed (rows strided over the threads).

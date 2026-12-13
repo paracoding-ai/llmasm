@@ -1,0 +1,49 @@
+vocabulary 262,144 words x 640; a word row at 4.5 bits is 360 bytes; shortlist M = 512; 512 search positions, 4096 held out
+baseline sign hash of the raw row (SimHash-style, 1 bit x 640): 81 bytes per word, model's first choice in the shortlist 93.8%
+baseline main directions, first 64 at 1 bit: 9 bytes per word, model's first choice in the shortlist 17.2%
+baseline main directions of the states, first 32 at 4 bits: 17 bytes per word, model's first choice in the shortlist 95.9%
+  budget 4 bytes: after 44 hashes (0.1 min): first choice in shortlist 2.5%   kq(8) -> keep(8) -> kq(1)  [2.0 bytes]
+  budget 4 bytes: after 55 hashes (0.3 min): first choice in shortlist 60.5%   pcaH -> kq(8) -> keep(8) -> kq(1)  [2.0 bytes]
+  budget 4 bytes: after 79 hashes (0.8 min): first choice in shortlist 60.7%   pcaH -> kq(8) -> keep(8) -> kq(1) -> qq(8)  [2.0 bytes]
+  budget 4 bytes: after 108 hashes (1.4 min): first choice in shortlist 69.7%   pcaH -> keep(256) -> keep(8) -> kq(2) -> pcaW  [3.0 bytes]
+  budget 4 bytes: after 137 hashes (2.1 min): first choice in shortlist 83.6%   pcaH -> kq(8) -> keep(8) -> kq(3) -> pcaW -> had  [4.0 bytes]
+RESULT budget 4 bytes, shortlist 64: same first choice as the full model on 49.63% of held-out positions;  head bytes read 1.1% of the full head (88x less)   pcaH -> kq(8) -> keep(8) -> kq(3) -> pcaW -> had
+RESULT budget 4 bytes, shortlist 256: same first choice as the full model on 62.84% of held-out positions;  head bytes read 1.2% of the full head (83x less)   pcaH -> kq(8) -> keep(8) -> kq(3) -> pcaW -> had
+RESULT budget 4 bytes, shortlist 512: same first choice as the full model on 69.04% of held-out positions;  head bytes read 1.3% of the full head (77x less)   pcaH -> kq(8) -> keep(8) -> kq(3) -> pcaW -> had
+RESULT budget 4 bytes, shortlist 2048: same first choice as the full model on 80.54% of held-out positions;  head bytes read 1.9% of the full head (53x less)   pcaH -> kq(8) -> keep(8) -> kq(3) -> pcaW -> had
+  budget 8 bytes: after 69 hashes (0.5 min): first choice in shortlist 10.5%   keep(128) -> keep(16) -> pcaH -> kq(3)  [7.0 bytes]
+  budget 8 bytes: after 75 hashes (0.6 min): first choice in shortlist 11.3%   keep(128) -> keep(16) -> pcaH -> kq(3) -> qq(2)  [7.0 bytes]
+  budget 8 bytes: after 80 hashes (0.6 min): first choice in shortlist 52.0%   pcaH -> keep(32) -> had -> kq(1)  [5.0 bytes]
+  budget 8 bytes: after 213 hashes (3.1 min): first choice in shortlist 59.4%   pcaH -> keep(8) -> keep(32) -> white -> had -> kq(1)  [2.0 bytes]
+  budget 8 bytes: after 246 hashes (3.7 min): first choice in shortlist 69.7%   pcaH -> keep(8) -> keep(32) -> white -> had -> white -> kq(2)  [3.0 bytes]
+  budget 8 bytes: after 257 hashes (4.0 min): first choice in shortlist 85.5%   pcaH -> keep(8) -> white -> had -> white -> kq(4)  [5.0 bytes]
+RESULT budget 8 bytes, shortlist 64: same first choice as the full model on 52.00% of held-out positions;  head bytes read 1.4% of the full head (71x less)   pcaH -> keep(8) -> white -> had -> white -> kq(4)
+RESULT budget 8 bytes, shortlist 256: same first choice as the full model on 65.33% of held-out positions;  head bytes read 1.5% of the full head (67x less)   pcaH -> keep(8) -> white -> had -> white -> kq(4)
+RESULT budget 8 bytes, shortlist 512: same first choice as the full model on 71.22% of held-out positions;  head bytes read 1.6% of the full head (63x less)   pcaH -> keep(8) -> white -> had -> white -> kq(4)
+RESULT budget 8 bytes, shortlist 2048: same first choice as the full model on 80.81% of held-out positions;  head bytes read 2.2% of the full head (46x less)   pcaH -> keep(8) -> white -> had -> white -> kq(4)
+  budget 16 bytes: after 40 hashes (0.0 min): first choice in shortlist 76.8%   pcaH -> keep(32) -> kq(2)  [9.0 bytes]
+  budget 16 bytes: after 94 hashes (1.2 min): first choice in shortlist 78.3%   qq(4) -> pcaH -> keep(48) -> kq(2) -> rand -> pcaH  [13.0 bytes]
+  budget 16 bytes: after 123 hashes (1.9 min): first choice in shortlist 80.1%   qq(8) -> pcaH -> keep(48) -> kq(2) -> rand  [13.0 bytes]
+  budget 16 bytes: after 249 hashes (4.5 min): first choice in shortlist 82.2%   resid -> qq(8) -> pcaH -> keep(128) -> keep(48) -> pcaW -> kq(2)  [14.0 bytes]
+RESULT budget 16 bytes, shortlist 64: same first choice as the full model on 40.62% of held-out positions;  head bytes read 3.9% of the full head (26x less)   resid -> qq(8) -> pcaH -> keep(128) -> keep(48) -> pcaW -> kq(2)
+RESULT budget 16 bytes, shortlist 256: same first choice as the full model on 59.35% of held-out positions;  head bytes read 4.0% of the full head (25x less)   resid -> qq(8) -> pcaH -> keep(128) -> keep(48) -> pcaW -> kq(2)
+RESULT budget 16 bytes, shortlist 512: same first choice as the full model on 68.02% of held-out positions;  head bytes read 4.1% of the full head (24x less)   resid -> qq(8) -> pcaH -> keep(128) -> keep(48) -> pcaW -> kq(2)
+RESULT budget 16 bytes, shortlist 2048: same first choice as the full model on 80.00% of held-out positions;  head bytes read 4.7% of the full head (21x less)   resid -> qq(8) -> pcaH -> keep(128) -> keep(48) -> pcaW -> kq(2)
+  budget 32 bytes: after 88 hashes (1.0 min): first choice in shortlist 71.3%   pcaH -> kq(3) -> white -> keep(16)  [7.0 bytes]
+  budget 32 bytes: after 110 hashes (1.5 min): first choice in shortlist 72.5%   rownorm -> pcaH -> kq(8) -> white -> keep(16)  [18.0 bytes]
+  budget 32 bytes: after 141 hashes (2.4 min): first choice in shortlist 81.4%   rownorm -> pcaH -> keep(128) -> kq(8) -> white -> keep(16)  [18.0 bytes]
+  budget 32 bytes: after 144 hashes (2.5 min): first choice in shortlist 86.9%   kq(4) -> pcaH -> qtop(16) -> white -> keep(16)  [9.0 bytes]
+  budget 32 bytes: after 153 hashes (2.8 min): first choice in shortlist 90.0%   pcaH -> kq(8) -> qq(4) -> keep(16)  [17.0 bytes]
+  budget 32 bytes: after 155 hashes (2.8 min): first choice in shortlist 90.6%   kq(8) -> pcaH -> white -> keep(16)  [17.0 bytes]
+  budget 32 bytes: after 191 hashes (3.9 min): first choice in shortlist 90.8%   pcaH -> white -> qq(4) -> keep(16)  [32.0 bytes]
+RESULT budget 32 bytes, shortlist 64: same first choice as the full model on 57.42% of held-out positions;  head bytes read 8.9% of the full head (11x less)   pcaH -> white -> qq(4) -> keep(16)
+RESULT budget 32 bytes, shortlist 256: same first choice as the full model on 68.82% of held-out positions;  head bytes read 9.0% of the full head (11x less)   pcaH -> white -> qq(4) -> keep(16)
+RESULT budget 32 bytes, shortlist 512: same first choice as the full model on 73.93% of held-out positions;  head bytes read 9.1% of the full head (11x less)   pcaH -> white -> qq(4) -> keep(16)
+RESULT budget 32 bytes, shortlist 2048: same first choice as the full model on 85.23% of held-out positions;  head bytes read 9.7% of the full head (10x less)   pcaH -> white -> qq(4) -> keep(16)
+  budget 64 bytes: after 178 hashes (3.4 min): first choice in shortlist 96.5%   pcaH -> keep(96) -> keep(192) -> kq(4) -> rownorm -> rownorm -> pcaW  [50.0 bytes]
+  budget 64 bytes: after 229 hashes (4.8 min): first choice in shortlist 99.4%   pcaH -> keep(96) -> keep(192) -> kq(4) -> pcaW  [49.0 bytes]
+RESULT budget 64 bytes, shortlist 64: same first choice as the full model on 81.86% of held-out positions;  head bytes read 13.6% of the full head (7x less)   pcaH -> keep(96) -> keep(192) -> kq(4) -> pcaW
+RESULT budget 64 bytes, shortlist 256: same first choice as the full model on 90.97% of held-out positions;  head bytes read 13.7% of the full head (7x less)   pcaH -> keep(96) -> keep(192) -> kq(4) -> pcaW
+RESULT budget 64 bytes, shortlist 512: same first choice as the full model on 94.12% of held-out positions;  head bytes read 13.8% of the full head (7x less)   pcaH -> keep(96) -> keep(192) -> kq(4) -> pcaW
+RESULT budget 64 bytes, shortlist 2048: same first choice as the full model on 98.61% of held-out positions;  head bytes read 14.4% of the full head (7x less)   pcaH -> keep(96) -> keep(192) -> kq(4) -> pcaW
+DONE

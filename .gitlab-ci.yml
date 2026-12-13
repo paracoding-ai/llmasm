@@ -1,0 +1,29 @@
+# llmasm CI on the Paracoding GitLab, which is the source of truth. The code is built and checked here, and only
+# then published to GitHub paracoding-ai/llmasm, which is publish-only.
+stages: [build, publish]
+
+variables:
+  GIT_DEPTH: "0"
+
+# Everything in the Makefile must compile and link; the knowledge-base kernels must equal their C reference bit for bit.
+build:
+  stage: build
+  tags: [vmcp]
+  rules:
+    - if: '$CI_COMMIT_BRANCH'
+  script:
+    - make -j"$(nproc)"
+    - make -C wave/engine
+    - gcc -O2 -march=native -shared -fPIC kb/ref/kbkern_ref.c -o build/libkbref.so
+    - python3 kb/ref/kbkern_test.py build/libkbref.so build/libkbkern.so
+    - ./build/bw 256 2 0 0 0
+
+publish:github:
+  stage: publish
+  tags: [vmcp]
+  needs: ["build"]
+  rules:
+    - if: '$CI_COMMIT_BRANCH == "master"'
+      when: manual
+  script:
+    - sh .gitlab/publish-github.sh "$CI_COMMIT_BRANCH" "$CI_COMMIT_SHA"

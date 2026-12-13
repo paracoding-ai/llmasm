@@ -1,0 +1,18 @@
+Gemma as it is: 17.29 choices per token
+layer 6: removing it moves the guesses by less than 0.01 for 3% of words, less than 0.03 for 7%, less than 0.1 for 14%  (typical word: 0.573)
+layer 7: removing it moves the guesses by less than 0.01 for 6% of words, less than 0.03 for 10%, less than 0.1 for 21%  (typical word: 0.287)
+layer 8: removing it moves the guesses by less than 0.01 for 6% of words, less than 0.03 for 11%, less than 0.1 for 22%  (typical word: 0.268)
+layer 9: removing it moves the guesses by less than 0.01 for 7% of words, less than 0.03 for 12%, less than 0.1 for 26%  (typical word: 0.217)
+layer 10: removing it moves the guesses by less than 0.01 for 3% of words, less than 0.03 for 5%, less than 0.1 for 11%  (typical word: 0.488)
+layer 11: removing it moves the guesses by less than 0.01 for 0% of words, less than 0.03 for 2%, less than 0.1 for 6%  (typical word: 0.537)
+layer 12: removing it moves the guesses by less than 0.01 for 4% of words, less than 0.03 for 9%, less than 0.1 for 20%  (typical word: 0.344)
+layer 13: removing it moves the guesses by less than 0.01 for 5% of words, less than 0.03 for 10%, less than 0.1 for 19%  (typical word: 0.299)
+layer 14: removing it moves the guesses by less than 0.01 for 7% of words, less than 0.03 for 12%, less than 0.1 for 24%  (typical word: 0.237)
+layer 15: removing it moves the guesses by less than 0.01 for 5% of words, less than 0.03 for 11%, less than 0.1 for 22%  (typical word: 0.327)
+layer 16: removing it moves the guesses by less than 0.01 for 4% of words, less than 0.03 for 7%, less than 0.1 for 16%  (typical word: 0.407)
+layer 17: removing it moves the guesses by less than 0.01 for 5% of words, less than 0.03 for 8%, less than 0.1 for 16%  (typical word: 0.547)
+threshold 0.003: 2% of the layer runs from layer 6 on switched off (0.3 of 12 layers per word; 2% of words lose half or more): 17.81 choices per token
+threshold 0.01: 5% of the layer runs from layer 6 on switched off (0.5 of 12 layers per word; 4% of words lose half or more): 19.06 choices per token
+threshold 0.03: 9% of the layer runs from layer 6 on switched off (1.0 of 12 layers per word; 9% of words lose half or more): 23.07 choices per token
+threshold 0.1: 18% of the layer runs from layer 6 on switched off (2.2 of 12 layers per word; 17% of words lose half or more): 44.71 choices per token
+DONE

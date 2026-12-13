@@ -1,0 +1,11 @@
+engine/*.o
+engine/waveengine_asm
+engine/waveengine_c
+__pycache__/
+*.pt
+*.bin
+*.bin.words
+*.bin.letters
+engine/words.bin
+engine/out.bin
+engine/check_words.json

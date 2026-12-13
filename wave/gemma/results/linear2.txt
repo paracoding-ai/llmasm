@@ -1,0 +1,6 @@
+Gemma as it is: 17.29 choices per token
+layers 6-9 (4 of 18) as straight-line rules: 26.27 choices per token;  the same layers removed: 66.08
+layers 7,8 (2 of 18) as straight-line rules: 20.90 choices per token;  the same layers removed: 31.87
+layers 1,5,7,8 (4 of 18) as straight-line rules: 28.10 choices per token;  the same layers removed: 138031.31
+layers 0,1,3,5,7,8,10,6 (8 of 18) as straight-line rules: 56.98 choices per token;  the same layers removed: 1416950077.69
+(stopped by hand after the 8-layer set to free the box)

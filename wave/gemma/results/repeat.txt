@@ -1,0 +1,24 @@
+Gemma as it is: 17.29 choices per token
+layer 1: replaced by a second run of layer 0: 242413.89   removed: 229443.78
+layer 2: replaced by a second run of layer 1: 828.49   removed: 70.12
+layer 3: replaced by a second run of layer 2: 2055.41   removed: 4342.21
+layer 4: replaced by a second run of layer 3: 44.09   removed: 38.95
+layer 5: replaced by a second run of layer 4: 8785001.46   removed: 14949879.90
+layer 6: replaced by a second run of layer 5: 54.81   removed: 38.06
+layer 7: replaced by a second run of layer 6: 30.78   removed: 26.03
+layer 8: replaced by a second run of layer 7: 32.76   removed: 25.85
+layer 9: replaced by a second run of layer 8: 26.03   removed: 23.88
+layer 10: replaced by a second run of layer 9: 40.62   removed: 35.43
+layer 11: replaced by a second run of layer 10: 61.14   removed: 43.26
+layer 12: replaced by a second run of layer 11: 52.97   removed: 33.99
+layer 13: replaced by a second run of layer 12: 42.30   removed: 30.58
+layer 14: replaced by a second run of layer 13: 29.41   removed: 25.49
+layer 15: replaced by a second run of layer 14: 35.75   removed: 28.90
+layer 16: replaced by a second run of layer 15: 51.74   removed: 33.12
+layer 17: replaced by a second run of layer 16: 35.51   removed: 36.91
+layers 6-9 all run as layer 6: 236.24
+layers 6-9 all run as layer 7: 324.73
+layers 6-9 all run as layer 8: 2235.55
+layers 6-9 all run as layer 9: 2436.86
+layers 6-9 removed: 66.08
+DONE

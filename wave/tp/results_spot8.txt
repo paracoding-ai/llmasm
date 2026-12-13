@@ -1,0 +1,11 @@
+[TP-V1] 27 Nov 2026: Gemma 4 31B (Q4_0) split 8 ways, 8 Spot c4-standard-4 (4 vCPU, 15 GB), test project us-east4-c,
+no public addresses, deleted afterwards. Plain one-token-at-a-time writing (no draft guessing), part 0 = hub.
+threads 4: TP part 0 of 8: 16093 swaps, 3836.3 ms in them (238 us each)
+threads 4: prompt 70 tokens in 6.15s (11.38 t/s)
+threads 4: generated 64 tokens in 6.06s: 10.39 t/s  [layers 90.9 ms, out 4.3 ms per token]
+threads 2: TP part 0 of 8: 16093 swaps, 3829.4 ms in them (238 us each)
+threads 2: generated 64 tokens in 6.13s: 10.28 t/s  [layers 91.5 ms, out 4.6 ms per token]
+Same tokens with 4 and 2 threads, and the same as the 8-part check on the box.
+Against: the normal engine, whole 31B on one c4-highmem-4 (the vmcp box): 1.49 t/s writing (630 ms of layers per token);
+the 32-CPU big box, plain: 7.68 t/s (results/bench-2026-11-12-32cpu.md).
+Per token: ~120 swaps x 238 us = 28.6 ms waiting/swapping, ~62 ms computing.

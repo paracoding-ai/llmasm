@@ -1,0 +1,13 @@
+correctness: 16384 rows, worst relative RMS error 3.14e-07 -> PASS
+pf_dist=0 threads=16 tensors=192 q4k_bytes=3.360 GB  time/token=40.71 ms  kernel_GBps=82.5  barriers/token=193
+correctness: 16384 rows, worst relative RMS error 3.14e-07 -> PASS
+pf_dist=1024 threads=16 tensors=192 q4k_bytes=3.360 GB  time/token=32.00 ms  kernel_GBps=105.0  barriers/token=193
+correctness: 16384 rows, worst relative RMS error 3.14e-07 -> PASS
+pf_dist=2048 threads=16 tensors=192 q4k_bytes=3.360 GB  time/token=29.39 ms  kernel_GBps=114.3  barriers/token=193
+correctness: 16384 rows, worst relative RMS error 3.14e-07 -> PASS
+pf_dist=4096 threads=16 tensors=192 q4k_bytes=3.360 GB  time/token=29.41 ms  kernel_GBps=114.2  barriers/token=193
+correctness: 16384 rows, worst relative RMS error 3.14e-07 -> PASS
+pf_dist=8192 threads=16 tensors=192 q4k_bytes=3.360 GB  time/token=29.63 ms  kernel_GBps=113.4  barriers/token=193
+pf_dist=2048 threads=8 tensors=192 q4k_bytes=3.360 GB  time/token=52.12 ms  kernel_GBps=64.5  barriers/token=193
+pf_dist=8192 threads=8 tensors=192 q4k_bytes=3.360 GB  time/token=52.87 ms  kernel_GBps=63.5  barriers/token=193
+DONE

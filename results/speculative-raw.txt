@@ -1,0 +1,16 @@
+=== REP (211 prompt tokens)
+SPEC mode=no-draft gen=128 tokens in 13945.7 ms incl. 211-token prefill | passes=127 drafted=0 accepted=0 (1.01 tokens/pass)
+SPEC mode=prompt-lookup gen=128 tokens in 13907.2 ms incl. 211-token prefill | passes=122 drafted=697 accepted=5 (1.05 tokens/pass)
+outputs IDENTICAL (speculative == plain AMX greedy)
+batch-1 exact path: prompt 211 tokens in 8437.9 ms = 25.0 t/s (one token at a time) | generated 128 tokens in 5843.7 ms = 21.90 t/s
+=== WIKI (300 prompt tokens)
+SPEC mode=no-draft gen=128 tokens in 14174.8 ms incl. 300-token prefill | passes=127 drafted=0 accepted=0 (1.01 tokens/pass)
+SPEC mode=prompt-lookup gen=128 tokens in 12962.6 ms incl. 300-token prefill | passes=109 drafted=843 accepted=18 (1.17 tokens/pass)
+outputs IDENTICAL (speculative == plain AMX greedy)
+batch-1 exact path: prompt 300 tokens in 12036.7 ms = 24.9 t/s (one token at a time) | generated 128 tokens in 5927.9 ms = 21.59 t/s
+=== CODE (400 prompt tokens)
+SPEC mode=no-draft gen=128 tokens in 14400.3 ms incl. 400-token prefill | passes=127 drafted=0 accepted=0 (1.01 tokens/pass)
+SPEC mode=prompt-lookup gen=128 tokens in 8845.8 ms incl. 400-token prefill | passes=69 drafted=709 accepted=58 (1.86 tokens/pass)
+outputs IDENTICAL (speculative == plain AMX greedy)
+batch-1 exact path: prompt 400 tokens in 16233.1 ms = 24.6 t/s (one token at a time) | generated 128 tokens in 6118.1 ms = 20.92 t/s
+DONE

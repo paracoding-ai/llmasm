@@ -1,0 +1,13 @@
+40.5 million tokens of training text use 95,218 different words of 262,145
+the 4,096 commonest words cover 82.786% of the training text
+the 8,192 commonest words cover 88.815% of the training text
+the 16,384 commonest words cover 93.995% of the training text
+the 32,768 commonest words cover 97.876% of the training text
+the 65,536 commonest words cover 99.806% of the training text
+Gemma scoring all 262,145 words: 17.29 choices per token
+hot set of 8,192: true next word inside 88.79%, Gemma's first choice inside 91.49%, probability outside 12.667%, choices per token 41.46
+hot set of 16,384: true next word inside 93.72%, Gemma's first choice inside 94.70%, probability outside 7.668%, choices per token 27.60
+hot set of 32,768: true next word inside 98.36%, Gemma's first choice inside 98.02%, probability outside 3.395%, choices per token 18.92
+hot set of 65,536: true next word inside 99.85%, Gemma's first choice inside 98.88%, probability outside 1.767%, choices per token 17.13
+hot set of 131,072: true next word inside 99.95%, Gemma's first choice inside 99.83%, probability outside 0.468%, choices per token 17.27
+DONE

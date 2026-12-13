@@ -1,0 +1,20 @@
+# Stage Reflection Beam NVFP4 (Apache 2.0) from Hugging Face into gs://YOUR_BUCKET/beam-nvfp4/ (streamed, no disk)
+steps:
+- name: gcr.io/cloud-builders/gcloud
+  entrypoint: bash
+  args:
+  - -c
+  - |
+    set -uo pipefail; which curl python3 gcloud; exec > >(tee /workspace/stage.log) 2>&1; R=reflection/Beam-1.0-501B-A23B-NVFP4; B=gs://YOUR_BUCKET/beam-nvfp4
+    curl -sf "https://huggingface.co/api/models/$$R/tree/main?recursive=true" > /workspace/tree.json || { echo "TREE FETCH FAILED rc=$$?"; curl -sS -o /dev/null -w "%{http_code}\n" "https://huggingface.co/api/models/$$R"; }
+    python3 -c "import json; [print(f['path'], f.get('size',0)) for f in json.load(open('/workspace/tree.json')) if f.get('type')=='file']" > /workspace/files.txt
+    N=$$(wc -l < /workspace/files.txt); echo "files: $$N"; if [ "$$N" -lt 60 ]; then echo "TOO FEW FILES"; gcloud storage cp /workspace/stage.log "$$B.stage.log"; exit 1; fi
+    cut -d' ' -f1 /workspace/files.txt | xargs -P 10 -I{} bash -c 'for t in 1 2 3; do curl -sfL --retry 5 "https://huggingface.co/'"$$R"'/resolve/main/{}" | gcloud storage cp -q - "'"$$B"'/{}" && break; echo "retry {}"; done'
+    gcloud storage ls -l "$$B/**" | awk '{print $$3, $$1}' | sed "s#$$B/##" | sort > /workspace/got.txt
+    sort /workspace/files.txt > /workspace/want.txt
+    gcloud storage cp -q /workspace/stage.log "$$B.stage.log" || true
+    if diff /workspace/want.txt /workspace/got.txt > /workspace/diff.txt; then echo "ALL FILES OK"; else echo "MISMATCH:"; head -20 /workspace/diff.txt; exit 1; fi
+timeout: 7200s
+options:
+  logging: CLOUD_LOGGING_ONLY
+  machineType: E2_HIGHCPU_8

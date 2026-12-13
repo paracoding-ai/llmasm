@@ -1,0 +1,22 @@
+# Stage Meta Muse Glimmer 30B BF16 (Apache 2.0) from Hugging Face into gs://YOUR_BUCKET/glimmer-bf16/ (streamed, no disk; [STAGE-V2] fetches only missing or wrong-size files; pipefail so a broken download is retried, not kept)
+steps:
+- name: gcr.io/cloud-builders/gcloud
+  entrypoint: bash
+  args:
+  - -c
+  - |
+    set -uo pipefail; which curl python3 gcloud; exec > >(tee /workspace/stage.log) 2>&1; R=meta-models/Muse-Glimmer-30B; B=gs://YOUR_BUCKET/glimmer-bf16
+    curl -sf "https://huggingface.co/api/models/$$R/tree/main?recursive=true" > /workspace/tree.json || { echo "TREE FETCH FAILED rc=$$?"; curl -sS -o /dev/null -w "%{http_code}\n" "https://huggingface.co/api/models/$$R"; }
+    python3 -c "import json; [print(f['path'], f.get('size',0)) for f in json.load(open('/workspace/tree.json')) if f.get('type')=='file']" > /workspace/files.txt
+    N=$$(wc -l < /workspace/files.txt); echo "files: $$N"; if [ "$$N" -lt 12 ]; then echo "TOO FEW FILES"; gcloud storage cp /workspace/stage.log "$$B.stage.log"; exit 1; fi
+    gcloud storage ls -l "$$B/**" 2>/dev/null | grep -v "^TOTAL" | awk '{print $$3, $$1}' | sed "s#$$B/##" | sort > /workspace/have.txt
+    sort /workspace/files.txt | comm -23 - /workspace/have.txt | cut -d' ' -f1 > /workspace/todo.txt; echo "to fetch (missing or wrong size): $$(wc -l < /workspace/todo.txt)"; cat /workspace/todo.txt
+    xargs -P 10 -I{} bash -c 'set -o pipefail; for t in 1 2 3; do curl -sfL --retry 5 "https://huggingface.co/'"$$R"'/resolve/main/{}" | gcloud storage cp -q - "'"$$B"'/{}" && break; echo "retry {}"; done' < /workspace/todo.txt
+    gcloud storage ls -l "$$B/**" | grep -v "^TOTAL" | awk '{print $$3, $$1}' | sed "s#$$B/##" | sort > /workspace/got.txt
+    sort /workspace/files.txt > /workspace/want.txt
+    gcloud storage cp -q /workspace/stage.log "$$B.stage.log" || true
+    if diff /workspace/want.txt /workspace/got.txt > /workspace/diff.txt; then echo "ALL FILES OK"; else echo "MISMATCH:"; head -20 /workspace/diff.txt; exit 1; fi
+timeout: 7200s
+options:
+  logging: CLOUD_LOGGING_ONLY
+  machineType: E2_HIGHCPU_8

@@ -1,0 +1,24 @@
+#!/bin/busybox sh
+# The whole "operating system": the kernel starts this, this starts the engine. No services, no logins, no network.
+/bin/busybox --install -s /bin
+mount -t devtmpfs dev /dev; mount -t proc proc /proc; mount -t sysfs sys /sys; mkdir -p /tmp
+up() { cut -d' ' -f1 /proc/uptime; }
+echo "WAVEOS init reached $(up) s after the kernel started"
+i=0; while [ ! -b /dev/nvme0n1p2 ] && [ $i -lt 200 ]; do sleep 0.05; i=$((i+1)); done
+mount -t ext4 -o ro /dev/nvme0n1p2 /data || echo "WAVEOS could not mount the weights"
+echo "WAVEOS chip: $(grep -m1 'model name' /proc/cpuinfo | cut -d: -f2), $(nproc) threads, $(grep MemTotal /proc/meminfo | tr -s ' ' | cut -d' ' -f2) kB of memory"
+cd /data; export THREADS=2
+ROOTS=g270.roots gemmafast g270.gw gen prompt.bin 1 /tmp/o.bin | tail -1
+echo "WAVEOS first token written $(up) s after the kernel started"
+run() { echo "WAVEOS run: $*"; env "$@" 2>&1 | grep "speed\|wrote\|roots\|tokens x"; }
+for k in 1 2; do
+run gemmafast g270.gw gen prompt.bin 200 /tmp/o.bin
+run ROOTS=g270.roots gemmafast g270.gw gen prompt.bin 200 /tmp/o.bin
+run HOT=65536 gemmafast g270.gw gen prompt.bin 200 /tmp/o.bin
+run HOT=65536 ROOTS=g270.roots gemmafast g270.gw gen prompt.bin 200 /tmp/o.bin
+done
+run STREAMS=16 TEMP=0.7 HOT=65536 gemmafast g270.gw gen prompt.bin 200 /tmp/o.bin
+run STREAMS=64 TEMP=0.7 HOT=65536 gemmafast g270.gw gen prompt.bin 200 /tmp/o.bin
+run gemmafast g270.gw eval val4k.bin
+echo "WAVEOS DONE at $(up) s"; sync; sleep 150   # leave time for the log to be read from outside
+poweroff -f

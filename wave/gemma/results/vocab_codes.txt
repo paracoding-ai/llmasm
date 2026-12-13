@@ -1,0 +1,9 @@
+families (1024): open the best 8: Gemma's first choice is inside 82.7% of the time, 2,358 words scored (plus 1024 families)
+families (1024): open the best 32: Gemma's first choice is inside 93.8% of the time, 10,241 words scored (plus 1024 families)
+families (1024): open the best 128: Gemma's first choice is inside 99.0% of the time, 37,583 words scored (plus 1024 families)
+families (4096): open the best 8: Gemma's first choice is inside 74.5% of the time, 733 words scored (plus 4096 families)
+families (4096): open the best 32: Gemma's first choice is inside 89.3% of the time, 3,195 words scored (plus 4096 families)
+families (4096): open the best 128: Gemma's first choice is inside 95.2% of the time, 11,394 words scored (plus 4096 families)
+roots (64 bytes per word, 17 MB in all): rank of Gemma's first choice in the coded scoring: typical 11, mean 148.6, worst 5080;  kept if the best 64 are checked exactly: 71.8%, best 256: 85.7%, best 1,024: 96.5%
+roots (128 bytes per word, 34 MB in all): rank of Gemma's first choice in the coded scoring: typical 1, mean 8.2, worst 1350;  kept if the best 64 are checked exactly: 98.7%, best 256: 99.7%, best 1,024: 99.8%
+DONE

@@ -1,0 +1,24 @@
+--- short prompt, token-by-token (v0 path)
+TOKENS 20437 13 578 6864 315 15704 374 22463 13 578 6864 315 6457 374 27286 13 578 6864 315 4987 12126 374 51289 13 578 6864 315 279 3723 4273 374 6652 423
+prompt 13 tokens in 536.7 ms = 24.2 t/s (one token at a time) | generated 32 tokens in 1427.6 ms = 22.41 t/s
+--- short prompt, AMX prefill
+AMX int8 tile-order weights: 6.98 GB
+TOKENS 20437 13 578 6864 315 279 3723 4273 374 6652 423 732 13 578 6864 315 6457 374 27286 13 578 6864 315 4987 12126 374 51289 13 578 6864 315 5734 374
+packed weights in 0.71 s | prompt 13 tokens in 103.6 ms = 125.4 t/s (AMX batched prefill) | generated 32 tokens in 1441.0 ms = 22.21 t/s
+long prompt tokens: 512
+--- 512 prompt, AMX prefill
+TOKENS 578 6864 315 18157 374 25048 13 578 6864 315 6457 374 27286 13 578 6864 315
+packed weights in 0.70 s | prompt 512 tokens in 1962.9 ms = 260.8 t/s (AMX batched prefill) | generated 16 tokens in 836.1 ms = 19.14 t/s
+--- the baseline pp512 same VM
+repack=1 | llama 8B Q4_K - Medium         |   4.58 GiB |     8.03 B | CPU        |      16 |           pp512 |        173.53 ± 0.21 |
+repack=0 | llama 8B Q4_K - Medium         |   4.58 GiB |     8.03 B | CPU        |      16 |   0 |           pp512 |        157.28 ± 0.06 |
+DONE
+PHASES: rmsnorm+resid=19ms build_act(quantize+VNNI)=144ms AMX matmuls=658ms rope+kv=68ms attention=987ms silu*up=77ms embed=4ms head=4ms
+packed weights in 0.70 s | prompt 512 tokens in 1962.4 ms = 260.9 t/s (AMX batched prefill) | generated 1 tokens in 53.3 ms = 18.78 t/s
+DONE
+TOKENS 20437 13 578 6864 315 279 3723 4273 374 6652 423 732 13 578 6864 315 6457 374 27286 13 578 6864 315 4987 12126 374 51289 13 578 6864 315 5734 374
+packed weights in 0.66 s | prompt 13 tokens in 96.0 ms = 135.4 t/s (AMX batched prefill) | generated 32 tokens in 1380.0 ms = 23.19 t/s
+TOKENS 578 6864 315 18157 374 25048 13 578 6864 315 6457 374 27286 13 578 6864 315
+PHASES: rmsnorm+resid=19ms build_act(quantize+VNNI)=35ms AMX matmuls=653ms rope+kv=11ms attention=174ms silu*up=10ms embed=4ms head=4ms
+packed weights in 0.67 s | prompt 512 tokens in 911.2 ms = 561.9 t/s (AMX batched prefill) | generated 16 tokens in 786.1 ms = 20.35 t/s
+DONE

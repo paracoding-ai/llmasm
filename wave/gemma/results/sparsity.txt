@@ -1,0 +1,25 @@
+layer 0: a typical word needs 19% of the neurons for 90% of the feed-forward output, 69% for 99%
+layer 1: a typical word needs 27% of the neurons for 90% of the feed-forward output, 77% for 99%
+layer 2: a typical word needs 26% of the neurons for 90% of the feed-forward output, 77% for 99%
+layer 3: a typical word needs 31% of the neurons for 90% of the feed-forward output, 78% for 99%
+layer 4: a typical word needs 41% of the neurons for 90% of the feed-forward output, 82% for 99%
+layer 5: a typical word needs 44% of the neurons for 90% of the feed-forward output, 84% for 99%
+layer 6: a typical word needs 45% of the neurons for 90% of the feed-forward output, 84% for 99%
+layer 7: a typical word needs 43% of the neurons for 90% of the feed-forward output, 83% for 99%
+layer 8: a typical word needs 43% of the neurons for 90% of the feed-forward output, 83% for 99%
+layer 9: a typical word needs 43% of the neurons for 90% of the feed-forward output, 83% for 99%
+layer 10: a typical word needs 41% of the neurons for 90% of the feed-forward output, 82% for 99%
+layer 11: a typical word needs 37% of the neurons for 90% of the feed-forward output, 81% for 99%
+layer 12: a typical word needs 37% of the neurons for 90% of the feed-forward output, 81% for 99%
+layer 13: a typical word needs 34% of the neurons for 90% of the feed-forward output, 79% for 99%
+layer 14: a typical word needs 34% of the neurons for 90% of the feed-forward output, 79% for 99%
+layer 15: a typical word needs 33% of the neurons for 90% of the feed-forward output, 79% for 99%
+layer 16: a typical word needs 30% of the neurons for 90% of the feed-forward output, 77% for 99%
+layer 17: a typical word needs 35% of the neurons for 90% of the feed-forward output, 80% for 99%
+Gemma as it is: 17.29 choices per token
+only the best 50% of neurons per word, every layer (a perfect picker): 17.81 choices per token
+only the best 30% of neurons per word, every layer (a perfect picker): 20.20 choices per token
+only the best 20% of neurons per word, every layer (a perfect picker): 24.98 choices per token
+only the best 10% of neurons per word, every layer (a perfect picker): 44.00 choices per token
+only the best 5% of neurons per word, every layer (a perfect picker): 94.73 choices per token
+DONE

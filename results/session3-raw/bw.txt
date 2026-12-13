@@ -1,0 +1,15 @@
+MB=4096 threads=8 mode=plain dist=0 pages=4K  read_GBps=134.7
+MB=4096 threads=16 mode=plain dist=0 pages=4K  read_GBps=135.5
+MB=4096 threads=8 mode=plain dist=0 pages=2M  read_GBps=125.6
+MB=4096 threads=16 mode=plain dist=0 pages=2M  read_GBps=137.5
+MB=4096 threads=16 mode=pf_t0 dist=1024 pages=2M  read_GBps=140.1
+MB=4096 threads=16 mode=pf_nta dist=1024 pages=2M  read_GBps=70.0
+MB=4096 threads=16 mode=pf_t0 dist=2048 pages=2M  read_GBps=141.1
+MB=4096 threads=16 mode=pf_nta dist=2048 pages=2M  read_GBps=62.7
+MB=4096 threads=16 mode=pf_t0 dist=4096 pages=2M  read_GBps=141.5
+MB=4096 threads=16 mode=pf_nta dist=4096 pages=2M  read_GBps=47.8
+MB=4096 threads=16 mode=pf_t2 dist=2048 pages=2M  read_GBps=138.8
+MB=128 threads=16 mode=plain dist=0 pages=2M  read_GBps=2813.8
+MB=128 threads=8 mode=plain dist=0 pages=2M  read_GBps=239.4
+MB=16 threads=16 mode=plain dist=0 pages=2M  read_GBps=1862.1
+BW-DONE

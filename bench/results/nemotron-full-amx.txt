@@ -1,0 +1,11 @@
+prefill tiles built in 0.2s
+prompt 512 tokens in 2.24s (229.05 t/s)  [prefill: mamba 0.73s attn 0.07s moe 1.42s]
+prompt 2048 tokens in 8.94s (229.16 t/s)  [prefill: mamba 2.91s attn 0.39s moe 5.62s]
+code plain: generated 200 tokens in 10.35s: 19.23 t/s  [mamba 17.2 ms, attn 2.5 ms, moe 29.4 ms, out 2.7 ms per token]
+code spec: SPEC K=3 adaptive (avg 3.43): 199 tokens in 6.84s = 29.08 t/s; passes 56, accepted 143/192 drafts (74.5%), 3.55 tokens/pass [draft 0.53s verify 6.13s replay+mtp-refresh 0.19s; mtp prompt fill 0.04s]
+prose plain: generated 200 tokens in 10.34s: 19.24 t/s  [mamba 17.2 ms, attn 2.5 ms, moe 29.4 ms, out 2.7 ms per token]
+prose spec: SPEC K=1 adaptive (avg 1.59): 199 tokens in 8.28s = 24.03 t/s; passes 91, accepted 108/145 drafts (74.5%), 2.19 tokens/pass [draft 0.41s verify 7.68s replay+mtp-refresh 0.19s; mtp prompt fill 0.02s]
+gcp plain: generated 200 tokens in 10.35s: 19.23 t/s  [mamba 17.3 ms, attn 2.5 ms, moe 29.4 ms, out 2.7 ms per token]
+gcp spec: SPEC K=4 adaptive (avg 3.57): 200 tokens in 6.04s = 33.11 t/s; passes 49, accepted 151/175 drafts (86.3%), 4.08 tokens/pass [draft 0.48s verify 5.38s replay+mtp-refresh 0.17s; mtp prompt fill 0.02s]
+FINAL PPL 2.9319 over 2040 tokens
+FULL-DONE

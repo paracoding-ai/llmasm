@@ -1,0 +1,10 @@
+code max6: SPEC K=4 adaptive (avg 3.62): 202 tokens in 8.02s = 25.20 t/s; passes 53, accepted 149/192 drafts (77.6%), 3.81 tokens/pass [draft 0.58s verify 7.25s replay+mtp-refresh 0.18s; mtp prompt fill 0.04s]
+code fixed2: SPEC K=2 (avg 2.00): 201 tokens in 8.83s = 22.76 t/s; passes 75, accepted 126/150 drafts (84.0%), 2.68 tokens/pass [draft 0.45s verify 8.22s replay+mtp-refresh 0.16s; mtp prompt fill 0.04s]
+code fixed3: SPEC K=3 (avg 3.00): 200 tokens in 7.82s = 25.59 t/s; passes 56, accepted 144/168 drafts (85.7%), 3.57 tokens/pass [draft 0.51s verify 7.15s replay+mtp-refresh 0.16s; mtp prompt fill 0.04s]
+prose max6: SPEC K=1 adaptive (avg 2.02): 200 tokens in 9.61s = 20.81 t/s; passes 82, accepted 118/166 drafts (71.1%), 2.44 tokens/pass [draft 0.50s verify 8.87s replay+mtp-refresh 0.24s; mtp prompt fill 0.02s]
+prose fixed2: SPEC K=2 (avg 2.00): 199 tokens in 8.49s = 23.44 t/s; passes 73, accepted 126/146 drafts (86.3%), 2.73 tokens/pass [draft 0.44s verify 7.88s replay+mtp-refresh 0.16s; mtp prompt fill 0.02s]
+prose fixed3: SPEC K=3 (avg 3.00): 202 tokens in 10.72s = 18.85 t/s; passes 78, accepted 124/234 drafts (53.0%), 2.59 tokens/pass [draft 0.71s verify 9.71s replay+mtp-refresh 0.30s; mtp prompt fill 0.02s]
+gcp max6: SPEC K=3 adaptive (avg 3.16): 201 tokens in 7.73s = 25.99 t/s; passes 55, accepted 146/174 drafts (83.9%), 3.65 tokens/pass [draft 0.52s verify 7.03s replay+mtp-refresh 0.18s; mtp prompt fill 0.02s]
+gcp fixed2: SPEC K=2 (avg 2.00): 201 tokens in 8.26s = 24.32 t/s; passes 71, accepted 130/142 drafts (91.5%), 2.83 tokens/pass [draft 0.43s verify 7.70s replay+mtp-refresh 0.13s; mtp prompt fill 0.02s]
+gcp fixed3: SPEC K=3 (avg 3.00): 202 tokens in 7.58s = 26.63 t/s; passes 55, accepted 147/165 drafts (89.1%), 3.67 tokens/pass [draft 0.50s verify 6.93s replay+mtp-refresh 0.16s; mtp prompt fill 0.02s]
+AD-DONE

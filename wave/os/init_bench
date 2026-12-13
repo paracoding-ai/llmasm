@@ -1,0 +1,9 @@
+#!/bin/busybox sh
+# Boot straight into the 27B-shape speed test.
+/bin/busybox --install -s /bin
+mount -t devtmpfs dev /dev; mount -t proc proc /proc; mount -t sysfs sys /sys
+echo "WAVEOS init reached $(cut -d' ' -f1 /proc/uptime) s after the kernel started"
+echo "WAVEOS chip: $(grep -m1 'model name' /proc/cpuinfo | cut -d: -f2), $(nproc) threads, $(grep MemTotal /proc/meminfo | tr -s ' ' | cut -d' ' -f2) kB of memory"
+for t in 2 4 8; do [ $t -le $(nproc) ] && THREADS=$t bench_big 2>&1 | sed 's/^/WAVEOS /'; done
+echo "WAVEOS DONE at $(cut -d' ' -f1 /proc/uptime) s"; sleep 240
+poweroff -f

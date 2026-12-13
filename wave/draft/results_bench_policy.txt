@@ -1,0 +1,7 @@
+Real engine (Gemma 4 26B, vmcp box, 4 threads), 14 solved-task prompts, 600 tokens max, 26 Nov 2026
+tokens per second per answer while writing:
+bench_default: 14.3 16.8 19.4 14.4 15.6 16.2 16.0 20.9 15.5 36.0 34.2 37.6 19.7 31.5 
+bench_default total: 7366 tokens in 376.2 s = 19.58 tokens/s, 6.33 per pass
+bench_evolved: 14.4 17.2 17.1 16.3 15.7 15.7 16.6 18.6 15.6 17.1 16.9 16.1 16.6 15.6 
+bench_evolved total: 7399 tokens in 456.3 s = 16.22 tokens/s, 3.35 per pass
+first 9 (no repeats of earlier tasks): default 16.5, evolved 16.4 tokens/s average; answers 10-14 repeat earlier tasks: default 31.8 (memory copying), evolved 16.5.

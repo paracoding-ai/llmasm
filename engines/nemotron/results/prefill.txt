@@ -1,0 +1,15 @@
+== correctness: 200-token prompt, 32 generated
+prompt 200 tokens in 11.33s (17.65 t/s)  [prefill: mamba 0.00s attn 0.00s moe 0.00s]
+prefill tiles built in 0.3s
+prompt 200 tokens in 1.94s (103.02 t/s)  [prefill: mamba 0.68s attn 0.04s moe 1.21s]
+OUTPUT IDENTICAL
+== 512-token prompt
+prompt 512 tokens in 4.48s (114.18 t/s)  [prefill: mamba 1.79s attn 0.11s moe 2.57s]
+generated 16 tokens in 0.92s: 16.33 t/s  [mamba 20.6 ms, attn 3.0 ms, moe 34.3 ms, out 3.1 ms per token]
+== 2048-token prompt
+prompt 2048 tokens in 18.80s (108.95 t/s)  [prefill: mamba 7.25s attn 1.36s moe 10.18s]
+generated 16 tokens in 0.93s: 16.11 t/s  [mamba 20.5 ms, attn 4.3 ms, moe 34.0 ms, out 3.1 ms per token]
+== ppl via prefill
+chunk 8: running PPL 2.9296 (2040 scored tokens) 44.1s
+FINAL PPL 2.9296 over 2040 tokens
+PF-DONE

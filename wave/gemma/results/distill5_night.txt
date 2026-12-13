@@ -1,0 +1,10 @@
+after stage 1 (copy the change to the stream): 54.23 choices per token
+stage 2 step 500: Gemma with the student in place: 57.97 choices per token  (running distance from Gemma's guesses 81.9, 2462 s)
+stage 2 step 1000: Gemma with the student in place: 50.09 choices per token  (running distance from Gemma's guesses 74.7, 4953 s)
+stage 2 step 1500: Gemma with the student in place: 47.93 choices per token  (running distance from Gemma's guesses 66.4, 7471 s)
+stage 2 step 2000: Gemma with the student in place: 41.82 choices per token  (running distance from Gemma's guesses 60.9, 10410 s)
+stage 2 step 2500: Gemma with the student in place: 39.49 choices per token  (running distance from Gemma's guesses 55.8, 15516 s)
+stage 2 step 3000: Gemma with the student in place: 38.25 choices per token  (running distance from Gemma's guesses 51.2, 18072 s)
+stage 2 step 3500: Gemma with the student in place: 35.98 choices per token  (running distance from Gemma's guesses 47.1, 20799 s)
+after stage 2: 34.85 choices per token
+RESULT stage1=54.23 shared=1 layers=6-9 K=192 TOPK=0 numbers=2096896 missed=0.501 exact=17.29 student=34.85 skip=66.08

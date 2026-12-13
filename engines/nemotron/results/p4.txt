@@ -1,0 +1,9 @@
+== BAROLD=1 ROUTER32=1
+generated 128 tokens in 7.74s: 16.41 t/s  [mamba 20.4 ms, attn 2.8 ms, moe 34.5 ms, out 3.0 ms per token]
+== ROUTER32=1
+generated 128 tokens in 7.68s: 16.54 t/s  [mamba 20.1 ms, attn 2.8 ms, moe 34.3 ms, out 3.1 ms per token]
+== X=1
+generated 128 tokens in 7.58s: 16.76 t/s  [mamba 20.2 ms, attn 2.8 ms, moe 33.5 ms, out 3.1 ms per token]
+ Berlin. The capital of Italy is Rome. The capital of Spain is Madrid. The capital of Portugal is Lisbon. The capital of the Netherlands is Amsterdam. The capital of Belgium is Brussels. The capital of Austria is Vienna. The capital of Switzerland is Bern. The capital of Sweden is Stockholm. The capital of Norway is Oslo. The capital of Denmark is Copenhagen. The capital of Finland is Helsinki. The capital of Poland is Warsaw. The capital of the Czech Republic is Prague. The capital of Hungary is Budapest. The capital of Romania is Bucharest. The capital of Bulgaria is Sofia. The capital of Greece is Athens. The capital of Ireland
+FINAL PPL 2.9453 over 2040 tokens
+P4-DONE

@@ -1,0 +1,117 @@
+packed 192 matrices to AMX tile order: 6.066 GB (from 3.360 GB Q4_K) in 0.26 s
+decoder, 1 thread, 229376 blocks: C 39.2 ns/block, asm 21.5 ns/block (x1.8) -> asm 6.7 GB/s of Q4_K per core-thread
+check k4 blk.0.attn_k.weight        rel_rms_err vs exact Q4_K = 1.308%
+check k5 blk.0.attn_k.weight        rel_rms_err vs exact Q4_K = 1.296%
+check k4 blk.31.ffn_up.weight       rel_rms_err vs exact Q4_K = 0.757%
+check k5 blk.31.ffn_up.weight       rel_rms_err vs exact Q4_K = 0.756%
+T=16 k4 int8-packed   B=32   per pass    86.54 ms  ->     370 token-passes/s  x11.2 vs batch-1
+T=16 k5 asm-decode q4 B=32   per pass   126.25 ms  ->     253 token-passes/s  x7.6 vs batch-1
+T=16 k4 int8-packed   B=64   per pass   127.52 ms  ->     502 token-passes/s  x15.1 vs batch-1
+T=16 k5 asm-decode q4 B=64   per pass   167.06 ms  ->     383 token-passes/s  x11.6 vs batch-1
+T=16 k4 int8-packed   B=128  per pass   214.45 ms  ->     597 token-passes/s  x18.0 vs batch-1
+T=16 k5 asm-decode q4 B=128  per pass   248.36 ms  ->     515 token-passes/s  x15.5 vs batch-1
+T=16 k4 int8-packed   B=256  per pass   395.01 ms  ->     648 token-passes/s  x19.5 vs batch-1
+T=16 k5 asm-decode q4 B=256  per pass   436.28 ms  ->     587 token-passes/s  x17.7 vs batch-1
+T=16 k4 int8-packed   B=512  per pass   857.97 ms  ->     597 token-passes/s  x18.0 vs batch-1
+T=16 k5 asm-decode q4 B=512  per pass   927.20 ms  ->     552 token-passes/s  x16.7 vs batch-1
+DONE
+=== k4 B=64
+packed 192 matrices to AMX tile order: 6.066 GB (from 3.360 GB Q4_K) in 0.26 s
+ONE k4 B=64 per pass 126.85 ms -> 505 token-passes/s
+45142368142,,cycles,194840756334,100.00,,
+20456934765,,instructions,194840718397,100.00,,
+1493237816,,exe.amx_busy,194840684901,100.00,,
+34940831836,,cycle_activity.stalls_total,194840641839,100.00,,
+13146878358,,cycle_activity.stalls_l1d_miss,194840575648,100.00,,
+12951,,cycle_activity.stalls_l2_miss,194840447371,100.00,,
+0,,cycle_activity.stalls_l3_miss,194840283993,100.00,,
+2215450452,,resource_stalls.scoreboard,194840063414,100.00,,
+14168892415,,resource_stalls.sb,194839811726,100.00,,
+8753020240,,l1d_pend_miss.fb_full,194839513752,100.00,,
+      113981843280      TOPDOWN.SLOTS                    #      2.4 %  tma_bad_speculation    
+                                                         #      9.4 %  tma_frontend_bound     
+       19792787696      topdown-retiring                 #     70.8 %  tma_backend_bound      
+        3736524953      topdown-heavy-ops                #     17.3 %  tma_retiring           
+=== k4 B=256
+packed 192 matrices to AMX tile order: 6.066 GB (from 3.360 GB Q4_K) in 0.26 s
+ONE k4 B=256 per pass 413.81 ms -> 619 token-passes/s
+98991337620,,cycles,60858478322,100.00,,
+34449358149,,instructions,60858456070,100.00,,
+5972820912,,exe.amx_busy,60858429404,100.00,,
+79423715551,,cycle_activity.stalls_total,60858402457,100.00,,
+21891058479,,cycle_activity.stalls_l1d_miss,60858334031,100.00,,
+11509,,cycle_activity.stalls_l2_miss,60858223410,100.00,,
+0,,cycle_activity.stalls_l3_miss,60858060014,100.00,,
+5682985932,,resource_stalls.scoreboard,60857864902,100.00,,
+36726525641,,resource_stalls.sb,60857629537,100.00,,
+15951565983,,l1d_pend_miss.fb_full,60857352222,100.00,,
+      194510247330      TOPDOWN.SLOTS                    #      2.1 %  tma_bad_speculation    
+                                                         #     10.3 %  tma_frontend_bound     
+       28657647143      topdown-retiring                 #     72.9 %  tma_backend_bound      
+        5662881563      topdown-heavy-ops                #     14.7 %  tma_retiring           
+=== k5 B=64
+packed 192 matrices to AMX tile order: 6.066 GB (from 3.360 GB Q4_K) in 0.26 s
+ONE k5 B=64 per pass 167.83 ms -> 381 token-passes/s
+51298557516,,cycles,44964600982,100.00,,
+31127528738,,instructions,44964582862,100.00,,
+1493226204,,exe.amx_busy,44964558267,100.00,,
+32766807905,,cycle_activity.stalls_total,44964532729,100.00,,
+6905997350,,cycle_activity.stalls_l1d_miss,44964456704,100.00,,
+5555,,cycle_activity.stalls_l2_miss,44964336585,100.00,,
+0,,cycle_activity.stalls_l3_miss,44964187413,100.00,,
+2489109473,,resource_stalls.scoreboard,44963993680,100.00,,
+13417209511,,resource_stalls.sb,44963760097,100.00,,
+4362037019,,l1d_pend_miss.fb_full,44963482254,100.00,,
+      125438430408      TOPDOWN.SLOTS                    #      2.7 %  tma_bad_speculation    
+                                                         #     11.6 %  tma_frontend_bound     
+       26245165688      topdown-retiring                 #     64.8 %  tma_backend_bound      
+        4306987282      topdown-heavy-ops                #     20.9 %  tma_retiring           
+=== k5 B=256
+packed 192 matrices to AMX tile order: 6.066 GB (from 3.360 GB Q4_K) in 0.26 s
+ONE k5 B=256 per pass 445.36 ms -> 575 token-passes/s
+104396167430,,cycles,62886987369,100.00,,
+45495657282,,instructions,62886964576,100.00,,
+5972826516,,exe.amx_busy,62886936241,100.00,,
+76234909148,,cycle_activity.stalls_total,62886906684,100.00,,
+15134990101,,cycle_activity.stalls_l1d_miss,62886833990,100.00,,
+9033,,cycle_activity.stalls_l2_miss,62886712321,100.00,,
+0,,cycle_activity.stalls_l3_miss,62886543438,100.00,,
+5256139408,,resource_stalls.scoreboard,62886330602,100.00,,
+35076445894,,resource_stalls.sb,62886079465,100.00,,
+11012494875,,l1d_pend_miss.fb_full,62885776554,100.00,,
+      205652540622      TOPDOWN.SLOTS                    #      2.4 %  tma_bad_speculation    
+                                                         #     11.7 %  tma_frontend_bound     
+       35034552995      topdown-retiring                 #     68.9 %  tma_backend_bound      
+        6437256799      topdown-heavy-ops                #     17.0 %  tma_retiring           
+DONE
+check k4 blk.0.attn_k.weight        rel_rms_err vs exact Q4_K = 1.308%
+check k5 blk.0.attn_k.weight        rel_rms_err vs exact Q4_K = 1.296%
+check k4 blk.31.ffn_up.weight       rel_rms_err vs exact Q4_K = 0.757%
+check k5 blk.31.ffn_up.weight       rel_rms_err vs exact Q4_K = 0.756%
+T=16 k4 int8-packed   B=32   per pass    76.60 ms  ->     418 token-passes/s  x12.6 vs batch-1
+T=16 k5 asm-decode q4 B=32   per pass   110.46 ms  ->     290 token-passes/s  x8.7 vs batch-1
+T=16 k4 int8-packed   B=64   per pass    99.76 ms  ->     642 token-passes/s  x19.3 vs batch-1
+T=16 k5 asm-decode q4 B=64   per pass   133.17 ms  ->     481 token-passes/s  x14.5 vs batch-1
+T=16 k4 int8-packed   B=128  per pass   150.27 ms  ->     852 token-passes/s  x25.7 vs batch-1
+T=16 k5 asm-decode q4 B=128  per pass   183.40 ms  ->     698 token-passes/s  x21.0 vs batch-1
+T=16 k4 int8-packed   B=256  per pass   250.82 ms  ->    1021 token-passes/s  x30.8 vs batch-1
+T=16 k5 asm-decode q4 B=256  per pass   289.60 ms  ->     884 token-passes/s  x26.7 vs batch-1
+T=16 k4 int8-packed   B=512  per pass   483.58 ms  ->    1059 token-passes/s  x31.9 vs batch-1
+T=16 k5 asm-decode q4 B=512  per pass   558.34 ms  ->     917 token-passes/s  x27.7 vs batch-1
+=== k4 B=256
+packed 192 matrices to AMX tile order: 6.066 GB (from 3.360 GB Q4_K) in 0.26 s
+ONE k4 B=256 per pass 250.70 ms -> 1021 token-passes/s
+66739296051,,cycles,50354008192,100.00,,
+5972834068,,exe.amx_busy,50353987457,100.00,,
+13210097888,,resource_stalls.sb,50353958620,100.00,,
+22201993535,,cycle_activity.stalls_l1d_miss,50353895796,100.00,,
+9508928839,,l1d_pend_miss.fb_full,50353791052,100.00,,
+=== k5 B=256
+packed 192 matrices to AMX tile order: 6.066 GB (from 3.360 GB Q4_K) in 0.26 s
+ONE k5 B=256 per pass 285.19 ms -> 898 token-passes/s
+73810083094,,cycles,52635239064,100.00,,
+5972819256,,exe.amx_busy,52635226281,100.00,,
+13526940250,,resource_stalls.sb,52635207399,100.00,,
+13976223916,,cycle_activity.stalls_l1d_miss,52635146688,100.00,,
+5859243016,,l1d_pend_miss.fb_full,52635041666,100.00,,
+DONE

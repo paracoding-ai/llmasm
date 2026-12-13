@@ -1,0 +1,19 @@
+Q4_K bytes 3359637504 Q6_K bytes 1256693760 other non-norm tensors: [('rope_freqs.weight', 'F32')]
+check output.weight            128256 x  4096 rel_rms_err=2.60e-07
+check blk.15.ffn_down.weight     4096 x 14336 rel_rms_err=4.32e-07
+check blk.31.ffn_down.weight     4096 x 14336 rel_rms_err=4.42e-07
+Q6_K correctness: 136448 rows, worst 4.42e-07 -> PASS
+Q4_K  threads=16 matrices=192 bytes=3.360 GB  ms/token= 30.16  GB/s= 111.4
+Q6_K  threads=16 matrices= 33 bytes=1.257 GB  ms/token= 11.13  GB/s= 112.9
+ALL   threads=16 matrices=225 bytes=4.616 GB  ms/token= 40.74  GB/s= 113.3
+DONE
+prompt ids: 128000 791 6864 315 9822 374 12366 13 578 6864 315 10057 374
+TOKENS 20437 13 578 6864 315 15704 374 22463 13 578 6864 315 6457 374 27286 13 578 6864 315 4987 12126 374 51289 13 578 6864 315 279 3723 4273 374 6652 423 732 13 578 6864 315 279 3723 15422 374 7295 382 33413 11 779 358 1205 311 7216 704 279 94099 315 3892 5961 13 6914 757 1212 555 89746 1148 358
+prompt 13 tokens in 540.9 ms (24.0 t/s, one token at a time) | generated 64 tokens in 2883.6 ms = 22.19 t/s
+ENGINE TEXT:  Berlin. The capital of Italy is Rome. The capital of Japan is Tokyo. The capital of South Korea is Seoul. The capital of the United States is Washington D.C. The capital of the United Kingdom is London. /  / Okay, so I need to figure out the capitals of several countries. Let me start by recalling what I
+LLAMA TEXT: <｜begin▁of▁sentence｜>The capital of France is Paris. The capital of Germany is Berlin. The capital of Italy is Rome. The capital of Japan is Tokyo. The capital of South Korea is Seoul. The capital of the United States is Washington, D.C. The capital of the United Kingdom is London.//Okay, so I need to figure out the capitals of several countries. Let me start by recalling/
+DONE
+--- race (same VM, same session, 128 generated tokens) ---
+asm-engine v0: 22.03 t/s, 21.70 t/s
+the baseline engine --repack 0 tg128: 15.44 +- 0.03 t/s
+the baseline engine --repack 1 (default, AMX) tg128: 13.82 +- 0.10 t/s

@@ -1,0 +1,12 @@
+[TPU-V1] 27 Nov 2026: Gemma 4 31B on one Spot TPU v6e-4 (4 Trillium chips, 32 GB each), test project us-east1-d,
+internal IP only. Weights: our Q4_0 GGUF, dequantized to bf16 on the chips (62 GB), split 4 ways. JAX 0.5.3, libtpu 0.0.11.4.
+Spot v6e-4 capacity: none in us-east5-a, us-east5-b, us-central1-a, us-central1-b; us-east5-c spot quota 0; got us-east1-d.
+devices   4 x TPU v6 lite
+load      54 s (embedding 15 s)
+score     mean 0.2357 over 24 tokens (C engine 0.2316, 8-machine split 0.2353, JAX on the box CPU 0.2347)
+prefill   70 tokens 3.20 s incl compile
+gen       127 tokens 4.57 s = 27.8 t/s (36.0 ms each), first tokens 2021 1527 506 1548 529 1076 18060 568 (same as CPU)
+chunk_ms  one forward over T tokens: T=1 35.41, 2 35.84, 4 35.70, 8 36.08, 16 36.17 ms
+total     83 s of run after boot (boot 12:45:28 UTC, exit 12:47:02)
+Compare (31B, plain one word at a time): one 4-CPU box 1.49 t/s; 32-CPU box 7.68; 8 Spot CPU machines split 10.39.
+Memory floor: 62 GB bf16 / (4 x 1.6 TB/s) = 9.7 ms per token, so 36 ms is about 27% of what the chips could stream.

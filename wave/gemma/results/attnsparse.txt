@@ -1,0 +1,26 @@
+layer 0 (last 512 words): 90% of a query's attention sits on 107 positions (median, second half of the window)
+layer 1 (last 512 words): 90% of a query's attention sits on 23 positions (median, second half of the window)
+layer 2 (last 512 words): 90% of a query's attention sits on 23 positions (median, second half of the window)
+layer 3 (last 512 words): 90% of a query's attention sits on 75 positions (median, second half of the window)
+layer 4 (last 512 words): 90% of a query's attention sits on 26 positions (median, second half of the window)
+layer 5 (whole window): 90% of a query's attention sits on 23 positions (median, second half of the window)
+layer 6 (last 512 words): 90% of a query's attention sits on 95 positions (median, second half of the window)
+layer 7 (last 512 words): 90% of a query's attention sits on 47 positions (median, second half of the window)
+layer 8 (last 512 words): 90% of a query's attention sits on 10 positions (median, second half of the window)
+layer 9 (last 512 words): 90% of a query's attention sits on 38 positions (median, second half of the window)
+layer 10 (last 512 words): 90% of a query's attention sits on 29 positions (median, second half of the window)
+layer 11 (whole window): 90% of a query's attention sits on 114 positions (median, second half of the window)
+layer 12 (last 512 words): 90% of a query's attention sits on 64 positions (median, second half of the window)
+layer 13 (last 512 words): 90% of a query's attention sits on 9 positions (median, second half of the window)
+layer 14 (last 512 words): 90% of a query's attention sits on 25 positions (median, second half of the window)
+layer 15 (last 512 words): 90% of a query's attention sits on 12 positions (median, second half of the window)
+layer 16 (last 512 words): 90% of a query's attention sits on 7 positions (median, second half of the window)
+layer 17 (whole window): 90% of a query's attention sits on 127 positions (median, second half of the window)
+Gemma as it is (2048-word windows): 13.09 choices per token
+each query reads only its best 256 earlier positions, every layer (a perfect picker): 13.09 choices per token
+each query reads only its best 128 earlier positions, every layer (a perfect picker): 13.15 choices per token
+each query reads only its best 64 earlier positions, every layer (a perfect picker): 13.36 choices per token
+each query reads only its best 32 earlier positions, every layer (a perfect picker): 13.88 choices per token
+each query reads only its best 16 earlier positions, every layer (a perfect picker): 15.13 choices per token
+each query reads only its best 8 earlier positions, every layer (a perfect picker): 18.26 choices per token
+DONE
