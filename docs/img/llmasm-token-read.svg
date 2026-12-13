@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-label="Writing one token means reading the model once">
+<title>Writing one token means reading the model once</title>
+<defs><marker id="a14181f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#14181f"/></marker><marker id="a5b6472" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5b6472"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2563eb"/></marker><marker id="a0d9467" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0d9467"/></marker><marker id="ad06a10" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#d06a10"/></marker><marker id="a7445d6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7445d6"/></marker><marker id="ab42318" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b42318"/></marker></defs>
+<rect width="1200" height="640" rx="18" fill="#ffffff"/>
+<g font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" style="font-feature-settings:'calt' 0">
+<text x="40" y="58" font-size="28" font-weight="750" fill="#14181f" text-anchor="start">Writing one token means reading the model once</text>
+<text x="40" y="88" font-size="15" font-weight="400" fill="#5b6472" text-anchor="start">Every weight the token uses travels from memory to the cores. On a CPU that trip, not the arithmetic, sets the speed.</text>
+<rect x="40" y="130" width="330" height="150" rx="10" fill="#f6f7f9" stroke="#d4d9e1" stroke-width="1.5"/>
+<text x="56" y="156" font-size="15" font-weight="700" fill="#2563eb" text-anchor="start">Memory (RAM)</text>
+<text x="56" y="179" font-size="14" font-weight="400" fill="#5b6472" text-anchor="start">The model: billions of small numbers.</text>
+<text x="56" y="199" font-size="14" font-weight="400" fill="#5b6472" text-anchor="start">4.6 GB for an 8B model at 4 bits each,</text>
+<text x="56" y="219" font-size="14" font-weight="400" fill="#5b6472" text-anchor="start">tens of GB for the large ones.</text>
+<rect x="64" y="232" width="38" height="30" rx="5" fill="#dbe7fd" stroke="#2563eb" stroke-width="1.2"/>
+<rect x="112" y="232" width="38" height="30" rx="5" fill="#dbe7fd" stroke="#2563eb" stroke-width="1.2"/>
+<rect x="160" y="232" width="38" height="30" rx="5" fill="#dbe7fd" stroke="#2563eb" stroke-width="1.2"/>
+<rect x="208" y="232" width="38" height="30" rx="5" fill="#dbe7fd" stroke="#2563eb" stroke-width="1.2"/>
+<rect x="256" y="232" width="38" height="30" rx="5" fill="#dbe7fd" stroke="#2563eb" stroke-width="1.2"/>
+<rect x="304" y="232" width="38" height="30" rx="5" fill="#dbe7fd" stroke="#2563eb" stroke-width="1.2"/>
+<line x1="378" y1="205" x2="596" y2="205" stroke="#2563eb" stroke-width="14"/>
+<line x1="596" y1="205" x2="612" y2="205" stroke="#2563eb" stroke-width="3" marker-end="url(#a2563eb)"/>
+<text x="495" y="180" font-size="15" font-weight="700" fill="#2563eb" text-anchor="middle">memory channels</text>
+<text x="495" y="240" font-size="14" font-weight="600" fill="#2563eb" text-anchor="middle">113 to 131 GB per second</text>
+<text x="495" y="260" font-size="13" font-weight="400" fill="#5b6472" text-anchor="middle">measured on a 16-thread Xeon</text>
+<rect x="620" y="130" width="250" height="150" rx="10" fill="#f6f7f9" stroke="#d4d9e1" stroke-width="1.5"/>
+<text x="636" y="156" font-size="15" font-weight="700" fill="#d06a10" text-anchor="start">CPU cores</text>
+<text x="636" y="179" font-size="14" font-weight="400" fill="#5b6472" text-anchor="start">Multiply each weight by the</text>
+<text x="636" y="199" font-size="14" font-weight="400" fill="#5b6472" text-anchor="start">current activations, add up.</text>
+<text x="636" y="219" font-size="14" font-weight="400" fill="#5b6472" text-anchor="start">AVX-512 and the matrix unit.</text>
+<line x1="878" y1="205" x2="930" y2="205" stroke="#14181f" stroke-width="3" marker-end="url(#a14181f)"/>
+<rect x="938" y="130" width="222" height="150" rx="10" fill="#f6f7f9" stroke="#d4d9e1" stroke-width="1.5"/>
+<text x="954" y="156" font-size="15" font-weight="700" fill="#0d9467" text-anchor="start">One token</text>
+<text x="954" y="179" font-size="14" font-weight="400" fill="#5b6472" text-anchor="start">One pass over the</text>
+<text x="954" y="199" font-size="14" font-weight="400" fill="#5b6472" text-anchor="start">weights later, one</text>
+<text x="954" y="219" font-size="14" font-weight="400" fill="#5b6472" text-anchor="start">new word comes out.</text>
+<rect x="40" y="306" width="1120" height="62" rx="12" fill="#14181f"/>
+<text x="600" y="345" font-size="22" font-weight="700" fill="#ffffff" text-anchor="middle">tokens per second  ≤  memory speed  ÷  bytes read per token</text>
+<text x="40" y="404" font-size="16" font-weight="700" fill="#14181f" text-anchor="start">The same sum for four models we ran</text>
+<rect x="40" y="418" width="1120" height="34" rx="6" fill="#f6f7f9"/>
+<text x="52" y="441" font-size="13.5" font-weight="700" fill="#5b6472" text-anchor="start">model</text>
+<text x="442" y="441" font-size="13.5" font-weight="700" fill="#5b6472" text-anchor="start">bytes per token</text>
+<text x="622" y="441" font-size="13.5" font-weight="700" fill="#5b6472" text-anchor="start">memory speed</text>
+<text x="812" y="441" font-size="13.5" font-weight="700" fill="#5b6472" text-anchor="start">ceiling</text>
+<text x="972" y="441" font-size="13.5" font-weight="700" fill="#5b6472" text-anchor="start">measured</text>
+<text x="52" y="477" font-size="14.5" font-weight="500" fill="#14181f" text-anchor="start">DeepSeek-R1 distill 8B, every weight used</text>
+<text x="442" y="477" font-size="14.5" font-weight="400" fill="#14181f" text-anchor="start">4.6 GB</text>
+<text x="622" y="477" font-size="14.5" font-weight="400" fill="#14181f" text-anchor="start">113 GB/s</text>
+<text x="812" y="477" font-size="14.5" font-weight="400" fill="#14181f" text-anchor="start">24.5 per second</text>
+<text x="972" y="477" font-size="14.5" font-weight="700" fill="#0d9467" text-anchor="start">22.0</text>
+<line x1="40" y1="490" x2="1160" y2="490" stroke="#d4d9e1" stroke-width="1"/>
+<text x="52" y="515" font-size="14.5" font-weight="500" fill="#14181f" text-anchor="start">gpt-oss-120b, 4 of 128 experts per layer</text>
+<text x="442" y="515" font-size="14.5" font-weight="400" fill="#14181f" text-anchor="start">about 3.4 GB</text>
+<text x="622" y="515" font-size="14.5" font-weight="400" fill="#14181f" text-anchor="start">150 to 177 GB/s</text>
+<text x="812" y="515" font-size="14.5" font-weight="400" fill="#14181f" text-anchor="start">about 44 to 52</text>
+<text x="972" y="515" font-size="14.5" font-weight="700" fill="#0d9467" text-anchor="start">41.2</text>
+<line x1="40" y1="528" x2="1160" y2="528" stroke="#d4d9e1" stroke-width="1"/>
+<text x="52" y="553" font-size="14.5" font-weight="500" fill="#14181f" text-anchor="start">Gemma 4 31B, every weight used</text>
+<text x="442" y="553" font-size="14.5" font-weight="400" fill="#14181f" text-anchor="start">17.6 GB</text>
+<text x="622" y="553" font-size="14.5" font-weight="400" fill="#14181f" text-anchor="start">about 148 GB/s</text>
+<text x="812" y="553" font-size="14.5" font-weight="400" fill="#14181f" text-anchor="start">about 8.4</text>
+<text x="972" y="553" font-size="14.5" font-weight="700" fill="#0d9467" text-anchor="start">7.7</text>
+<line x1="40" y1="566" x2="1160" y2="566" stroke="#d4d9e1" stroke-width="1"/>
+<text x="52" y="591" font-size="14.5" font-weight="500" fill="#14181f" text-anchor="start">Beam, 501B (23B used per token), 176 cores</text>
+<text x="442" y="591" font-size="14.5" font-weight="400" fill="#14181f" text-anchor="start">15.7 GB</text>
+<text x="622" y="591" font-size="14.5" font-weight="400" fill="#14181f" text-anchor="start">457 GB/s</text>
+<text x="812" y="591" font-size="14.5" font-weight="400" fill="#14181f" text-anchor="start">about 29</text>
+<text x="972" y="591" font-size="14.5" font-weight="700" fill="#0d9467" text-anchor="start">21.2</text>
+<text x="40" y="618" font-size="13.5" font-weight="400" fill="#5b6472" text-anchor="start">Measured is one stream writing plain text, before any of the tricks that get several tokens out of one read.</text>
+</g>
+</svg>

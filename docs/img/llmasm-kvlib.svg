@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-label="Do the math for a long prompt once">
+<title>Do the math for a long prompt once</title>
+<defs><marker id="a14181f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#14181f"/></marker><marker id="a5b6472" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5b6472"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2563eb"/></marker><marker id="a0d9467" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0d9467"/></marker><marker id="ad06a10" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#d06a10"/></marker><marker id="a7445d6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7445d6"/></marker><marker id="ab42318" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b42318"/></marker></defs>
+<rect width="1200" height="560" rx="18" fill="#ffffff"/>
+<g font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" style="font-feature-settings:'calt' 0">
+<text x="40" y="58" font-size="28" font-weight="750" fill="#14181f" text-anchor="start">Do the math for a long prompt once</text>
+<text x="40" y="88" font-size="15" font-weight="400" fill="#5b6472" text-anchor="start">Agents send the same 20,000 tokens of instructions and tools in front of every task. The finished attention state can be kept.</text>
+<text x="40" y="140" font-size="15" font-weight="700" fill="#14181f" text-anchor="start">Without the library: two conversations take turns and overwrite each other</text>
+<rect x="40" y="154" width="200" height="40" rx="6" fill="#dbe7fd" stroke="#2563eb" stroke-width="1.2"/>
+<text x="140" y="179" font-size="12.5" font-weight="600" fill="#2563eb" text-anchor="middle">read 23,000 tokens: 50 s</text>
+<rect x="244" y="154" width="60" height="40" rx="6" fill="#e7f6f0" stroke="#0d9467" stroke-width="1.2"/>
+<text x="274" y="179" font-size="12" font-weight="600" fill="#0d9467" text-anchor="middle">answer</text>
+<rect x="320" y="154" width="200" height="40" rx="6" fill="#fff1e2" stroke="#d06a10" stroke-width="1.2"/>
+<text x="420" y="179" font-size="12.5" font-weight="600" fill="#d06a10" text-anchor="middle">read 23,000 tokens: 50 s</text>
+<rect x="524" y="154" width="60" height="40" rx="6" fill="#e7f6f0" stroke="#0d9467" stroke-width="1.2"/>
+<text x="554" y="179" font-size="12" font-weight="600" fill="#0d9467" text-anchor="middle">answer</text>
+<rect x="600" y="154" width="200" height="40" rx="6" fill="#dbe7fd" stroke="#2563eb" stroke-width="1.2"/>
+<text x="700" y="179" font-size="12.5" font-weight="600" fill="#2563eb" text-anchor="middle">read 23,000 tokens: 50 s</text>
+<rect x="804" y="154" width="60" height="40" rx="6" fill="#e7f6f0" stroke="#0d9467" stroke-width="1.2"/>
+<text x="834" y="179" font-size="12" font-weight="600" fill="#0d9467" text-anchor="middle">answer</text>
+<rect x="880" y="154" width="200" height="40" rx="6" fill="#fff1e2" stroke="#d06a10" stroke-width="1.2"/>
+<text x="980" y="179" font-size="12.5" font-weight="600" fill="#d06a10" text-anchor="middle">read 23,000 tokens: 50 s</text>
+<rect x="1084" y="154" width="60" height="40" rx="6" fill="#e7f6f0" stroke="#0d9467" stroke-width="1.2"/>
+<text x="1114" y="179" font-size="12" font-weight="600" fill="#0d9467" text-anchor="middle">answer</text>
+<text x="40" y="244" font-size="15" font-weight="700" fill="#14181f" text-anchor="start">With the library: the state of each prefix is saved once and put back</text>
+<rect x="40" y="258" width="200" height="40" rx="6" fill="#dbe7fd" stroke="#2563eb" stroke-width="1.2"/>
+<text x="140" y="283" font-size="12.5" font-weight="600" fill="#2563eb" text-anchor="middle">read once, save</text>
+<rect x="244" y="258" width="60" height="40" rx="6" fill="#e7f6f0" stroke="#0d9467" stroke-width="1.2"/>
+<text x="274" y="283" font-size="12" font-weight="600" fill="#0d9467" text-anchor="middle">answer</text>
+<rect x="320" y="258" width="200" height="40" rx="6" fill="#fff1e2" stroke="#d06a10" stroke-width="1.2"/>
+<text x="420" y="283" font-size="12.5" font-weight="600" fill="#d06a10" text-anchor="middle">read once, save</text>
+<rect x="524" y="258" width="60" height="40" rx="6" fill="#e7f6f0" stroke="#0d9467" stroke-width="1.2"/>
+<text x="554" y="283" font-size="12" font-weight="600" fill="#0d9467" text-anchor="middle">answer</text>
+<rect x="600" y="258" width="46" height="40" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<text x="623" y="283" font-size="11.5" font-weight="700" fill="#2563eb" text-anchor="middle">0.2 s</text>
+<rect x="650" y="258" width="60" height="40" rx="6" fill="#e7f6f0" stroke="#0d9467" stroke-width="1.2"/>
+<text x="680" y="283" font-size="12" font-weight="600" fill="#0d9467" text-anchor="middle">answer</text>
+<rect x="724" y="258" width="46" height="40" rx="6" fill="#ffffff" stroke="#d06a10" stroke-width="2"/>
+<text x="747" y="283" font-size="11.5" font-weight="700" fill="#d06a10" text-anchor="middle">0.2 s</text>
+<rect x="774" y="258" width="60" height="40" rx="6" fill="#e7f6f0" stroke="#0d9467" stroke-width="1.2"/>
+<text x="804" y="283" font-size="12" font-weight="600" fill="#0d9467" text-anchor="middle">answer</text>
+<rect x="848" y="258" width="46" height="40" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<text x="871" y="283" font-size="11.5" font-weight="700" fill="#2563eb" text-anchor="middle">0.2 s</text>
+<rect x="898" y="258" width="60" height="40" rx="6" fill="#e7f6f0" stroke="#0d9467" stroke-width="1.2"/>
+<text x="928" y="283" font-size="12" font-weight="600" fill="#0d9467" text-anchor="middle">answer</text>
+<rect x="972" y="258" width="46" height="40" rx="6" fill="#ffffff" stroke="#d06a10" stroke-width="2"/>
+<text x="995" y="283" font-size="11.5" font-weight="700" fill="#d06a10" text-anchor="middle">0.2 s</text>
+<rect x="1022" y="258" width="60" height="40" rx="6" fill="#e7f6f0" stroke="#0d9467" stroke-width="1.2"/>
+<text x="1052" y="283" font-size="12" font-weight="600" fill="#0d9467" text-anchor="middle">answer</text>
+<text x="40" y="326" font-size="13.5" font-weight="400" fill="#5b6472" text-anchor="start">A snapshot is about 29 KB per position plus 0.21 GB; a 16,000-token prefix is about 0.7 GB and goes back in 0.1 to 0.3 seconds.</text>
+<text x="40" y="372" font-size="15" font-weight="700" fill="#14181f" text-anchor="start">Time spent reading prompts over 9 repeat requests of two alternating agents (seconds)</text>
+<text x="278" y="405.68" font-size="14" font-weight="500" fill="#14181f" text-anchor="end">read everything again</text>
+<rect x="290" y="388" width="720" height="26" rx="5" fill="#f6f7f9"/>
+<rect x="290" y="388" width="701.1" height="26" rx="5" fill="#5b6472"/>
+<text x="1001.1" y="405.68" font-size="14.5" font-weight="700" fill="#5b6472" text-anchor="start">389.5 s</text>
+<text x="278" y="443.68" font-size="14" font-weight="500" fill="#14181f" text-anchor="end">with the KV library</text>
+<rect x="290" y="426" width="720" height="26" rx="5" fill="#f6f7f9"/>
+<rect x="290" y="426" width="135.54" height="26" rx="5" fill="#0d9467"/>
+<text x="435.53999999999996" y="443.68" font-size="14.5" font-weight="700" fill="#0d9467" text-anchor="start">75.3 s</text>
+<text x="40" y="482" font-size="13.5" font-weight="400" fill="#14181f" text-anchor="start">The catch we hit: restoring at an arbitrary position changed the last bits of the arithmetic and, within the first hundred tokens, the text.</text>
+<text x="40" y="502" font-size="13.5" font-weight="400" fill="#14181f" text-anchor="start">Snapshots are taken and continued only at multiples of 512 tokens, so a restored prompt is batched exactly like a fresh read.</text>
+</g>
+</svg>

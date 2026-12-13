@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660" role="img" aria-label="Guess several tokens, check them in one read">
+<title>Guess several tokens, check them in one read</title>
+<defs><marker id="a14181f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#14181f"/></marker><marker id="a5b6472" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5b6472"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2563eb"/></marker><marker id="a0d9467" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0d9467"/></marker><marker id="ad06a10" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#d06a10"/></marker><marker id="a7445d6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7445d6"/></marker><marker id="ab42318" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b42318"/></marker></defs>
+<rect width="1200" height="660" rx="18" fill="#ffffff"/>
+<g font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" style="font-feature-settings:'calt' 0">
+<text x="40" y="58" font-size="28" font-weight="750" fill="#14181f" text-anchor="start">Guess several tokens, check them in one read</text>
+<text x="40" y="88" font-size="15" font-weight="400" fill="#5b6472" text-anchor="start">A small draft model proposes the next few tokens. The big model checks them all in a single pass over its weights.</text>
+<rect x="40" y="130" width="1120" height="96" rx="10" fill="#f5f0ff" stroke="#7445d6" stroke-width="1.5"/>
+<text x="56" y="156" font-size="14.5" font-weight="700" fill="#7445d6" text-anchor="start">Draft model (small and fast): about 6 ms per guess</text>
+<rect x="56" y="172" width="124" height="38" rx="8" fill="#ffffff" stroke="#7445d6" stroke-width="1.5"/>
+<text x="118" y="197" font-size="14.5" font-weight="600" fill="#7445d6" text-anchor="middle">The</text>
+<rect x="192" y="172" width="124" height="38" rx="8" fill="#ffffff" stroke="#7445d6" stroke-width="1.5"/>
+<text x="254" y="197" font-size="14.5" font-weight="600" fill="#7445d6" text-anchor="middle">capital</text>
+<rect x="328" y="172" width="124" height="38" rx="8" fill="#ffffff" stroke="#7445d6" stroke-width="1.5"/>
+<text x="390" y="197" font-size="14.5" font-weight="600" fill="#7445d6" text-anchor="middle">of</text>
+<rect x="464" y="172" width="124" height="38" rx="8" fill="#ffffff" stroke="#7445d6" stroke-width="1.5"/>
+<text x="526" y="197" font-size="14.5" font-weight="600" fill="#7445d6" text-anchor="middle">Italy</text>
+<rect x="600" y="172" width="124" height="38" rx="8" fill="#ffffff" stroke="#7445d6" stroke-width="1.5"/>
+<text x="662" y="197" font-size="14.5" font-weight="600" fill="#7445d6" text-anchor="middle">is</text>
+<rect x="736" y="172" width="124" height="38" rx="8" fill="#ffffff" stroke="#7445d6" stroke-width="1.5"/>
+<text x="798" y="197" font-size="14.5" font-weight="600" fill="#7445d6" text-anchor="middle">Rome</text>
+<rect x="872" y="172" width="124" height="38" rx="8" fill="#ffffff" stroke="#7445d6" stroke-width="1.5"/>
+<text x="934" y="197" font-size="14.5" font-weight="600" fill="#7445d6" text-anchor="middle">.</text>
+<rect x="1008" y="172" width="124" height="38" rx="8" fill="#ffffff" stroke="#7445d6" stroke-width="1.5"/>
+<text x="1070" y="197" font-size="14.5" font-weight="600" fill="#7445d6" text-anchor="middle">The</text>
+<line x1="600" y1="230" x2="600" y2="258" stroke="#14181f" stroke-width="2" marker-end="url(#a14181f)"/>
+<rect x="40" y="262" width="1120" height="96" rx="10" fill="#eef4ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="56" y="288" font-size="14.5" font-weight="700" fill="#2563eb" text-anchor="start">Big model: one pass over all its weights checks every guess at once (about 164 ms + 4 ms per extra token)</text>
+<rect x="56" y="304" width="124" height="38" rx="8" fill="#e7f6f0" stroke="#0d9467" stroke-width="1.5"/>
+<text x="118" y="329" font-size="14.5" font-weight="600" fill="#0d9467" text-anchor="middle">The  ✓</text>
+<rect x="192" y="304" width="124" height="38" rx="8" fill="#e7f6f0" stroke="#0d9467" stroke-width="1.5"/>
+<text x="254" y="329" font-size="14.5" font-weight="600" fill="#0d9467" text-anchor="middle">capital  ✓</text>
+<rect x="328" y="304" width="124" height="38" rx="8" fill="#e7f6f0" stroke="#0d9467" stroke-width="1.5"/>
+<text x="390" y="329" font-size="14.5" font-weight="600" fill="#0d9467" text-anchor="middle">of  ✓</text>
+<rect x="464" y="304" width="124" height="38" rx="8" fill="#e7f6f0" stroke="#0d9467" stroke-width="1.5"/>
+<text x="526" y="329" font-size="14.5" font-weight="600" fill="#0d9467" text-anchor="middle">Italy  ✓</text>
+<rect x="600" y="304" width="124" height="38" rx="8" fill="#e7f6f0" stroke="#0d9467" stroke-width="1.5"/>
+<text x="662" y="329" font-size="14.5" font-weight="600" fill="#0d9467" text-anchor="middle">is  ✓</text>
+<rect x="736" y="304" width="124" height="38" rx="8" fill="#f6f7f9" stroke="#5b6472" stroke-width="1.5"/>
+<text x="798" y="329" font-size="14.5" font-weight="600" fill="#b42318" text-anchor="middle">Paris</text>
+<rect x="872" y="304" width="124" height="38" rx="8" fill="#f6f7f9" stroke="#5b6472" stroke-width="1.5"/>
+<text x="934" y="329" font-size="14.5" font-weight="600" fill="#5b6472" text-anchor="middle">—</text>
+<rect x="1008" y="304" width="124" height="38" rx="8" fill="#f6f7f9" stroke="#5b6472" stroke-width="1.5"/>
+<text x="1070" y="329" font-size="14.5" font-weight="600" fill="#5b6472" text-anchor="middle">—</text>
+<text x="40" y="386" font-size="14" font-weight="400" fill="#14181f" text-anchor="start">The first guesses that match what the big model would have written are kept, plus the big model’s own next token where they part.</text>
+<text x="40" y="407" font-size="14" font-weight="600" fill="#14181f" text-anchor="start">Nothing is approximated: the text is exactly what the big model writes alone. Only the number of weight reads changes.</text>
+<text x="40" y="448" font-size="15" font-weight="700" fill="#14181f" text-anchor="start">Gemma 4 31B writing, tokens per second (16 cores, no GPU)</text>
+<text x="358" y="478.96" font-size="14" font-weight="500" fill="#14181f" text-anchor="end">one token per read</text>
+<rect x="370" y="464" width="640" height="22" rx="5" fill="#f6f7f9"/>
+<rect x="370" y="464" width="70.4" height="22" rx="5" fill="#5b6472"/>
+<text x="450.4" y="478.96" font-size="14.5" font-weight="700" fill="#5b6472" text-anchor="start">7.7</text>
+<text x="358" y="509.96" font-size="14" font-weight="500" fill="#14181f" text-anchor="end">draft model, up to 4 guesses</text>
+<rect x="370" y="495" width="640" height="22" rx="5" fill="#f6f7f9"/>
+<rect x="370" y="495" width="164.57142857142858" height="22" rx="5" fill="#7445d6"/>
+<text x="544.5714285714286" y="509.96" font-size="14.5" font-weight="700" fill="#7445d6" text-anchor="start">18.0   (3.35 tokens per read)</text>
+<text x="358" y="540.96" font-size="14" font-weight="500" fill="#14181f" text-anchor="end">draft model, up to 8 guesses</text>
+<rect x="370" y="526" width="640" height="22" rx="5" fill="#f6f7f9"/>
+<rect x="370" y="526" width="210.28571428571428" height="22" rx="5" fill="#7445d6"/>
+<text x="590.2857142857142" y="540.96" font-size="14.5" font-weight="700" fill="#7445d6" text-anchor="start">20.9 to 23.0</text>
+<text x="358" y="571.96" font-size="14" font-weight="500" fill="#14181f" text-anchor="end">rewriting a file: copied guesses off</text>
+<rect x="370" y="557" width="640" height="22" rx="5" fill="#f6f7f9"/>
+<rect x="370" y="557" width="321.8285714285714" height="22" rx="5" fill="#5b6472"/>
+<text x="701.8285714285714" y="571.96" font-size="14.5" font-weight="700" fill="#5b6472" text-anchor="start">35.2</text>
+<text x="358" y="602.96" font-size="14" font-weight="500" fill="#14181f" text-anchor="end">rewriting a file: copied guesses on</text>
+<rect x="370" y="588" width="640" height="22" rx="5" fill="#f6f7f9"/>
+<rect x="370" y="588" width="574.1714285714286" height="22" rx="5" fill="#0d9467"/>
+<text x="954.1714285714286" y="602.96" font-size="14.5" font-weight="700" fill="#0d9467" text-anchor="start">62.8</text>
+<text x="40" y="635" font-size="13.5" font-weight="400" fill="#5b6472" text-anchor="start">Copied guesses: when the model is repeating text it has already seen, the guesses come from that text for free. Same output in every case.</text>
+</g>
+</svg>

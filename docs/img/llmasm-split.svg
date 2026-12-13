@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-label="One model across eight small machines">
+<title>One model across eight small machines</title>
+<defs><marker id="a14181f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#14181f"/></marker><marker id="a5b6472" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5b6472"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2563eb"/></marker><marker id="a0d9467" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0d9467"/></marker><marker id="ad06a10" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#d06a10"/></marker><marker id="a7445d6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7445d6"/></marker><marker id="ab42318" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b42318"/></marker></defs>
+<rect width="1200" height="520" rx="18" fill="#ffffff"/>
+<g font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" style="font-feature-settings:'calt' 0">
+<text x="40" y="58" font-size="28" font-weight="750" fill="#14181f" text-anchor="start">One model across eight small machines</text>
+<text x="40" y="88" font-size="15" font-weight="400" fill="#5b6472" text-anchor="start">Gemma 4 31B needs 17.6 GB read per token. Eight 4-CPU Spot VMs each read an eighth of it at the same moment.</text>
+<rect x="40" y="130" width="126" height="84" rx="10" fill="#ffffff" stroke="#0d9467" stroke-width="2"/>
+<text x="103" y="156" font-size="14" font-weight="700" fill="#0d9467" text-anchor="middle">VM 0</text>
+<text x="103" y="177" font-size="12" font-weight="400" fill="#5b6472" text-anchor="middle">4 CPUs, 15 GB</text>
+<text x="103" y="197" font-size="12" font-weight="400" fill="#14181f" text-anchor="middle">1/8 of each layer</text>
+<rect x="182" y="130" width="126" height="84" rx="10" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="245" y="156" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">VM 1</text>
+<text x="245" y="177" font-size="12" font-weight="400" fill="#5b6472" text-anchor="middle">4 CPUs, 15 GB</text>
+<text x="245" y="197" font-size="12" font-weight="400" fill="#14181f" text-anchor="middle">1/8 of each layer</text>
+<rect x="324" y="130" width="126" height="84" rx="10" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="387" y="156" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">VM 2</text>
+<text x="387" y="177" font-size="12" font-weight="400" fill="#5b6472" text-anchor="middle">4 CPUs, 15 GB</text>
+<text x="387" y="197" font-size="12" font-weight="400" fill="#14181f" text-anchor="middle">1/8 of each layer</text>
+<rect x="466" y="130" width="126" height="84" rx="10" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="529" y="156" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">VM 3</text>
+<text x="529" y="177" font-size="12" font-weight="400" fill="#5b6472" text-anchor="middle">4 CPUs, 15 GB</text>
+<text x="529" y="197" font-size="12" font-weight="400" fill="#14181f" text-anchor="middle">1/8 of each layer</text>
+<rect x="608" y="130" width="126" height="84" rx="10" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="671" y="156" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">VM 4</text>
+<text x="671" y="177" font-size="12" font-weight="400" fill="#5b6472" text-anchor="middle">4 CPUs, 15 GB</text>
+<text x="671" y="197" font-size="12" font-weight="400" fill="#14181f" text-anchor="middle">1/8 of each layer</text>
+<rect x="750" y="130" width="126" height="84" rx="10" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="813" y="156" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">VM 5</text>
+<text x="813" y="177" font-size="12" font-weight="400" fill="#5b6472" text-anchor="middle">4 CPUs, 15 GB</text>
+<text x="813" y="197" font-size="12" font-weight="400" fill="#14181f" text-anchor="middle">1/8 of each layer</text>
+<rect x="892" y="130" width="126" height="84" rx="10" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="955" y="156" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">VM 6</text>
+<text x="955" y="177" font-size="12" font-weight="400" fill="#5b6472" text-anchor="middle">4 CPUs, 15 GB</text>
+<text x="955" y="197" font-size="12" font-weight="400" fill="#14181f" text-anchor="middle">1/8 of each layer</text>
+<rect x="1034" y="130" width="126" height="84" rx="10" fill="#ffffff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="1097" y="156" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">VM 7</text>
+<text x="1097" y="177" font-size="12" font-weight="400" fill="#5b6472" text-anchor="middle">4 CPUs, 15 GB</text>
+<text x="1097" y="197" font-size="12" font-weight="400" fill="#14181f" text-anchor="middle">1/8 of each layer</text>
+<line x1="103" y1="216" x2="103" y2="244" stroke="#0d9467" stroke-width="2"/>
+<line x1="103" y1="244" x2="1097" y2="244" stroke="#5b6472" stroke-width="2"/>
+<line x1="245" y1="216" x2="245" y2="244" stroke="#5b6472" stroke-width="2"/>
+<line x1="387" y1="216" x2="387" y2="244" stroke="#5b6472" stroke-width="2"/>
+<line x1="529" y1="216" x2="529" y2="244" stroke="#5b6472" stroke-width="2"/>
+<line x1="671" y1="216" x2="671" y2="244" stroke="#5b6472" stroke-width="2"/>
+<line x1="813" y1="216" x2="813" y2="244" stroke="#5b6472" stroke-width="2"/>
+<line x1="955" y1="216" x2="955" y2="244" stroke="#5b6472" stroke-width="2"/>
+<line x1="1097" y1="216" x2="1097" y2="244" stroke="#5b6472" stroke-width="2"/>
+<text x="600" y="268" font-size="13.5" font-weight="400" fill="#14181f" text-anchor="middle">about 120 exchanges per token over the private network, 238 microseconds each: 29 ms of waiting, 62 ms of computing</text>
+<text x="40" y="312" font-size="15" font-weight="700" fill="#14181f" text-anchor="start">Gemma 4 31B writing one token at a time, no draft model (tokens per second)</text>
+<text x="358" y="344.32" font-size="14" font-weight="500" fill="#14181f" text-anchor="end">one 4-CPU machine</text>
+<rect x="370" y="328" width="640" height="24" rx="5" fill="#f6f7f9"/>
+<rect x="370" y="328" width="31.78666666666667" height="24" rx="5" fill="#5b6472"/>
+<text x="411.7866666666667" y="344.32" font-size="14.5" font-weight="700" fill="#5b6472" text-anchor="start">1.49</text>
+<text x="358" y="378.32" font-size="14" font-weight="500" fill="#14181f" text-anchor="end">one 32-CPU machine</text>
+<rect x="370" y="362" width="640" height="24" rx="5" fill="#f6f7f9"/>
+<rect x="370" y="362" width="163.84" height="24" rx="5" fill="#2563eb"/>
+<text x="543.84" y="378.32" font-size="14.5" font-weight="700" fill="#2563eb" text-anchor="start">7.68</text>
+<text x="358" y="412.32" font-size="14" font-weight="500" fill="#14181f" text-anchor="end">eight 4-CPU machines</text>
+<rect x="370" y="396" width="640" height="24" rx="5" fill="#f6f7f9"/>
+<rect x="370" y="396" width="221.65333333333334" height="24" rx="5" fill="#0d9467"/>
+<text x="601.6533333333333" y="412.32" font-size="14.5" font-weight="700" fill="#0d9467" text-anchor="start">10.39</text>
+<text x="358" y="446.32" font-size="14" font-weight="500" fill="#14181f" text-anchor="end">for scale: one TPU v6e-4 accelerator VM</text>
+<rect x="370" y="430" width="640" height="24" rx="5" fill="#f6f7f9"/>
+<rect x="370" y="430" width="593.0666666666667" height="24" rx="5" fill="#d06a10"/>
+<text x="973.0666666666667" y="446.32" font-size="14.5" font-weight="700" fill="#d06a10" text-anchor="start">27.8</text>
+<text x="40" y="482" font-size="13.5" font-weight="400" fill="#5b6472" text-anchor="start">Same tokens as the single-machine check. Eight memory buses beat one: the small machines together read faster than the big one.</text>
+</g>
+</svg>

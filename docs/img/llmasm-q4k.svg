@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-label="Kernel 1: 4-bit weights straight from the file">
+<title>Kernel 1: 4-bit weights straight from the file</title>
+<defs><marker id="a14181f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#14181f"/></marker><marker id="a5b6472" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5b6472"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2563eb"/></marker><marker id="a0d9467" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0d9467"/></marker><marker id="ad06a10" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#d06a10"/></marker><marker id="a7445d6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7445d6"/></marker><marker id="ab42318" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b42318"/></marker></defs>
+<rect width="1200" height="600" rx="18" fill="#ffffff"/>
+<g font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" style="font-feature-settings:'calt' 0">
+<text x="40" y="58" font-size="28" font-weight="750" fill="#14181f" text-anchor="start">Kernel 1: 4-bit weights straight from the file</text>
+<text x="40" y="88" font-size="15" font-weight="400" fill="#5b6472" text-anchor="start">The weight file stores 256 weights in 144 bytes. The kernel reads those blocks as they are: no unpacking, no second copy.</text>
+<text x="40" y="140" font-size="15" font-weight="700" fill="#14181f" text-anchor="start">One block of 256 weights (144 bytes)</text>
+<rect x="40" y="152" width="250" height="46" rx="8" fill="#dbe7fd" stroke="#2563eb" stroke-width="1.5"/>
+<text x="165" y="181" font-size="13" font-weight="600" fill="#2563eb" text-anchor="middle">256 four-bit codes (128 bytes)</text>
+<rect x="296" y="152" width="130" height="46" rx="8" fill="#e7f6f0" stroke="#0d9467" stroke-width="1.5"/>
+<text x="361" y="181" font-size="13" font-weight="600" fill="#0d9467" text-anchor="middle">16 six-bit scales</text>
+<rect x="432" y="152" width="60" height="46" rx="8" fill="#f6f7f9" stroke="#d4d9e1" stroke-width="1.5"/>
+<text x="462" y="181" font-size="12" font-weight="600" fill="#5b6472" text-anchor="middle">2 floats</text>
+<rect x="40" y="232" width="262" height="92" rx="10" fill="#ffffff" stroke="#d4d9e1" stroke-width="1.5"/>
+<rect x="54" y="248" width="30" height="30" rx="15" fill="#14181f"/>
+<text x="69" y="269" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="94" y="269" font-size="14.5" font-weight="700" fill="#14181f" text-anchor="start">Split bytes into 4-bit codes</text>
+<text x="56" y="304" font-size="12.5" font-weight="400" fill="#5b6472" text-anchor="start">two masks, no table</text>
+<line x1="304" y1="278" x2="324" y2="278" stroke="#14181f" stroke-width="2" marker-end="url(#a14181f)"/>
+<rect x="326" y="232" width="262" height="92" rx="10" fill="#ffffff" stroke="#d4d9e1" stroke-width="1.5"/>
+<rect x="340" y="248" width="30" height="30" rx="15" fill="#14181f"/>
+<text x="355" y="269" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="380" y="269" font-size="14.5" font-weight="700" fill="#14181f" text-anchor="start">Codes × activations</text>
+<text x="342" y="304" font-size="12.5" font-weight="400" fill="#5b6472" text-anchor="start">vpmaddubsw: 64 at a time, integers</text>
+<line x1="590" y1="278" x2="610" y2="278" stroke="#14181f" stroke-width="2" marker-end="url(#a14181f)"/>
+<rect x="612" y="232" width="262" height="92" rx="10" fill="#ffffff" stroke="#d4d9e1" stroke-width="1.5"/>
+<rect x="626" y="248" width="30" height="30" rx="15" fill="#14181f"/>
+<text x="641" y="269" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="666" y="269" font-size="14.5" font-weight="700" fill="#14181f" text-anchor="start">× the 6-bit scales</text>
+<text x="628" y="304" font-size="12.5" font-weight="400" fill="#5b6472" text-anchor="start">vpmaddwd, scales spread by one vpermb</text>
+<line x1="876" y1="278" x2="896" y2="278" stroke="#14181f" stroke-width="2" marker-end="url(#a14181f)"/>
+<rect x="898" y="232" width="262" height="92" rx="10" fill="#ffffff" stroke="#d4d9e1" stroke-width="1.5"/>
+<rect x="912" y="248" width="30" height="30" rx="15" fill="#14181f"/>
+<text x="927" y="269" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="952" y="269" font-size="14.5" font-weight="700" fill="#14181f" text-anchor="start">One convert to float</text>
+<text x="914" y="304" font-size="12.5" font-weight="400" fill="#5b6472" text-anchor="start">once per 256 weights, then one FMA</text>
+<rect x="40" y="350" width="1120" height="60" rx="10" fill="#eef4ff" stroke="#2563eb" stroke-width="1.5"/>
+<text x="56" y="376" font-size="14.5" font-weight="700" fill="#2563eb" text-anchor="start">Three prefetcht0 instructions per block ask for the weights 2 KB ahead.</text>
+<text x="56" y="397" font-size="13.5" font-weight="400" fill="#14181f" text-anchor="start">The processor can only keep about 18 cache lines in flight behind a busy loop; asking early keeps memory, not the loop, as the limit.</text>
+<text x="40" y="446" font-size="15" font-weight="700" fill="#14181f" text-anchor="start">All 192 four-bit matrices of the 8B model, 3.36 GB, read once per token (GB per second)</text>
+<text x="328" y="478.32" font-size="14" font-weight="500" fill="#14181f" text-anchor="end">same kernel, no prefetch</text>
+<rect x="340" y="462" width="670" height="24" rx="5" fill="#f6f7f9"/>
+<rect x="340" y="462" width="421.9465648854962" height="24" rx="5" fill="#5b6472"/>
+<text x="771.9465648854962" y="478.32" font-size="14.5" font-weight="700" fill="#5b6472" text-anchor="start">82.5</text>
+<text x="328" y="512.32" font-size="14" font-weight="500" fill="#14181f" text-anchor="end">with prefetch 2 KB ahead</text>
+<rect x="340" y="496" width="670" height="24" rx="5" fill="#f6f7f9"/>
+<rect x="340" y="496" width="584.587786259542" height="24" rx="5" fill="#0d9467"/>
+<text x="934.587786259542" y="512.32" font-size="14.5" font-weight="700" fill="#0d9467" text-anchor="start">114.3  =  29.4 ms per token</text>
+<text x="328" y="546.32" font-size="14" font-weight="500" fill="#14181f" text-anchor="end">the memory itself (read-only probe)</text>
+<rect x="340" y="530" width="670" height="24" rx="5" fill="#f6f7f9"/>
+<rect x="340" y="530" width="639.3129770992366" height="24" rx="5" fill="#2563eb"/>
+<text x="989.3129770992366" y="546.32" font-size="14.5" font-weight="700" fill="#2563eb" text-anchor="start">125</text>
+<text x="40" y="582" font-size="13.5" font-weight="400" fill="#5b6472" text-anchor="start">Checked against double-precision arithmetic on every row: relative error 3e-7.</text>
+</g>
+</svg>

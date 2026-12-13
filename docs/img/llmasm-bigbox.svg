@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660" role="img" aria-label="Half a trillion parameters on CPUs: keep every byte on its own side">
+<title>Half a trillion parameters on CPUs: keep every byte on its own side</title>
+<defs><marker id="a14181f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#14181f"/></marker><marker id="a5b6472" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5b6472"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2563eb"/></marker><marker id="a0d9467" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0d9467"/></marker><marker id="ad06a10" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#d06a10"/></marker><marker id="a7445d6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7445d6"/></marker><marker id="ab42318" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b42318"/></marker></defs>
+<rect width="1200" height="660" rx="18" fill="#ffffff"/>
+<g font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" style="font-feature-settings:'calt' 0">
+<text x="40" y="58" font-size="28" font-weight="750" fill="#14181f" text-anchor="start">Half a trillion parameters on CPUs: keep every byte on its own side</text>
+<text x="40" y="88" font-size="15" font-weight="400" fill="#5b6472" text-anchor="start">A 176-thread cloud machine has four memory nodes. A thread that reads weights from another node’s memory waits for them.</text>
+<rect x="40" y="130" width="540" height="230" rx="12" fill="#ffffff" stroke="#d4d9e1" stroke-width="1.5"/>
+<text x="56" y="156" font-size="15" font-weight="700" fill="#14181f" text-anchor="start">Memory spread evenly (the default)</text>
+<text x="56" y="176" font-size="13" font-weight="400" fill="#5b6472" text-anchor="start">every thread pulls weights from all four nodes</text>
+<rect x="62" y="196" width="112" height="44" rx="6" fill="#dbe7fd" stroke="#2563eb" stroke-width="1.2"/>
+<text x="118" y="223" font-size="12.5" font-weight="600" fill="#2563eb" text-anchor="middle">RAM node 0</text>
+<rect x="62" y="296" width="112" height="44" rx="6" fill="#fff1e2" stroke="#d06a10" stroke-width="1.2"/>
+<text x="118" y="323" font-size="12.5" font-weight="600" fill="#d06a10" text-anchor="middle">22 cores</text>
+<line x1="118" y1="242" x2="92" y2="292" stroke="#5b6472" stroke-width="1.2"/>
+<line x1="246" y1="242" x2="109" y2="292" stroke="#5b6472" stroke-width="1.2"/>
+<line x1="374" y1="242" x2="126" y2="292" stroke="#5b6472" stroke-width="1.2"/>
+<line x1="502" y1="242" x2="143" y2="292" stroke="#5b6472" stroke-width="1.2"/>
+<rect x="190" y="196" width="112" height="44" rx="6" fill="#dbe7fd" stroke="#2563eb" stroke-width="1.2"/>
+<text x="246" y="223" font-size="12.5" font-weight="600" fill="#2563eb" text-anchor="middle">RAM node 1</text>
+<rect x="190" y="296" width="112" height="44" rx="6" fill="#fff1e2" stroke="#d06a10" stroke-width="1.2"/>
+<text x="246" y="323" font-size="12.5" font-weight="600" fill="#d06a10" text-anchor="middle">22 cores</text>
+<line x1="118" y1="242" x2="220" y2="292" stroke="#5b6472" stroke-width="1.2"/>
+<line x1="246" y1="242" x2="237" y2="292" stroke="#5b6472" stroke-width="1.2"/>
+<line x1="374" y1="242" x2="254" y2="292" stroke="#5b6472" stroke-width="1.2"/>
+<line x1="502" y1="242" x2="271" y2="292" stroke="#5b6472" stroke-width="1.2"/>
+<rect x="318" y="196" width="112" height="44" rx="6" fill="#dbe7fd" stroke="#2563eb" stroke-width="1.2"/>
+<text x="374" y="223" font-size="12.5" font-weight="600" fill="#2563eb" text-anchor="middle">RAM node 2</text>
+<rect x="318" y="296" width="112" height="44" rx="6" fill="#fff1e2" stroke="#d06a10" stroke-width="1.2"/>
+<text x="374" y="323" font-size="12.5" font-weight="600" fill="#d06a10" text-anchor="middle">22 cores</text>
+<line x1="118" y1="242" x2="348" y2="292" stroke="#5b6472" stroke-width="1.2"/>
+<line x1="246" y1="242" x2="365" y2="292" stroke="#5b6472" stroke-width="1.2"/>
+<line x1="374" y1="242" x2="382" y2="292" stroke="#5b6472" stroke-width="1.2"/>
+<line x1="502" y1="242" x2="399" y2="292" stroke="#5b6472" stroke-width="1.2"/>
+<rect x="446" y="196" width="112" height="44" rx="6" fill="#dbe7fd" stroke="#2563eb" stroke-width="1.2"/>
+<text x="502" y="223" font-size="12.5" font-weight="600" fill="#2563eb" text-anchor="middle">RAM node 3</text>
+<rect x="446" y="296" width="112" height="44" rx="6" fill="#fff1e2" stroke="#d06a10" stroke-width="1.2"/>
+<text x="502" y="323" font-size="12.5" font-weight="600" fill="#d06a10" text-anchor="middle">22 cores</text>
+<line x1="118" y1="242" x2="476" y2="292" stroke="#5b6472" stroke-width="1.2"/>
+<line x1="246" y1="242" x2="493" y2="292" stroke="#5b6472" stroke-width="1.2"/>
+<line x1="374" y1="242" x2="510" y2="292" stroke="#5b6472" stroke-width="1.2"/>
+<line x1="502" y1="242" x2="527" y2="292" stroke="#5b6472" stroke-width="1.2"/>
+<rect x="620" y="130" width="540" height="230" rx="12" fill="#ffffff" stroke="#0d9467" stroke-width="2"/>
+<text x="636" y="156" font-size="15" font-weight="700" fill="#0d9467" text-anchor="start">Each matrix split by rows, one part per node</text>
+<text x="636" y="176" font-size="13" font-weight="400" fill="#5b6472" text-anchor="start">threads pinned to their node, reading only local memory</text>
+<rect x="642" y="196" width="112" height="44" rx="6" fill="#dbe7fd" stroke="#2563eb" stroke-width="1.2"/>
+<text x="698" y="223" font-size="12.5" font-weight="600" fill="#2563eb" text-anchor="middle">RAM node 0</text>
+<rect x="642" y="296" width="112" height="44" rx="6" fill="#fff1e2" stroke="#d06a10" stroke-width="1.2"/>
+<text x="698" y="323" font-size="12.5" font-weight="600" fill="#d06a10" text-anchor="middle">22 cores</text>
+<line x1="698" y1="242" x2="698" y2="292" stroke="#0d9467" stroke-width="3" marker-end="url(#a0d9467)"/>
+<rect x="770" y="196" width="112" height="44" rx="6" fill="#dbe7fd" stroke="#2563eb" stroke-width="1.2"/>
+<text x="826" y="223" font-size="12.5" font-weight="600" fill="#2563eb" text-anchor="middle">RAM node 1</text>
+<rect x="770" y="296" width="112" height="44" rx="6" fill="#fff1e2" stroke="#d06a10" stroke-width="1.2"/>
+<text x="826" y="323" font-size="12.5" font-weight="600" fill="#d06a10" text-anchor="middle">22 cores</text>
+<line x1="826" y1="242" x2="826" y2="292" stroke="#0d9467" stroke-width="3" marker-end="url(#a0d9467)"/>
+<rect x="898" y="196" width="112" height="44" rx="6" fill="#dbe7fd" stroke="#2563eb" stroke-width="1.2"/>
+<text x="954" y="223" font-size="12.5" font-weight="600" fill="#2563eb" text-anchor="middle">RAM node 2</text>
+<rect x="898" y="296" width="112" height="44" rx="6" fill="#fff1e2" stroke="#d06a10" stroke-width="1.2"/>
+<text x="954" y="323" font-size="12.5" font-weight="600" fill="#d06a10" text-anchor="middle">22 cores</text>
+<line x1="954" y1="242" x2="954" y2="292" stroke="#0d9467" stroke-width="3" marker-end="url(#a0d9467)"/>
+<rect x="1026" y="196" width="112" height="44" rx="6" fill="#dbe7fd" stroke="#2563eb" stroke-width="1.2"/>
+<text x="1082" y="223" font-size="12.5" font-weight="600" fill="#2563eb" text-anchor="middle">RAM node 3</text>
+<rect x="1026" y="296" width="112" height="44" rx="6" fill="#fff1e2" stroke="#d06a10" stroke-width="1.2"/>
+<text x="1082" y="323" font-size="12.5" font-weight="600" fill="#d06a10" text-anchor="middle">22 cores</text>
+<line x1="1082" y1="242" x2="1082" y2="292" stroke="#0d9467" stroke-width="3" marker-end="url(#a0d9467)"/>
+<text x="40" y="398" font-size="15" font-weight="700" fill="#14181f" text-anchor="start">Beam (501B parameters, 23B used per token), tokens per second, 88 threads</text>
+<text x="378" y="428.96" font-size="14" font-weight="500" fill="#14181f" text-anchor="end">first working engine, memory spread evenly</text>
+<rect x="390" y="414" width="620" height="22" rx="5" fill="#f6f7f9"/>
+<rect x="390" y="414" width="187.7103448275862" height="22" rx="5" fill="#5b6472"/>
+<text x="587.7103448275861" y="428.96" font-size="14.5" font-weight="700" fill="#5b6472" text-anchor="start">8.78</text>
+<text x="378" y="459.96" font-size="14" font-weight="500" fill="#14181f" text-anchor="end">+ weights split per memory node</text>
+<rect x="390" y="445" width="620" height="22" rx="5" fill="#f6f7f9"/>
+<rect x="390" y="445" width="301.6620689655172" height="22" rx="5" fill="#2563eb"/>
+<text x="701.6620689655172" y="459.96" font-size="14.5" font-weight="700" fill="#2563eb" text-anchor="start">14.11</text>
+<text x="378" y="490.96" font-size="14" font-weight="500" fill="#14181f" text-anchor="end">+ 8-bit attention and output layer</text>
+<rect x="390" y="476" width="620" height="22" rx="5" fill="#f6f7f9"/>
+<rect x="390" y="476" width="370.71724137931034" height="22" rx="5" fill="#2563eb"/>
+<text x="770.7172413793103" y="490.96" font-size="14.5" font-weight="700" fill="#2563eb" text-anchor="start">17.34</text>
+<text x="378" y="521.96" font-size="14" font-weight="500" fill="#14181f" text-anchor="end">+ hand-written assembly kernels</text>
+<rect x="390" y="507" width="620" height="22" rx="5" fill="#f6f7f9"/>
+<rect x="390" y="507" width="383.7586206896552" height="22" rx="5" fill="#2563eb"/>
+<text x="783.7586206896551" y="521.96" font-size="14.5" font-weight="700" fill="#2563eb" text-anchor="start">17.95</text>
+<text x="378" y="552.96" font-size="14" font-weight="500" fill="#14181f" text-anchor="end">+ fused steps, cheaper waiting (longer run)</text>
+<rect x="390" y="538" width="620" height="22" rx="5" fill="#f6f7f9"/>
+<rect x="390" y="538" width="452.6" height="22" rx="5" fill="#0d9467"/>
+<text x="852.6" y="552.96" font-size="14.5" font-weight="700" fill="#0d9467" text-anchor="start">21.17</text>
+<text x="40" y="585" font-size="13.5" font-weight="400" fill="#14181f" text-anchor="start">The ceiling for one stream on this machine is about 29: 15.7 GB per token against 457 GB per second of local memory speed.</text>
+<text x="40" y="607" font-size="13.5" font-weight="400" fill="#5b6472" text-anchor="start">Also run this way: Muse Spark Open (816B), 423 GB loaded into RAM in 60 s, 10.3 tokens/s. Amazon Ergo (1.1T), on a 192-thread box: 600 GB in 110 s, 10.6.</text>
+</g>
+</svg>

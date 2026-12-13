@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-label="One read of the weights, many tokens">
+<title>One read of the weights, many tokens</title>
+<defs><marker id="a14181f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#14181f"/></marker><marker id="a5b6472" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5b6472"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2563eb"/></marker><marker id="a0d9467" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0d9467"/></marker><marker id="ad06a10" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#d06a10"/></marker><marker id="a7445d6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7445d6"/></marker><marker id="ab42318" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b42318"/></marker></defs>
+<rect width="1200" height="640" rx="18" fill="#ffffff"/>
+<g font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" style="font-feature-settings:'calt' 0">
+<text x="40" y="58" font-size="28" font-weight="750" fill="#14181f" text-anchor="start">One read of the weights, many tokens</text>
+<text x="40" y="88" font-size="15" font-weight="400" fill="#5b6472" text-anchor="start">A prompt is known in advance, so its tokens can share each weight read. That is where the matrix unit earns its keep.</text>
+<rect x="40" y="130" width="540" height="196" rx="10" fill="#f6f7f9" stroke="#d4d9e1" stroke-width="1.5"/>
+<text x="56" y="156" font-size="15" font-weight="700" fill="#5b6472" text-anchor="start">One token per read</text>
+<rect x="60" y="176" width="300" height="40" rx="6" fill="#dbe7fd" stroke="#2563eb" stroke-width="1.2"/>
+<text x="210" y="201" font-size="13.5" font-weight="600" fill="#2563eb" text-anchor="middle">all the weights</text>
+<line x1="366" y1="196" x2="420" y2="196" stroke="#14181f" stroke-width="2" marker-end="url(#a14181f)"/>
+<rect x="428" y="176" width="44" height="40" rx="6" fill="#e7f6f0" stroke="#0d9467" stroke-width="1.2"/>
+<text x="450" y="201" font-size="14" font-weight="700" fill="#0d9467" text-anchor="middle">1</text>
+<rect x="60" y="228" width="300" height="40" rx="6" fill="#dbe7fd" stroke="#2563eb" stroke-width="1.2"/>
+<text x="210" y="253" font-size="13.5" font-weight="600" fill="#2563eb" text-anchor="middle">all the weights, again</text>
+<line x1="366" y1="248" x2="420" y2="248" stroke="#14181f" stroke-width="2" marker-end="url(#a14181f)"/>
+<rect x="428" y="228" width="44" height="40" rx="6" fill="#e7f6f0" stroke="#0d9467" stroke-width="1.2"/>
+<text x="450" y="253" font-size="14" font-weight="700" fill="#0d9467" text-anchor="middle">2</text>
+<text x="60" y="300" font-size="13.5" font-weight="400" fill="#5b6472" text-anchor="start">Memory does all the work. The matrix unit idles.</text>
+<rect x="620" y="130" width="540" height="196" rx="10" fill="#f6f7f9" stroke="#d4d9e1" stroke-width="1.5"/>
+<text x="636" y="156" font-size="15" font-weight="700" fill="#d06a10" text-anchor="start">512 tokens per read</text>
+<rect x="640" y="176" width="300" height="92" rx="6" fill="#dbe7fd" stroke="#2563eb" stroke-width="1.2"/>
+<text x="790" y="216" font-size="13.5" font-weight="600" fill="#2563eb" text-anchor="middle">all the weights, once,</text>
+<text x="790" y="236" font-size="13.5" font-weight="600" fill="#2563eb" text-anchor="middle">as 16-row tiles</text>
+<line x1="946" y1="222" x2="990" y2="222" stroke="#14181f" stroke-width="2" marker-end="url(#a14181f)"/>
+<rect x="998" y="176" width="30" height="26" rx="5" fill="#fff1e2" stroke="#d06a10" stroke-width="1.2"/>
+<rect x="998" y="208" width="30" height="26" rx="5" fill="#fff1e2" stroke="#d06a10" stroke-width="1.2"/>
+<rect x="998" y="240" width="30" height="26" rx="5" fill="#fff1e2" stroke="#d06a10" stroke-width="1.2"/>
+<rect x="1034" y="176" width="30" height="26" rx="5" fill="#fff1e2" stroke="#d06a10" stroke-width="1.2"/>
+<rect x="1034" y="208" width="30" height="26" rx="5" fill="#fff1e2" stroke="#d06a10" stroke-width="1.2"/>
+<rect x="1034" y="240" width="30" height="26" rx="5" fill="#fff1e2" stroke="#d06a10" stroke-width="1.2"/>
+<rect x="1070" y="176" width="30" height="26" rx="5" fill="#fff1e2" stroke="#d06a10" stroke-width="1.2"/>
+<rect x="1070" y="208" width="30" height="26" rx="5" fill="#fff1e2" stroke="#d06a10" stroke-width="1.2"/>
+<rect x="1070" y="240" width="30" height="26" rx="5" fill="#fff1e2" stroke="#d06a10" stroke-width="1.2"/>
+<rect x="1106" y="176" width="30" height="26" rx="5" fill="#fff1e2" stroke="#d06a10" stroke-width="1.2"/>
+<rect x="1106" y="208" width="30" height="26" rx="5" fill="#fff1e2" stroke="#d06a10" stroke-width="1.2"/>
+<rect x="1106" y="240" width="30" height="26" rx="5" fill="#fff1e2" stroke="#d06a10" stroke-width="1.2"/>
+<text x="640" y="300" font-size="13.5" font-weight="400" fill="#5b6472" text-anchor="start">Each tile meets 16 tokens in one instruction (TDPBSSD).</text>
+<text x="40" y="366" font-size="15" font-weight="700" fill="#14181f" text-anchor="start">Reading a prompt, tokens per second, same box and same model file</text>
+<text x="278" y="398.96" font-size="14" font-weight="500" fill="#14181f" text-anchor="end">8B distill: baseline</text>
+<rect x="290" y="384" width="720" height="22" rx="5" fill="#f6f7f9"/>
+<rect x="290" y="384" width="164.3684210526316" height="22" rx="5" fill="#5b6472"/>
+<text x="464.36842105263156" y="398.96" font-size="14.5" font-weight="700" fill="#5b6472" text-anchor="start">173.5</text>
+<text x="278" y="429.96" font-size="14" font-weight="500" fill="#14181f" text-anchor="end">8B distill: llmasm</text>
+<rect x="290" y="415" width="720" height="22" rx="5" fill="#f6f7f9"/>
+<rect x="290" y="415" width="532.3263157894737" height="22" rx="5" fill="#0d9467"/>
+<text x="832.3263157894737" y="429.96" font-size="14.5" font-weight="700" fill="#0d9467" text-anchor="start">561.9</text>
+<text x="278" y="460.96" font-size="14" font-weight="500" fill="#14181f" text-anchor="end">gpt-oss-120b: baseline</text>
+<rect x="290" y="446" width="720" height="22" rx="5" fill="#f6f7f9"/>
+<rect x="290" y="446" width="89.43157894736842" height="22" rx="5" fill="#5b6472"/>
+<text x="389.4315789473684" y="460.96" font-size="14.5" font-weight="700" fill="#5b6472" text-anchor="start">94.4</text>
+<text x="278" y="491.96" font-size="14" font-weight="500" fill="#14181f" text-anchor="end">gpt-oss-120b: llmasm</text>
+<rect x="290" y="477" width="720" height="22" rx="5" fill="#f6f7f9"/>
+<rect x="290" y="477" width="403.10526315789474" height="22" rx="5" fill="#0d9467"/>
+<text x="703.1052631578948" y="491.96" font-size="14.5" font-weight="700" fill="#0d9467" text-anchor="start">425.5</text>
+<text x="278" y="522.96" font-size="14" font-weight="500" fill="#14181f" text-anchor="end">gpt-oss-20b: baseline</text>
+<rect x="290" y="508" width="720" height="22" rx="5" fill="#f6f7f9"/>
+<rect x="290" y="508" width="148.07368421052632" height="22" rx="5" fill="#5b6472"/>
+<text x="448.0736842105263" y="522.96" font-size="14.5" font-weight="700" fill="#5b6472" text-anchor="start">156.3</text>
+<text x="278" y="553.96" font-size="14" font-weight="500" fill="#14181f" text-anchor="end">gpt-oss-20b: llmasm</text>
+<rect x="290" y="539" width="720" height="22" rx="5" fill="#f6f7f9"/>
+<rect x="290" y="539" width="700.0105263157894" height="22" rx="5" fill="#0d9467"/>
+<text x="1000.0105263157894" y="553.96" font-size="14.5" font-weight="700" fill="#0d9467" text-anchor="start">738.9</text>
+<text x="40" y="586" font-size="13.5" font-weight="400" fill="#5b6472" text-anchor="start">Baseline: a widely used open-source C/C++ engine at its best thread setting. 512-token prompt for the 8B, 5,165 tokens for the others.</text>
+</g>
+</svg>

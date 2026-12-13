@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-label="Why the matrix unit never reaches its peak">
+<title>Why the matrix unit never reaches its peak</title>
+<defs><marker id="a14181f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#14181f"/></marker><marker id="a5b6472" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5b6472"/></marker><marker id="a2563eb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2563eb"/></marker><marker id="a0d9467" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#0d9467"/></marker><marker id="ad06a10" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#d06a10"/></marker><marker id="a7445d6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7445d6"/></marker><marker id="ab42318" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b42318"/></marker></defs>
+<rect width="1200" height="560" rx="18" fill="#ffffff"/>
+<g font-family="Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" style="font-feature-settings:'calt' 0">
+<text x="40" y="58" font-size="28" font-weight="750" fill="#14181f" text-anchor="start">Why the matrix unit never reaches its peak</text>
+<text x="40" y="88" font-size="15" font-weight="400" fill="#5b6472" text-anchor="start">Share of the matrix unit’s peak that survives each step from a toy loop to a real model. 8 cores, one thread each.</text>
+<text x="378" y="151.04" font-size="14" font-weight="500" fill="#14181f" text-anchor="end">weights and tokens both in L1 cache</text>
+<rect x="390" y="132" width="620" height="28" rx="5" fill="#f6f7f9"/>
+<rect x="390" y="132" width="514.6" height="28" rx="5" fill="#0d9467"/>
+<text x="914.6" y="151.04" font-size="14.5" font-weight="700" fill="#0d9467" text-anchor="start">83%</text>
+<text x="378" y="192.04" font-size="14" font-weight="500" fill="#14181f" text-anchor="end">+ float rescale done afterwards</text>
+<rect x="390" y="173" width="620" height="28" rx="5" fill="#f6f7f9"/>
+<rect x="390" y="173" width="328.6" height="28" rx="5" fill="#b42318"/>
+<text x="728.6" y="192.04" font-size="14.5" font-weight="700" fill="#b42318" text-anchor="start">53%</text>
+<text x="378" y="233.04" font-size="14" font-weight="500" fill="#14181f" text-anchor="end">+ rescale woven between tile operations</text>
+<rect x="390" y="214" width="620" height="28" rx="5" fill="#f6f7f9"/>
+<rect x="390" y="214" width="508.4" height="28" rx="5" fill="#0d9467"/>
+<text x="908.4" y="233.04" font-size="14.5" font-weight="700" fill="#0d9467" text-anchor="start">82%</text>
+<text x="378" y="274.04" font-size="14" font-weight="500" fill="#14181f" text-anchor="end">weights from L2 instead of L1</text>
+<rect x="390" y="255" width="620" height="28" rx="5" fill="#f6f7f9"/>
+<rect x="390" y="255" width="434.0" height="28" rx="5" fill="#d06a10"/>
+<text x="834.0" y="274.04" font-size="14.5" font-weight="700" fill="#d06a10" text-anchor="start">70%</text>
+<text x="378" y="315.04" font-size="14" font-weight="500" fill="#14181f" text-anchor="end">+ prefetching the next weights</text>
+<rect x="390" y="296" width="620" height="28" rx="5" fill="#f6f7f9"/>
+<rect x="390" y="296" width="365.8" height="28" rx="5" fill="#b42318"/>
+<text x="765.8" y="315.04" font-size="14.5" font-weight="700" fill="#b42318" text-anchor="start">59%</text>
+<text x="378" y="356.04" font-size="14" font-weight="500" fill="#14181f" text-anchor="end">weights and tokens both from L2</text>
+<rect x="390" y="337" width="620" height="28" rx="5" fill="#f6f7f9"/>
+<rect x="390" y="337" width="303.8" height="28" rx="5" fill="#d06a10"/>
+<text x="703.8" y="356.04" font-size="14.5" font-weight="700" fill="#d06a10" text-anchor="start">49%</text>
+<text x="378" y="397.04" font-size="14" font-weight="500" fill="#14181f" text-anchor="end">the real kernel over a whole model</text>
+<rect x="390" y="378" width="620" height="28" rx="5" fill="#f6f7f9"/>
+<rect x="390" y="378" width="198.4" height="28" rx="5" fill="#2563eb"/>
+<text x="598.4" y="397.04" font-size="14.5" font-weight="700" fill="#2563eb" text-anchor="start">32%</text>
+<rect x="40" y="433" width="1120" height="104" rx="10" fill="#f6f7f9" stroke="#d4d9e1" stroke-width="1.5"/>
+<text x="56" y="459" font-size="15" font-weight="700" fill="#14181f" text-anchor="start">Where the missing points go</text>
+<text x="56" y="482" font-size="13.5" font-weight="400" fill="#14181f" text-anchor="start">Scheduling and bookkeeping are worth about 11 points in total. About 20 are lost moving weight tiles from L2 into the matrix unit,</text>
+<text x="56" y="502" font-size="13.5" font-weight="400" fill="#14181f" text-anchor="start">which no ordering of instructions changes. We stopped rewriting that loop in assembly once the counters showed it:</text>
+<text x="56" y="522" font-size="13.5" font-weight="600" fill="#14181f" text-anchor="start">the fix has to be a different flow of data, not a different order of instructions.</text>
+</g>
+</svg>
